@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 from evaluate import cases, torque
+from haq.entry import CONFIRM, FILLED, draft_entry
 from haq.rules import UNCLEAR
 from haq.score import field_ok
 
@@ -23,6 +24,36 @@ def wrong_fields(out: dict, mode: str, field: str) -> int:
             got = r[mode]["readings"][c["id"]]["title"][field]
             n += got != UNCLEAR and not field_ok(field, got, c["title"][field])
     return n
+
+
+def filled(splits: dict[str, str], mode: str = "haq") -> dict[str, list[int]]:
+    """For each field: answers the draft record would hold before a person looks, and how many of them are right."""
+    n = {k: [0, 0] for k in FILLED + ("signatures",) + CONFIRM}
+    for split, folder in splits.items():
+        readings = cases(ROOT / "results" / folder, split)[mode]["readings"]
+        for c in json.loads((ROOT / "data" / split / "cases.json").read_text(encoding="utf-8")):
+            got, want = readings[c["id"]]["title"], c["title"]
+            for k, f in draft_entry(got)["fields"].items():
+                if f["state"] != "write" and k in want:
+                    n[k][0] += 1
+                    n[k][1] += field_ok(k, got[k], want[k])
+            for k, v in want["signatures"].items():
+                if got["signatures"].get(k) != UNCLEAR:
+                    n["signatures"][0] += 1
+                    n["signatures"][1] += got["signatures"].get(k) == v
+    return n
+
+
+def draft_table() -> list[str]:
+    final, tune = filled({"real": "real1", "test": "test1"}), filled({"dev": "dev1", "realdev": "realdev1"})
+    label = {"category": "Category", "area": "Area", "khasra": "Plot number", "signatures": "Signatures", "holders": "Holder names", "dependents": "Dependents", "parent": "Father or mother", "village": "Village", "gp": "Gram Panchayat", "tehsil": "Tehsil", "district": "District"}
+    cell = lambda n, keys: f"{sum(n[k][1] for k in keys)} of {sum(n[k][0] for k in keys)}"
+    auto, person = FILLED + ("signatures",), [k for k in CONFIRM if final[k][0]]
+    out = {"filled": [sum(final[k][i] for k in auto) for i in (1, 0)], "filled_tuning": [sum(tune[k][i] for k in auto) for i in (1, 0)], "confirm": [sum(final[k][i] for k in person) for i in (1, 0)], "fields": {k: [v[1], v[0]] for k, v in final.items()}}
+    (ROOT / "results" / "draft.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    return ["**The draft land record: Patram's answers that were right, before a person looks**", "", "| | Final test, 72 titles | Tuning, 24 titles |", "|---|---|---|",
+            f"| **Filled by Haq without asking** | **{cell(final, auto)}** | **{cell(tune, auto)}** |"] + [f"| {label[k]} | {cell(final, [k])} | {cell(tune, [k])} |" for k in auto] + \
+           [f"| **Always confirmed by a person** | **{cell(final, person)}** | **{cell(tune, person)}** |"] + [f"| {label[k]} | {cell(final, [k])} | {cell(tune, [k])} |" for k in person] + [""]
 
 
 def main() -> None:
@@ -66,6 +97,8 @@ def main() -> None:
             md.append(f"| {name} | {r['right']} of {n} | {r['accuracy']}% | {r['seconds']} | {r['peak_gb']} GB |")
         md.append("")
         (ROOT / "results" / "nf4.json").write_text(json.dumps(nf, indent=1), encoding="utf-8")
+    if len(out) >= 2 and "real" in out and "test" in out:
+        md = draft_table() + ["**Comparing the title with an existing land record**", ""] + md
     text = "\n".join(md)
     print(text)
     readme = ROOT / "README.md"

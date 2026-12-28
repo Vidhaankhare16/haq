@@ -1,10 +1,12 @@
 # Haq
 
-**Finds the people a land record left out.**
+**Gets paper land titles onto the land record.**
 
-Many families in India live in forests and farm small plots there. Since the Forest Rights Act of 2006, a family can get an official paper, called a title or patta, that names everyone who holds the land. These papers are now being entered in digital land records, and names get lost. In [one reported case](https://www.theindiaforum.in/forum/agristack-leaves-out-many-adivasi-farmers-ap), four Adivasi brothers in Andhra Pradesh were on one title and the digital record kept one name. The other three are left out of the farmer registry and may lose farm payments and bank credit.
+Many families in India live in forests and farm small plots there. Since the Forest Rights Act of 2006, a family can get an official paper, called a title or patta, that proves its right to the land. The paper is only half the job. The right must also be entered in the government's land record, and often it is not.
 
-Haq reads a photo of the title and the land record with [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B), compares them, shows who or what was lost, and drafts the correction request in Hindi and English.
+India's government auditor [checked six districts of Odisha](https://cag.gov.in/uploads/download_audit_report/2024/20.Chapter-7---Copy-066e27b7becfd88.73496908.pdf). By March 2022, 1,29,205 of 2,20,494 titles (59%) had still not been entered. One family got a title for 1.25 acres in 2009. In 2019, 0.55 acre of it was taken for an irrigation project, and the family was paid nothing, because the record still said the land was the government's.
+
+Haq turns a photo of the paper into a draft land record. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads the form. Haq fills in what Patram reads reliably, asks a person to confirm names and places beside the photo, and says what would block the entry, such as a missing plot number. If the family is already in the record, Haq compares the two and shows who was left out.
 
 [See the demo](https://vidhaankhare16.github.io/haq/). It shows invented files with the answers Patram gave.
 
@@ -13,6 +15,26 @@ Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for
 ## Results
 
 <!-- results -->
+
+**The draft land record: Patram's answers that were right, before a person looks**
+
+| | Final test, 72 titles | Tuning, 24 titles |
+|---|---|---|
+| **Filled by Haq without asking** | **403 of 410** | **140 of 141** |
+| Category | 70 of 72 | 24 of 24 |
+| Area | 54 of 55 | 23 of 23 |
+| Plot number | 65 of 67 | 21 of 22 |
+| Signatures | 214 of 216 | 72 of 72 |
+| **Always confirmed by a person** | **360 of 489** | **115 of 164** |
+| Holder names | 38 of 58 | 13 of 20 |
+| Dependents | 46 of 72 | 13 of 24 |
+| Father or mother | 50 of 72 | 11 of 24 |
+| Village | 49 of 72 | 19 of 24 |
+| Gram Panchayat | 57 of 72 | 19 of 24 |
+| Tehsil | 63 of 72 | 21 of 24 |
+| District | 57 of 71 | 19 of 24 |
+
+**Comparing the title with an existing land record**
 
 **All 72 final files together**
 
@@ -70,6 +92,13 @@ Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for
 
 **What the results mean**
 
+- **Patram can fill the numbers.** The category, area, plot number and signatures that Haq fills without asking were right 403 of 410 times. On the 30 titles in real handwriting alone it was 162 of 167.
+- **It cannot be left alone with names.** Names and places were right 360 of 489 times, and on real handwriting every holder was right on only 6 of 30 titles. So a person always confirms them.
+- We chose this split after seeing the final results. The tuning files show the same pattern (140 of 141 against 115 of 164), but the split has not been tested on new files. We have not measured how much time it saves an office.
+- **Blocked titles.** 9 of the 72 titles had a missing plot number, a missing signature or an area above the limit. Haq found 7 and raised no false alarm. It missed 2 of the 5 missing signatures.
+
+For the comparison with an existing record:
+
 - Haq is right about as often as Patram asked once: 46 of 72 files against 45. The second look does not make Patram read better.
 - It claims less when it is unsure. It wrongly reported 5 people as lost instead of 11, stated wrong holder names on 20 files instead of 32, and passed 1 problem file as fine instead of 3.
 - The price is more checking and more time: 26 files went to a person instead of 17.
@@ -82,11 +111,13 @@ A file is **right** only if the verdict, the reason and the people named are all
 
 ## How it works
 
-1. **Read.** Patram returns the eleven fields of the title form (Forest Rights Rules, Annexure II), and the holders, area, plot and village from the land record.
-2. **Look again.** Patram is asked separately about the three answers that decide a right: names, area and plot. It is also asked separately about the three signatures. If two readings disagree, the field becomes UNCLEAR.
-3. **Check.** Plain rules, with no model, compare the two papers. They look for lost holders, a smaller area, a different plot, an area above the 4 hectare limit in section 4(6), and missing signatures.
-4. **Match names by sound, and count people.** If both papers list two people but the names differ, Haq asks a person to compare them. It reports someone as lost only when the title lists more people than the record. सीता बाई and Sita Bai are the same person. Sita and Rita are not. Acres and hectares are converted.
-5. **Act.** A lost right produces a correction request. Anything unclear goes to a person and is never guessed.
+1. **Read.** Patram returns the eleven fields of the title form (Forest Rights Rules, Annexure II).
+2. **Look again.** Patram is asked separately about the names, area and plot, and about the three signatures. If two readings disagree, the field becomes UNCLEAR and is left empty for a person.
+3. **Fill and confirm.** The category, area, plot and signatures are filled in. Names and places are shown beside the photo, and a person confirms or corrects each one.
+4. **Find what blocks the entry.** Plain rules, with no model, look for a missing plot number, a missing signature and an area above the 4 hectare limit in section 4(6). In one audited district, 55% of titles had no plot number, so their records could not be corrected. Haq drafts the request to the issuing office.
+5. **Hand over.** Haq makes a draft Record of Rights, with the area in acres and hectares, and a request to enter it. The fields follow the [draft template Odisha published in 2021](https://stsc.odisha.gov.in/sites/default/files/2021-06/10427_Draft%20Template%20of%20RoRs%20for%20the%20titles%20vested%20in%20forest%20land%20of%20Forest%20%26%20Env.%20Deptt.%20under%20FRA%2C%202006..pdf). The draft can be printed or downloaded as a CSV file. Rule 12A(9) says recognised rights must be entered within three months at most. An officer must still approve the entry.
+
+**If the family is already in the record**, Haq reads that too and compares them. It looks for lost holders, a smaller area and a different plot. In [one reported case](https://www.theindiaforum.in/forum/agristack-leaves-out-many-adivasi-farmers-ap), four brothers in Andhra Pradesh were on one title and the digital record kept one name. Names are matched by sound, so सीता बाई and Sita Bai are the same person, and Sita and Rita are not. Haq reports someone as lost only when the title lists more people than the record. Otherwise it asks a person to compare the names.
 
 The second look matters because a single question can invent an answer. On a tuning page with a stain over the names, Patram listed the dependents as the holders. Asked only about that line, it replied UNCLEAR.
 
@@ -138,7 +169,8 @@ To produce the raw replies again, run `kaggle/live/worker.py` on Kaggle (GPU T4 
 - The land record in our tests is a clean printed extract. Real records vary by state.
 - No genuine title has been tested. A pilot with permission from holders is the next step.
 - The Hindi form labels are our own translation.
-- Haq points out differences. It does not decide who holds a right.
+- Haq prepares an entry. It does not decide who holds a right, and it is not connected to any government system.
+- The audit figures cover six districts of Odisha. We found no national count of titles missing from land records.
 
 ## Licence
 

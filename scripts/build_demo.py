@@ -16,12 +16,12 @@ for f in ("Khand-SemiBold.ttf", "Mukta-Regular.ttf", "Mukta-SemiBold.ttf"):
     shutil.copy(ROOT / "assets" / "fonts" / f, out / "fonts" / f)
 data = {"live": False, "static": True, "samples": []}
 for s in server.SAMPLES:
-    r = server.result(s["title"], s["record"], s.get("seconds"), "saved")
+    r = server.answer(s)
     images = {}
     for k, path in s["images"].items():
         images[k] = "pages/" + Path(path).name
         shutil.copy(ROOT / "data" / path, out / images[k])
-    data["samples"].append({"id": s["id"], "name": s["name"], "note": s["note"], "images": images, "status": r["status"], "result": r})
+    data["samples"].append({"id": s["id"], "name": s["name"], "note": s["note"], "images": images, "status": server.status(r), "result": r})
 page = (ROOT / "app" / "index.html").read_text(encoding="utf-8").replace("url(/fonts/", "url(fonts/")
 blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
 page = page.replace("<script>\nconst $=", f"<script>window.DEMO={blob}</script>\n<script>\nconst $=")

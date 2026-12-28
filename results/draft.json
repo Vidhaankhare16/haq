@@ -1,0 +1,64 @@
+{
+ "filled": [
+  403,
+  410
+ ],
+ "filled_tuning": [
+  140,
+  141
+ ],
+ "confirm": [
+  360,
+  489
+ ],
+ "fields": {
+  "category": [
+   70,
+   72
+  ],
+  "area": [
+   54,
+   55
+  ],
+  "khasra": [
+   65,
+   67
+  ],
+  "signatures": [
+   214,
+   216
+  ],
+  "holders": [
+   38,
+   58
+  ],
+  "dependents": [
+   46,
+   72
+  ],
+  "parent": [
+   50,
+   72
+  ],
+  "address": [
+   0,
+   0
+  ],
+  "village": [
+   49,
+   72
+  ],
+  "gp": [
+   57,
+   72
+  ],
+  "tehsil": [
+   63,
+   72
+  ],
+  "district": [
+   57,
+   71
+  ]
+ }
+}

@@ -16,10 +16,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+from haq.entry import draft_entry
 from haq.letter import draft
 from haq.names import match_people
 from haq.patram import PatramError, ask as call, settings
-from haq.reader import read_pair
+from haq.reader import read_record, read_title
 from haq.rules import UNCLEAR, as_list, report
 
 HERE = Path(__file__).resolve().parent
@@ -35,16 +36,32 @@ def result(title: dict, record: dict, seconds: float | None, source: str) -> dic
     return out | {"pairs": pairs, "lost": lost, "extra": extra, "title": title, "record": record, "letter": draft(title, record, out["findings"], record.get("serial") or ""), "seconds": seconds, "source": source}
 
 
+def entry(title: dict, seconds: float | None, source: str) -> dict:
+    return {"entry": draft_entry(title), "seconds": seconds, "source": source}
+
+
+def answer(s: dict) -> dict:
+    """A saved sample: a draft record if there is no land record yet, otherwise a comparison."""
+    return result(s["title"], s["record"], s.get("seconds"), "saved") if s.get("record") else entry(s["title"], s.get("seconds"), "saved")
+
+
+def status(r: dict) -> str:
+    return r["status"] if "status" in r else "title_defect" if r["entry"]["blockers"] else "draft"
+
+
 def live(images: dict[str, str]) -> dict:
     from PIL import Image
 
     start, pages = time.perf_counter(), {}
-    for k in ("title", "record"):
+    for k in [k for k in ("title", "record") if images.get(k) or k == "title"]:
         im = Image.open(io.BytesIO(base64.b64decode(images[k].split(",", 1)[-1]))).convert("RGB")
         im.thumbnail((1700, 2200))
         pages[k] = im
     ask = lambda prompt, image, n: call(prompt, image, n)["text"]
-    title, record = read_pair(ask, pages["title"], pages["record"])
+    title = read_title(ask, pages["title"])
+    if "record" not in pages:
+        return entry(title, round(time.perf_counter() - start, 1), "live")
+    record = read_record(ask, pages["record"])
     return result(title, record, round(time.perf_counter() - start, 1), "live")
 
 
@@ -66,10 +83,10 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(200, (HERE / "index.html").read_bytes(), "text/html; charset=utf-8")
         if path == "/api/samples":
             return self.json({"live": bool(settings().get("PATRAM_API_URL") and settings().get("PATRAM_API_KEY")),
-                              "samples": [{k: s[k] for k in ("id", "name", "note", "images")} | {"status": report(s["title"], s["record"])["status"]} for s in SAMPLES]})
+                              "samples": [{k: s[k] for k in ("id", "name", "note", "images")} | {"status": status(answer(s))} for s in SAMPLES]})
         if path.startswith("/api/sample/"):
             s = next((s for s in SAMPLES if s["id"] == path.rsplit("/", 1)[1]), None)
-            return self.json(result(s["title"], s["record"], s.get("seconds"), "saved")) if s else self.json({"error": "No such sample"}, 404)
+            return self.json(answer(s)) if s else self.json({"error": "No such sample"}, 404)
         if path.startswith("/fonts/") and path[7:] in {"Khand-SemiBold.ttf", "Mukta-Regular.ttf", "Mukta-SemiBold.ttf"}:
             return self.send(200, (ROOT / "assets" / path[1:]).read_bytes(), "font/ttf")
         allowed = {i for s in SAMPLES for i in s["images"].values()}
@@ -80,7 +97,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self) -> None:
         size = int(self.headers.get("Content-Length") or 0)
         if self.path != "/api/check" or size > 30_000_000:
-            return self.json({"error": "Send two page images under 30 MB."}, 400)
+            return self.json({"error": "Send a photo of the title, and of the land record if there is one, under 30 MB."}, 400)
         try:
             self.json(live(json.loads(self.rfile.read(size))))
         except PatramError as e:

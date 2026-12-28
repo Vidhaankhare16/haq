@@ -15,6 +15,7 @@ aside{background:var(--forest);color:#e9f2ea;padding:26px 18px;position:sticky;t
 .file{display:block;width:100%;text-align:left;background:none;border:0;border-left:5px solid transparent;padding:9px 11px;border-radius:0 8px 8px 0;margin-bottom:3px;line-height:1.3}
 .file:hover{background:#ffffff12}.file[aria-current=true]{background:#ffffff1f}.file small{display:block;color:#b7cebf;font-size:14px}
 .file[data-s=right_lost]{border-color:#ff8c7f}.file[data-s=title_defect],.file[data-s=needs_person]{border-color:#f3c04b}.file[data-s=clear]{border-color:#74c69a}
+.file[data-s=draft]{border-color:#9db4ff}aside h2{font:600 16px/1.3 Mukta;color:#b7cebf;margin:22px 8px 8px}
 .new{width:100%;margin-top:18px;padding:11px;background:#e9f2ea;color:var(--forest);border:0;border-radius:8px;font-weight:600}
 main{padding:30px 38px 60px;max-width:1500px;width:100%}
 h1{font:600 clamp(34px,3.6vw,58px)/1.02 Khand;margin:0 0 8px;max-width:22ch;text-wrap:balance}.right_lost h1{color:var(--lost)}.needs_person h1,.title_defect h1{color:var(--doubt)}.clear h1{color:var(--ok)}
@@ -29,19 +30,31 @@ td div{min-height:30px}.gap{border:2px dashed var(--lost);background:var(--lostb
 .diff{background:var(--lostbg);color:var(--lost);font-weight:600;padding:0 8px;margin-left:-8px;border-radius:4px}.q{background:var(--doubtbg);color:var(--doubt);font-size:16px;font-weight:600;padding:2px 10px;margin-left:-10px;border-radius:4px}
 @keyframes open{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 .find{list-style:none;margin:26px 0 0;padding:0;max-width:100ch}.find li{padding:9px 14px;margin-bottom:6px;background:var(--doubtbg)}.find li.right_lost{background:var(--lostbg)}.find b{font-weight:600}.find span{color:var(--soft)}
+.desk{display:grid;grid-template-columns:minmax(380px,46%) 1fr;gap:34px;align-items:start}
+.photo{position:sticky;top:20px}.photo figcaption{display:flex;justify-content:space-between}.photo figcaption span{font-weight:400;color:var(--soft)}
+.view{height:calc(100vh - 90px);min-height:420px;overflow:auto;border:1px solid var(--line);background:#fff;scroll-behavior:smooth}.view img{display:block;width:100%}
+.f{display:grid;grid-template-columns:150px 1fr 118px;gap:4px 14px;align-items:center;padding:7px 0 7px 14px;border-bottom:1px solid var(--line);border-left:5px solid transparent}
+.f label{color:var(--soft);line-height:1.25}.f input{font:600 19px/1.3 Mukta,"Nirmala UI",sans-serif;color:var(--pen);width:100%;padding:7px 10px;border:1px solid var(--line);background:var(--sheet);border-radius:6px;min-width:0}
+.f button{padding:7px 10px;border:1.5px solid var(--forest);background:none;border-radius:8px}.f .s{font-size:15px;color:var(--ok);line-height:1.2}
+.f.confirm,.f.write{border-left-color:#e0a92e}.f.write input{background:var(--doubtbg)}.f.filled,.f.done{border-left-color:var(--ok)}.f.blocked{border-left-color:var(--lost)}.f.blocked .s{color:var(--lost);font-weight:600}
+.sig{font-weight:600}.sig i{font-style:normal;color:var(--lost)}
+.stop{background:var(--lostbg);color:var(--lost);font-weight:600;padding:12px 16px;margin:0 0 16px;border-radius:6px}.stop small{display:block;font-weight:400;font-size:15px}
+.out{margin-top:30px}.out h2{font:600 30px/1.1 Khand;margin:0 0 10px}.ror{background:#fff;border:1px solid var(--line);padding:26px 30px}.ror h3{font:600 24px/1.1 Khand;margin:0 0 2px;text-align:center}.ror p{margin:0 0 14px;text-align:center;color:var(--soft);font-size:15px}
+.ror table{background:none}.ror th,.ror td{border:1px solid var(--line);padding:7px 12px;width:auto;font-size:17px}.ror th{width:42%;color:var(--soft)}.ror td{font-weight:600}
+.draft h1{color:var(--forest)}
 .letter{margin-top:30px;max-width:900px}.letter h2{font:600 30px/1.1 Khand;margin:0 0 10px}.bar{display:flex;gap:8px;margin-bottom:10px}
 .bar button,.up button{padding:7px 16px;border:1.5px solid var(--forest);background:none;border-radius:8px}.bar button[aria-pressed=true],.up .go{background:var(--forest);color:#fff}.bar .push{margin-left:auto}
 textarea{width:100%;min-height:400px;border:1px solid var(--line);background:var(--sheet);padding:22px 26px;font:inherit;line-height:1.6;resize:vertical}
 dialog{border:0;padding:0;max-width:94vw;max-height:94vh;background:#fff}dialog::backdrop{background:#0b2018cc}dialog img{display:block;max-height:92vh;max-width:92vw}
 .up{max-width:640px}.up label{display:block;margin:16px 0;font-weight:600}.up input{display:block;margin-top:6px;font:inherit;font-weight:400}.err{color:var(--lost);font-weight:600}
-@media(max-width:1180px){.papers{grid-template-columns:1fr 1fr}.papers table,.papers .wrap{grid-column:1/-1}}
+@media(max-width:1180px){.desk{grid-template-columns:1fr}.photo{position:static}.view{height:46vh}.papers{grid-template-columns:1fr 1fr}.papers table,.papers .wrap{grid-column:1/-1}}
 @media(max-width:760px){body{display:block}aside{position:static;height:auto}main{padding:22px 16px}figure button{height:220px}th,td{padding:8px}tbody th{width:80px}}
 @media(prefers-reduced-motion:reduce){.gap{animation:none}}
-@media print{aside,.papers,.find,h1,.why,.bar,.letter h2{display:none}body{display:block;background:#fff}textarea{border:0;height:240mm}}
+@media print{.photo,.desk>div>.f,.stop,.out h2,.out .bar,aside,.papers,.find,h1,.why,.bar,.letter h2{display:none}body{display:block;background:#fff}textarea{border:0;height:240mm}}
 </style>
 </head>
 <body>
-<aside><p class="brand">Haq हक़</p><p>Finds the people a land record left out</p><nav id="files" aria-label="Files"></nav><button class="new" id="new">Check a new title</button></aside>
+<aside><p class="brand">Haq हक़</p><p>Gets paper land titles onto the land record</p><nav id="files" aria-label="Files"></nav><button class="new" id="new">Add a new title</button></aside>
 <main id="main" aria-live="polite"></main>
 <dialog id="zoom"><img alt=""></dialog>
 <script>
@@ -59,6 +72,48 @@ function headline(r){
   if(r.status==='needs_person')return 'A person must read this one';
   return 'The land record matches the title';
 }
+const NAMES={holders:'Holders',dependents:'Dependents',parent:'Father or mother',address:'Address',village:'Village',gp:'Gram Panchayat',tehsil:'Tehsil',district:'District',category:'Category',area:'Area',khasra:'Plot number'},ORDER=['holders','parent','dependents','address','village','gp','tehsil','district','category','area','khasra'];
+const LINE={holders:.17,parent:.22,dependents:.25,address:.28,village:.31,gp:.34,tehsil:.37,district:.4,category:.44,area:.48,khasra:.53,signatures:.76},OFFICERS={dfo:'Forest officer',dtwo:'Tribal welfare officer',collector:'Collector'},NEED=['holders','village','area','khasra'];
+const hectares=t=>{const m=String(t).replace(/[०-९]/g,d=>'०१२३४५६७८९'.indexOf(d)).replace(/,/g,'').match(/([0-9]*[.]?[0-9]+)\s*(\S+)/);if(!m)return null;const u=m[2].toLowerCase();return /^(ha|hec|hect|हे|हैक्ट)/.test(u)?+m[1]:/^(ac|एकड़|एकड)/.test(u.normalize('NFC'))||u.startsWith('एकड')?m[1]*.404686:null};
+function enter(r,images){
+  const f=r.entry.fields,sig=r.entry.signatures,unsigned=Object.keys(OFFICERS).filter(k=>sig[k]!==true);let lang='en';
+  const auto=ORDER.filter(k=>f[k].state==='filled').length;
+  main.innerHTML=`<h1 id="h"></h1><p class="why" id="w"></p><div class="desk"><figure class="photo"><figcaption>The paper title <span>${r.seconds?`Read by Patram in ${r.seconds} seconds`:''}</span></figcaption><div class="view" tabindex="0" aria-label="Photo of the title"><img src="${esc(images.title)}" alt="Forest rights title"></div></figure>
+  <div><div id="stop"></div>${ORDER.map(k=>`<div class="f" id="f-${k}"><label for="i-${k}">${NAMES[k]}</label><input id="i-${k}" value="${esc(f[k].value)}" autocomplete="off" spellcheck="false"><span class="a"></span></div>`).join('')}
+  <div class="f ${unsigned.length?'blocked':'filled'}"><label>Signatures</label><span class="sig">${unsigned.length?unsigned.map(k=>`<i>${OFFICERS[k]}: ${sig[k]===false?'not signed':'unclear'}</i>`).join('<br>'):'All three officers signed'}</span><span class="s">${unsigned.length?'Blocks the entry':'Read by Patram'}</span></div>
+  <section class="out" id="out" aria-live="polite"></section></div></div>`;
+  const view=$('.view',main),look=k=>{const h=$('img',view).clientHeight;view.scrollTop=h*LINE[k]-view.clientHeight*.4};
+  const val=k=>$('#i-'+k).value.trim();
+  function paint(){
+    const left=ORDER.filter(k=>['confirm','write'].includes(f[k].state)&&!(f[k].blank)),missing=NEED.filter(k=>f[k].blank&&!val(k)),ha=hectares(val('area')),big=ha>4.0001,codes=[];
+    for(const k of ORDER){const st=f[k].state,b=f[k].blank&&!val(k)&&NEED.includes(k),row=$('#f-'+k);row.className='f '+(b?'blocked':st);
+      $('.a',row).innerHTML=b?'<span class="s">Blank on the title</span>':st==='filled'?'<span class="s">Read by Patram</span>':st==='done'?`<span class="s">${val(k)===f[k].value?'Confirmed':'Corrected'}</span>`:`<button data-k="${k}">${st==='write'?'Save':'Confirm'}</button>`}
+    const why=[...missing.map(k=>`The title has no ${NAMES[k].toLowerCase()}.`),...unsigned.map(k=>sig[k]===false?`The ${OFFICERS[k].toLowerCase()} has not signed the title.`:`Check whether the ${OFFICERS[k].toLowerCase()} signed.`),...(big?['The area is above 4 hectares, the limit for one title.']:[])];
+    $('#stop').innerHTML=why.length?`<div class="stop">${why.map(esc).join('<br>')}<small>Ask the issuing office to complete the title. The request is below.</small></div>`:'';
+    const ready=!left.length&&!why.length;main.className=why.length?'title_defect':ready?'clear':'draft';
+    $('#h').textContent=why.length?'This title cannot be entered yet':ready?'Ready for the land office':`${left.length} answer${left.length>1?'s':''} for you to check`;
+    $('#w').textContent=why.length?'Haq found what is missing before the paper reached the land office.':ready?'Every answer is read or confirmed. An officer must still approve the entry.':`Patram filled ${auto} answers and the signatures. Names and places always need a person, because they are the hardest to read.`;
+    if(why.length)letter(why,true);else if(ready)record(ha);else $('#out').innerHTML='';
+  }
+  function text(why,blocked){
+    const v=k=>val(k)||'____________',where=`${v('village')}, ${v('tehsil')}, ${v('district')}`;
+    return blocked?{en:`To: The District Level Committee (Forest Rights), ${v('district')}\nSubject: Forest rights title that cannot be entered in the land record\n\nThe title of ${v('holders')}, village ${where}, cannot be entered in the land record for this reason:\n\n${why.map((w,i)=>`${i+1}. ${w}`).join('\n')}\n\nPlease complete the title so that the right can be recorded. A copy is attached.\n\nName and signature: ____________    Date: ____________`}
+    :{en:`To: The Tehsildar, ${v('tehsil')}, ${v('district')}\nSubject: Entry of a forest rights title in the land record\n\nPlease enter the forest rights title of ${v('holders')}, village ${where}, in the land record.\n\nArea: ${v('area')}\nPlot number: ${v('khasra')}\n\nRule 12A(9) of the Forest Rights Rules asks for recognised rights to be entered in the revenue and forest records within three months at most.\n\nA copy of the title and the draft record are attached.\n\nName and signature: ____________    Date: ____________`,
+      hi:`सेवा में: तहसीलदार, ${v('tehsil')}, ${v('district')}\nविषय: वन अधिकार हक पत्र की भू-अभिलेख में प्रविष्टि\n\n${v('holders')}, ग्राम ${where} के वन अधिकार हक पत्र की प्रविष्टि भू-अभिलेख में की जाए।\n\nक्षेत्रफल: ${v('area')}\nखसरा/प्लॉट संख्या: ${v('khasra')}\n\nवन अधिकार नियमों के नियम 12क(9) के अनुसार मान्य अधिकार अधिकतम तीन माह के भीतर राजस्व एवं वन अभिलेखों में दर्ज किए जाने हैं।\n\nहक पत्र की प्रति एवं प्रारूप अभिलेख संलग्न हैं।\n\nनाम एवं हस्ताक्षर: ____________    दिनांक: ____________`};
+  }
+  const letterBox=(t,title)=>`<h2>${title}</h2><div class="bar">${t.hi?'<button data-l="en" aria-pressed="true">English</button><button data-l="hi" aria-pressed="false">हिन्दी</button>':''}<button class="push" data-print>Print</button></div><textarea aria-label="${title}" spellcheck="false">${esc(t.en)}</textarea>`;
+  function wire(t){const o=$('#out');o.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{t[lang]=$('textarea',o).value;lang=b.dataset.l;$('textarea',o).value=t[lang];o.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x===b))});o.querySelectorAll('[data-print]').forEach(b=>b.onclick=()=>print())}
+  function letter(why){lang='en';const t=text(why,true);$('#out').innerHTML=letterBox(t,'Request to the issuing office');wire(t)}
+  function record(ha){
+    lang='en';const t=text([],false),R=[['Village',val('village')],['Gram Panchayat',val('gp')],['Tehsil',val('tehsil')],['District',val('district')],['Right holders',val('holders')],['Father or mother',val('parent')],['Family members',val('dependents')],['Category',val('category')],['Address',val('address')],['Plot number',val('khasra')],['Area in acres',ha==null?'':(ha/.404686).toFixed(2)],['Area in hectares',ha==null?'':ha.toFixed(3)],['Conditions','Heritable, but not transferable or alienable'],['Officer’s signature and seal','']];
+    $('#out').innerHTML=`<h2>Draft land record</h2><div class="bar"><button id="csv">Download for the computer record</button><button class="push" data-print>Print</button></div><div class="ror"><h3>Record of Rights: draft</h3><p>Forest Rights Rules, Rule 8(f) and (g). Not valid until an officer approves it.</p><table>${R.map(([a,b])=>`<tr><th scope="row">${a}</th><td>${esc(b)||'&nbsp;'}</td></tr>`).join('')}</table></div><div style="margin-top:26px">${letterBox(t,'Request to enter it')}</div>`;
+    wire(t);$('#csv').onclick=()=>{const q=x=>'"'+String(x).replace(/^[=+@-]/,"'$&").replace(/"/g,'""')+'"',rows=R.slice(0,-1),a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(x=>q(x[0])).join(',')+'\r\n'+rows.map(x=>q(x[1])).join(',')+'\r\n'],{type:'text/csv'}));a.download='draft-land-record.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+  }
+  const save=k=>{if(!val(k)){$('#i-'+k).focus();return}f[k].state='done';f[k].blank=false;paint();const next=ORDER.find(x=>['confirm','write'].includes(f[x].state));if(next){$('#i-'+next).focus({preventScroll:true});$('#f-'+next).scrollIntoView({block:'nearest'})}else $('#out').scrollIntoView({block:'start',behavior:'smooth'})};
+  for(const k of ORDER){const i=$('#i-'+k);f[k].blank=r.entry.blockers.some(b=>b.code==='missing_'+k);if(f[k].blank){i.readOnly=true;i.placeholder='Nothing written here'}i.onfocus=()=>look(k);i.onkeydown=e=>{if(e.key==='Enter'&&f[k].state!=='filled')save(k)};i.oninput=()=>{if(f[k].state==='filled'||f[k].state==='done'){f[k].state='confirm';paint()}}}
+  main.onclick=e=>{const b=e.target.closest('[data-k]');if(b)save(b.dataset.k)};
+  paint();$('img',view).onload=()=>look('holders');scrollTo(0,0);
+}
 const why={right_lost:'The title and the computerised record do not agree. Compare the papers, then send the correction request.',title_defect:'Resolve this with the issuing office before the title is entered in the land record.',needs_person:'Patram could not read a deciding field with confidence, so nothing was guessed.',clear:'Every holder, the area and the plot number agree. No action needed.'};
 function rows(r){
   const lost=new Set(r.lost),pairs=r.pairs,extra=r.extra;
@@ -69,6 +124,7 @@ function rows(r){
   return `<tr><th scope="row">Holders</th><td class="t">${L}</td><td class="r">${R}</td></tr>`+row('Area','area','area_changed')+row('Plot','khasra','khasra_changed')+row('Village','village','village_changed');
 }
 function show(r,images){
+  main.onclick=null;if(r.entry)return enter(r,images);
   main.className=r.status;let lang='en';
   main.innerHTML=`<h1>${esc(headline(r))}</h1><p class="why">${why[r.status]}</p>
   <div class="papers">${[['title','Forest rights title'],['record','Land record']].map(([k,n])=>`<figure><figcaption>${n}</figcaption><button data-src="${esc(images[k])}" aria-label="Enlarge the ${n.toLowerCase()}"><img src="${esc(images[k])}" alt="${n}"></button></figure>`).join('')}
@@ -80,19 +136,19 @@ function show(r,images){
   if($('#print'))$('#print').onclick=()=>print();scrollTo(0,0);
 }
 zoom.onclick=()=>zoom.close();
-async function open(id){document.querySelectorAll('.file').forEach(b=>b.setAttribute('aria-current',b.dataset.id===id));const s=samples.find(s=>s.id===id);show(s.result?structuredClone(s.result):await(await fetch('/api/sample/'+id)).json(),s.result?s.images:{title:'/pages/'+s.images.title,record:'/pages/'+s.images.record})}
+async function open(id){document.querySelectorAll('.file').forEach(b=>b.setAttribute('aria-current',b.dataset.id===id));const s=samples.find(s=>s.id===id);show(s.result?structuredClone(s.result):await(await fetch('/api/sample/'+id)).json(),s.result?s.images:Object.fromEntries(Object.entries(s.images).map(([k,v])=>[k,'/pages/'+v])))}
 function form(){
   document.querySelectorAll('.file').forEach(b=>b.setAttribute('aria-current',false));main.className='';
-  main.innerHTML=`<div class="up"><h1>Check a new title</h1><p class="why">Add a photo of the title and a photo of the land record. Use specimens or papers you have permission to process.</p>
+  main.innerHTML=`<div class="up"><h1>Add a new title</h1><p class="why">Add a photo of the paper title. If the family is already in the land record, add a photo of that too, and Haq compares them. Use specimens or papers you have permission to process.</p>
   ${live?'':'<p class="err">No Patram server is set. Add its address and key to .env, then restart the app.</p>'}
-  <label>Forest rights title<input type="file" id="ft" accept="image/*"></label><label>Land record<input type="file" id="fr" accept="image/*"></label><button class="go" id="go" ${live?'':'disabled'}>Check title</button><p id="msg"></p></div>`;
+  <label>Forest rights title<input type="file" id="ft" accept="image/*"></label><label>Land record, if there is one<input type="file" id="fr" accept="image/*"></label><button class="go" id="go" ${live?'':'disabled'}>Read title</button><p id="msg"></p></div>`;
   $('#go').onclick=async()=>{const read=f=>new Promise(ok=>{const r=new FileReader;r.onload=()=>ok(r.result);r.readAsDataURL(f)}),a=$('#ft').files[0],b=$('#fr').files[0],m=$('#msg');
-    if(!a||!b){m.className='err';m.textContent='Choose both photos first.';return}
-    m.className='';m.textContent='Patram is reading both pages.';$('#go').disabled=true;const images={title:await read(a),record:await read(b)};
+    if(!a){m.className='err';m.textContent='Choose a photo of the title first.';return}
+    m.className='';m.textContent=b?'Patram is reading both pages.':'Patram is reading the title.';$('#go').disabled=true;const images={title:await read(a),...(b?{record:await read(b)}:{})};
     try{const r=await(await fetch('/api/check',{method:'POST',body:JSON.stringify(images)})).json();if(r.error)throw Error(r.error);show(r,images)}catch(e){m.className='err';m.textContent=e.message;$('#go').disabled=false}}
 }
 document.addEventListener('click',e=>{if(e.target.id==='new')form()});
-(window.DEMO?Promise.resolve(window.DEMO):fetch('/api/samples').then(r=>r.json())).then(d=>{if(d.static)$('#new').outerHTML='<p style="color:#b7cebf;margin:20px 8px;line-height:1.35">Every page here is an invented specimen, shown with the answers Patram 1.5 gave. To check your own papers, run the app from the repository.</p>';samples=d.samples;live=d.live;$('#files').innerHTML=samples.map(s=>`<button class="file" data-id="${s.id}" data-s="${s.status}">${esc(s.name)}<small>${esc(s.note)}</small></button>`).join('');document.querySelectorAll('.file').forEach(b=>b.onclick=()=>open(b.dataset.id));samples.length?open(samples[0].id):form()});
+(window.DEMO?Promise.resolve(window.DEMO):fetch('/api/samples').then(r=>r.json())).then(d=>{if(d.static)$('#new').outerHTML='<p style="color:#b7cebf;margin:20px 8px;line-height:1.35">Every page here is an invented specimen, shown with the answers Patram 1.5 gave. To check your own papers, run the app from the repository.</p>';samples=d.samples;live=d.live;const item=s=>`<button class="file" data-id="${s.id}" data-s="${s.status}">${esc(s.name)}<small>${esc(s.note)}</small></button>`;$('#files').innerHTML='<h2>Not in the land record yet</h2>'+samples.filter(s=>!s.images.record).map(item).join('')+'<h2>Already entered: compare</h2>'+samples.filter(s=>s.images.record).map(item).join('');document.querySelectorAll('.file').forEach(b=>b.onclick=()=>open(b.dataset.id));samples.length?open(samples[0].id):form()});
 </script>
 </body>
 </html>

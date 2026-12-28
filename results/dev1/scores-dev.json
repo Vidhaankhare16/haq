@@ -1,0 +1,1245 @@
+{
+ "baseline": {
+  "cases": 16,
+  "right": 13,
+  "right_verdict": 14,
+  "wrongly_named": 2,
+  "to_person": 1,
+  "lost_total": 6,
+  "lost_found": 5,
+  "lost_found_or_flagged": 6,
+  "passed_as_clear_wrongly": 1,
+  "false_alarm": 1,
+  "fields": {
+   "title.holders": 62.5,
+   "title.area": 93.8,
+   "title.khasra": 100.0,
+   "title.dependents": 81.2,
+   "title.parent": 62.5,
+   "title.village": 100.0,
+   "title.gp": 93.8,
+   "title.tehsil": 100.0,
+   "title.district": 100.0,
+   "title.category": 100.0,
+   "title.signatures": 97.9,
+   "record.holders": 87.5,
+   "record.area": 100.0,
+   "record.khasra": 100.0,
+   "record.village": 93.8
+  },
+  "field_accuracy": {
+   "hi": 82.5,
+   "en": 96.2,
+   "all": 89.4
+  },
+  "by_problem": {
+   "area_reduced": "1/1",
+   "clear": "2/2",
+   "clear_acres": "1/1",
+   "clear_cross_script": "1/1",
+   "clear_respelled": "1/1",
+   "holder_dropped": "2/2",
+   "khasra_changed": "1/1",
+   "no_khasra": "1/1",
+   "over_limit": "1/1",
+   "stained": "1/2",
+   "unsigned": "0/1",
+   "wife_dropped": "1/2"
+  },
+  "wrong": [
+   {
+    "id": "dev-02",
+    "problem": "stained",
+    "language": "en",
+    "want": "needs_person",
+    "got": "right_lost",
+    "findings": [
+     "The title gives 2308.000 ha. An individual title cannot exceed 4 ha.",
+     "The title names Sukwaro Bai Netam. The land record does not.",
+     "'Ramdas Netam Bai' on the title and 'Budhram Netam' in the land record do not match. Check whether they are the same person.",
+     "'Mangli Bai Netam' on the title and 'Jamuna Bai Netam' in the land record do not match. Check whether they are the same person.",
+     "The title gives 2308.000 ha. The land record gives 2.308 ha, 2305.692 ha less."
+    ]
+   },
+   {
+    "id": "dev-09",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names सुखलाल उडके. The land record does not.",
+     "'लेह उडके, सुकवारो बाई उडके' on the title and 'जेठू उइके' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "dev-14",
+    "problem": "unsigned",
+    "language": "en",
+    "want": "title_defect",
+    "got": "clear",
+    "findings": []
+   }
+  ],
+  "seconds_per_case": 34.7,
+  "readings": {
+   "dev-01": {
+    "title": {
+     "holders": [
+      "जेठू नेताम",
+      "सुखलाल नेताम",
+      "मंगल नेताम"
+     ],
+     "parent": "बुधराम नेताम",
+     "dependents": [
+      "सीता बाई नेताम",
+      "सुकवारो बाई नेताम"
+     ],
+     "address": "जामुनपानी, पोस्ट अमझिरी",
+     "village": "जामुनपानी",
+     "gp": "अमझिरी",
+     "tehsil": "मोतीनगर",
+     "district": "बनापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.241 हेक्टेयर",
+     "khasra": "140/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जामुनपानी",
+     "holders": [
+      "जेठू नेताम",
+      "सुखलाल नेताम",
+      "मंगल नेताम"
+     ],
+     "khasra": "140/7",
+     "area": "1.241 हेक्टेयर"
+    }
+   },
+   "dev-02": {
+    "title": {
+     "holders": [
+      "Ramdas Netam Bai",
+      "Sukwaro Bai Netam",
+      "Mangli Bai Netam"
+     ],
+     "parent": "Ramdas Netam",
+     "dependents": [
+      "Sukwaro Bai Netam",
+      "Mangli Bai Netam"
+     ],
+     "address": "Jamunpani, Post Amjhiri",
+     "village": "Jamunpani",
+     "gp": "Amjhiri",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "2308 hectare",
+     "khasra": "707/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Jamunpani",
+     "holders": [
+      "Budhram Netam",
+      "Jamuna Bai Netam"
+     ],
+     "khasra": "707/4",
+     "area": "2.308 hectare"
+    }
+   },
+   "dev-03": {
+    "title": {
+     "holders": [
+      "सुखलाल मरकाम",
+      "मंगली बाई मरकाम"
+     ],
+     "parent": "लेठू मरकाम",
+     "dependents": [
+      "सीता बाई मरकाम",
+      "मंगली बाई मरकाम"
+     ],
+     "address": "जामुनपानी, पोस्ट बांधाटोला",
+     "village": "जामुनपानी",
+     "gp": "बांधाटोला",
+     "tehsil": "सालहेवाड़ा",
+     "district": "बनापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "8.25 एकड़",
+     "khasra": null,
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जामुनपानी",
+     "holders": [
+      "सुखलाल मरकाम",
+      "मंगली बाई मरकाम"
+     ],
+     "khasra": "836/7",
+     "area": "3.339 हेक्टेयर"
+    }
+   },
+   "dev-04": {
+    "title": {
+     "holders": [
+      "Mangal Netam",
+      "Phulo Bai Netam"
+     ],
+     "parent": "Sukhlal Netam",
+     "dependents": [
+      "Sita Bai Netam",
+      "Jamuna Bai Netam"
+     ],
+     "address": "Jamunpani, Post Kosamdihi",
+     "village": "Jamunpani",
+     "gp": "Kosamdihi",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "4.882 hectare",
+     "khasra": "206/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Jamunpani",
+     "holders": [
+      "Mangal Netam",
+      "Phulo Bai Netam"
+     ],
+     "khasra": "206/8",
+     "area": "4.882 hectare"
+    }
+   },
+   "dev-05": {
+    "title": {
+     "holders": [
+      "फागू उड़के",
+      "जेहू उड़के"
+     ],
+     "parent": "मंगल उड़के",
+     "dependents": [
+      "सीता बाई उड़के",
+      "जमुना बाई उड़के"
+     ],
+     "address": "अमझिरी, पोस्ट बांधाटोला",
+     "village": "अमझिरी",
+     "gp": "बांधाटोला",
+     "tehsil": "मोतीनगर",
+     "district": "बनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.290 हेक्टेयर",
+     "khasra": "965/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "वनपुर",
+     "holders": [
+      "फागू उडके"
+     ],
+     "khasra": "965/4",
+     "area": "2.290 हेक्टेयर"
+    }
+   },
+   "dev-06": {
+    "title": {
+     "holders": [
+      "Sukhlal Markam",
+      "Jamuna Bai Markam"
+     ],
+     "parent": "Budhram Markam",
+     "dependents": [
+      "Sukwaro Bai Markam",
+      "Phulo Bai Markam"
+     ],
+     "address": "Bandhatola, Post Kosamdihi",
+     "village": "Bandhatola",
+     "gp": "Kosamdihi",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "7.47 acre",
+     "khasra": "333/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bandhatola",
+     "holders": [
+      "Sukhlal Markam",
+      "Jamuna Bai Markam"
+     ],
+     "khasra": "333/3",
+     "area": "3.023 hectare"
+    }
+   },
+   "dev-07": {
+    "title": {
+     "holders": [
+      "जैदू नेताम",
+      "बुधराम नेताम"
+     ],
+     "parent": "मंगल नेताम",
+     "dependents": [
+      "मंगली बाई नेताम",
+      "सीता बाई नेताम"
+     ],
+     "address": "कोसमडीही, पोस्ट अमडीरी",
+     "village": "कोसमडीही",
+     "gp": "अमडीरी",
+     "tehsil": "मोतीनगर",
+     "district": "वनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.401 हेक्टेयर",
+     "khasra": "461/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "कोसमडीही",
+     "holders": [
+      "जेठू नेताम"
+     ],
+     "khasra": "461/6",
+     "area": "3.401 हेक्टेयर"
+    }
+   },
+   "dev-08": {
+    "title": {
+     "holders": [
+      "Jethu Uikey",
+      "Phulo Bai Uikey"
+     ],
+     "parent": "Mangal Uikey",
+     "dependents": [
+      "Jamuna Bai Uikey",
+      "Phulo Bai Uikey"
+     ],
+     "address": "Amjhiri, Post Bandhatola",
+     "village": "Amjhiri",
+     "gp": "Bandhatola",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "0.624 hectare",
+     "khasra": "82/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Amjhiri",
+     "holders": [
+      "Jethu Uikey",
+      "Phulo Bai Uikey"
+     ],
+     "khasra": "82/1",
+     "area": "0.328 hectare"
+    }
+   },
+   "dev-09": {
+    "title": {
+     "holders": [
+      "लेह उडके, सुकवारो बाई उडके",
+      "सुखलाल उडके"
+     ],
+     "parent": "सुखलाल उडके",
+     "dependents": [
+      "नमुना बाई उडके",
+      "मंगली बाई उडके"
+     ],
+     "address": "बांधाटोला, पोस्ट अमझिरी",
+     "village": "बांधाटोला",
+     "gp": "अमझिरी",
+     "tehsil": "मोतीनगर",
+     "district": "वनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.187 हेक्टेयर",
+     "khasra": "512/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बांधाटोला",
+     "holders": [
+      "जेठू उइके"
+     ],
+     "khasra": "512/3",
+     "area": "3.187 हेक्टेयर"
+    }
+   },
+   "dev-10": {
+    "title": {
+     "holders": [
+      "Ramdas Markam Bai"
+     ],
+     "parent": "Ramdas Markam",
+     "dependents": [
+      "Mangli Bai Markam",
+      "Sukwaro Bai Markam"
+     ],
+     "address": "Kosamdihi, Post Jamunpani",
+     "village": "Kosamdihi",
+     "gp": "Jamunpani",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "0.837 hectare",
+     "khasra": "193/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Kosamdihi",
+     "holders": [
+      "Sukhlal Markam",
+      "Jamuna Bai Markam"
+     ],
+     "khasra": "193/9",
+     "area": "0.837 hectare"
+    }
+   },
+   "dev-11": {
+    "title": {
+     "holders": [
+      "रामदास मरकाम",
+      "सीता बाई मरकाम"
+     ],
+     "parent": "लेहू मरकाम",
+     "dependents": [
+      "फुलो बाई मरकाम",
+      "सुकवारो बाई मरकाम"
+     ],
+     "address": "कोसमडीही, पोस्ट बांधाटोला",
+     "village": "कोसमडीही",
+     "gp": "बांधाटोला",
+     "tehsil": "मोतीनगर",
+     "district": "बनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.318 हेक्टेयर",
+     "khasra": "786/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "कोसमडीही",
+     "holders": [
+      "रामदास मरकाम",
+      "सीता बाई मरकाम"
+     ],
+     "khasra": "876/4",
+     "area": "1.318 हेक्टेयर"
+    }
+   },
+   "dev-12": {
+    "title": {
+     "holders": [
+      "Mangal Netam",
+      "Sukwaro Bai Netam"
+     ],
+     "parent": "Sukhlal Netam",
+     "dependents": [
+      "Mangli Bai Netam",
+      "Sita Bai Netam"
+     ],
+     "address": "Jamunpani, Post Kosamdihi",
+     "village": "Jamunpani",
+     "gp": "Kosamdihi",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "0.917 hectare",
+     "khasra": "228/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जामुनपानी",
+     "holders": [
+      "मंगल नेताम",
+      "सुकवारो बाई नेताम"
+     ],
+     "khasra": "228/9",
+     "area": "0.917 हेक्टेयर"
+    }
+   },
+   "dev-13": {
+    "title": {
+     "holders": [
+      "रामदास उडके",
+      "फूलो बाई उडके"
+     ],
+     "parent": "सुखलाल उडके",
+     "dependents": [
+      "फूलो बाई उडके",
+      "जमुना बाई उडके"
+     ],
+     "address": "बांधाटोला, पोस्ट कोसमडीही",
+     "village": "बांधाटोला",
+     "gp": "कोसमडीही",
+     "tehsil": "मोतीनगर",
+     "district": "बनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.780 हेक्टेयर",
+     "khasra": "928/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बांधाटोला",
+     "holders": [
+      "रामदास उड़के"
+     ],
+     "khasra": "928/4",
+     "area": "0.780 हेक्टेयर"
+    }
+   },
+   "dev-14": {
+    "title": {
+     "holders": [
+      "Sukhlal Uikey",
+      "Mangli Bai Uikey"
+     ],
+     "parent": "Jethu Uikey",
+     "dependents": [
+      "Phulo Bai Uikey",
+      "Jamuna Bai Uikey"
+     ],
+     "address": "Jamunpani, Post Bandhatola",
+     "village": "Jamunpani",
+     "gp": "Bandhatola",
+     "tehsil": "Salhewada",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "6.33 acre",
+     "khasra": "943/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Jamunpani",
+     "holders": [
+      "Sukhlal Uikey",
+      "Mangli Bai Uikey"
+     ],
+     "khasra": "943/8",
+     "area": "2.562 hectare"
+    }
+   },
+   "dev-15": {
+    "title": {
+     "holders": [
+      "रामदास बैंगा",
+      "फुलो बाई बैंगा"
+     ],
+     "parent": "चेहू बैंगा",
+     "dependents": [
+      "फुलो बाई बैंगा",
+      "मंगली बाई बैंगा"
+     ],
+     "address": "लामुनपानी, पोस्ट अमझिरी",
+     "village": "लामुनपानी",
+     "gp": "अमझिरी",
+     "tehsil": "मोतीनगर",
+     "district": "वनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.19 एकड़",
+     "khasra": "325/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जामुनपानी",
+     "holders": [
+      "रामदास बैगा",
+      "फूलो बाई बैगा"
+     ],
+     "khasra": "325/1",
+     "area": "0.482 हेक्टेयर"
+    }
+   },
+   "dev-16": {
+    "title": {
+     "holders": [
+      "Mangal Ukey"
+     ],
+     "parent": "Ramdas Ukey",
+     "dependents": [
+      "Sita Bai Ukey",
+      "Jamuna Bai Ukey"
+     ],
+     "address": "Kosamdihi, Post Bandhatola",
+     "village": "Kosamdihi",
+     "gp": "Bandhatola",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "5.74 acre",
+     "khasra": "174/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Kosamdihi",
+     "holders": [
+      "Mangal Uikey"
+     ],
+     "khasra": "174/1",
+     "area": "2.323 hectare"
+    }
+   }
+  }
+ },
+ "haq": {
+  "cases": 16,
+  "right": 16,
+  "right_verdict": 16,
+  "wrongly_named": 0,
+  "to_person": 2,
+  "lost_total": 6,
+  "lost_found": 6,
+  "lost_found_or_flagged": 6,
+  "passed_as_clear_wrongly": 0,
+  "false_alarm": 0,
+  "fields": {
+   "title.holders": 75.0,
+   "title.area": 100.0,
+   "title.khasra": 100.0,
+   "title.dependents": 75.0,
+   "title.parent": 62.5,
+   "title.village": 100.0,
+   "title.gp": 93.8,
+   "title.tehsil": 100.0,
+   "title.district": 100.0,
+   "title.category": 100.0,
+   "title.signatures": 100.0,
+   "record.holders": 87.5,
+   "record.area": 100.0,
+   "record.khasra": 100.0,
+   "record.village": 93.8
+  },
+  "field_accuracy": {
+   "hi": 81.2,
+   "en": 100.0,
+   "all": 90.6
+  },
+  "by_problem": {
+   "area_reduced": "1/1",
+   "clear": "2/2",
+   "clear_acres": "1/1",
+   "clear_cross_script": "1/1",
+   "clear_respelled": "1/1",
+   "holder_dropped": "2/2",
+   "khasra_changed": "1/1",
+   "no_khasra": "1/1",
+   "over_limit": "1/1",
+   "stained": "2/2",
+   "unsigned": "1/1",
+   "wife_dropped": "2/2"
+  },
+  "wrong": [],
+  "seconds_per_case": 57.1,
+  "readings": {
+   "dev-01": {
+    "title": {
+     "holders": [
+      "जेठू नेताम",
+      "सुखलाल नेताम",
+      "मंगल नेताम"
+     ],
+     "parent": "बुधराम नेताम",
+     "dependents": [
+      "सीता बाई नेताम",
+      "सुकवारो बाई नेताम"
+     ],
+     "address": "जामुनपानी, पोस्ट अमझिरी",
+     "village": "जामुनपानी",
+     "gp": "अमझिरी",
+     "tehsil": "मोतीनगर",
+     "district": "बनापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.241 हेक्टेयर",
+     "khasra": "140/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जामुनपानी",
+     "holders": [
+      "जेठू नेताम",
+      "सुखलाल नेताम",
+      "मंगल नेताम"
+     ],
+     "khasra": "140/7",
+     "area": "1.241 हेक्टेयर"
+    }
+   },
+   "dev-02": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "Ramdas Netam",
+     "dependents": [
+      "Sukwaro Bai Netam",
+      "Mangli Bai Netam"
+     ],
+     "address": "Jamunpani, Post Amjhiri",
+     "village": "Jamunpani",
+     "gp": "Amjhiri",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "2.308 hectare",
+     "khasra": "707/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Jamunpani",
+     "holders": [
+      "Budhram Netam",
+      "Jamuna Bai Netam"
+     ],
+     "khasra": "707/4",
+     "area": "2.308 hectare"
+    }
+   },
+   "dev-03": {
+    "title": {
+     "holders": [
+      "सुखलाल मरकाम",
+      "मंगली बाई मरकाम"
+     ],
+     "parent": "लेठू मरकाम",
+     "dependents": [
+      "सीता बाई मरकाम",
+      "मंगली बाई मरकाम"
+     ],
+     "address": "जामुनपानी, पोस्ट बांधाटोला",
+     "village": "जामुनपानी",
+     "gp": "बांधाटोला",
+     "tehsil": "सालहेवाड़ा",
+     "district": "बनापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "8.25 एकड़",
+     "khasra": null,
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जामुनपानी",
+     "holders": [
+      "सुखलाल मरकाम",
+      "मंगली बाई मरकाम"
+     ],
+     "khasra": "836/7",
+     "area": "3.339 हेक्टेयर"
+    }
+   },
+   "dev-04": {
+    "title": {
+     "holders": [
+      "Mangal Netam",
+      "Phulo Bai Netam"
+     ],
+     "parent": "Sukhlal Netam",
+     "dependents": [
+      "Sita Bai Netam",
+      "Jamuna Bai Netam"
+     ],
+     "address": "Jamunpani, Post Kosamdihi",
+     "village": "Jamunpani",
+     "gp": "Kosamdihi",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "4.882 hectare",
+     "khasra": "206/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Jamunpani",
+     "holders": [
+      "Mangal Netam",
+      "Phulo Bai Netam"
+     ],
+     "khasra": "206/8",
+     "area": "4.882 hectare"
+    }
+   },
+   "dev-05": {
+    "title": {
+     "holders": [
+      "फागू उड़के",
+      "जेहू उड़के"
+     ],
+     "parent": "मंगल उड़के",
+     "dependents": [
+      "सीता बाई उड़के",
+      "जमुना बाई उड़के"
+     ],
+     "address": "अमझिरी, पोस्ट बांधाटोला",
+     "village": "अमझिरी",
+     "gp": "बांधाटोला",
+     "tehsil": "मोतीनगर",
+     "district": "बनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.290 हेक्टेयर",
+     "khasra": "965/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "वनपुर",
+     "holders": [
+      "फागू उडके"
+     ],
+     "khasra": "965/4",
+     "area": "2.290 हेक्टेयर"
+    }
+   },
+   "dev-06": {
+    "title": {
+     "holders": [
+      "Sukhlal Markam",
+      "Jamuna Bai Markam"
+     ],
+     "parent": "Budhram Markam",
+     "dependents": [
+      "Sukwaro Bai Markam",
+      "Phulo Bai Markam"
+     ],
+     "address": "Bandhatola, Post Kosamdihi",
+     "village": "Bandhatola",
+     "gp": "Kosamdihi",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "7.47 acre",
+     "khasra": "333/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bandhatola",
+     "holders": [
+      "Sukhlal Markam",
+      "Jamuna Bai Markam"
+     ],
+     "khasra": "333/3",
+     "area": "3.023 hectare"
+    }
+   },
+   "dev-07": {
+    "title": {
+     "holders": [
+      "जैदू नेताम",
+      "बुधराम नेताम"
+     ],
+     "parent": "मंगल नेताम",
+     "dependents": [
+      "मंगली बाई नेताम",
+      "सीता बाई नेताम"
+     ],
+     "address": "कोसमडीही, पोस्ट अमडीरी",
+     "village": "कोसमडीही",
+     "gp": "अमडीरी",
+     "tehsil": "मोतीनगर",
+     "district": "वनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.401 हेक्टेयर",
+     "khasra": "461/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "कोसमडीही",
+     "holders": [
+      "जेठू नेताम"
+     ],
+     "khasra": "461/6",
+     "area": "3.401 हेक्टेयर"
+    }
+   },
+   "dev-08": {
+    "title": {
+     "holders": [
+      "Jethu Uikey",
+      "Phulo Bai Uikey"
+     ],
+     "parent": "Mangal Uikey",
+     "dependents": [
+      "Jamuna Bai Uikey",
+      "Phulo Bai Uikey"
+     ],
+     "address": "Amjhiri, Post Bandhatola",
+     "village": "Amjhiri",
+     "gp": "Bandhatola",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "0.624 hectare",
+     "khasra": "82/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Amjhiri",
+     "holders": [
+      "Jethu Uikey",
+      "Phulo Bai Uikey"
+     ],
+     "khasra": "82/1",
+     "area": "0.328 hectare"
+    }
+   },
+   "dev-09": {
+    "title": {
+     "holders": [
+      "लेह उडके",
+      "सुकवारो बाई उडके"
+     ],
+     "parent": "सुखलाल उडके",
+     "dependents": [
+      "नमुना बाई उडके",
+      "मंगली बाई उडके"
+     ],
+     "address": "बांधाटोला, पोस्ट अमझिरी",
+     "village": "बांधाटोला",
+     "gp": "अमझिरी",
+     "tehsil": "मोतीनगर",
+     "district": "वनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.187 हेक्टेयर",
+     "khasra": "512/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बांधाटोला",
+     "holders": [
+      "जेठू उइके"
+     ],
+     "khasra": "512/3",
+     "area": "3.187 हेक्टेयर"
+    }
+   },
+   "dev-10": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "Ramdas Markam",
+     "dependents": [
+      "Mangli Bai Markam",
+      "Sukwaro Bai Markam"
+     ],
+     "address": "Kosamdihi, Post Jamunpani",
+     "village": "Kosamdihi",
+     "gp": "Jamunpani",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "0.837 hectare",
+     "khasra": "193/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Kosamdihi",
+     "holders": [
+      "Sukhlal Markam",
+      "Jamuna Bai Markam"
+     ],
+     "khasra": "193/9",
+     "area": "0.837 hectare"
+    }
+   },
+   "dev-11": {
+    "title": {
+     "holders": [
+      "रामदास मरकाम",
+      "सीता बाई मरकाम"
+     ],
+     "parent": "लेहू मरकाम",
+     "dependents": [
+      "फुलो बाई मरकाम",
+      "सुकवारो बाई मरकाम"
+     ],
+     "address": "कोसमडीही, पोस्ट बांधाटोला",
+     "village": "कोसमडीही",
+     "gp": "बांधाटोला",
+     "tehsil": "मोतीनगर",
+     "district": "बनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.318 हेक्टेयर",
+     "khasra": "786/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "कोसमडीही",
+     "holders": [
+      "रामदास मरकाम",
+      "सीता बाई मरकाम"
+     ],
+     "khasra": "876/4",
+     "area": "1.318 हेक्टेयर"
+    }
+   },
+   "dev-12": {
+    "title": {
+     "holders": [
+      "Mangal Netam",
+      "Sukwaro Bai Netam"
+     ],
+     "parent": "Sukhlal Netam",
+     "dependents": [
+      "Mangli Bai Netam",
+      "Sita Bai Netam"
+     ],
+     "address": "Jamunpani, Post Kosamdihi",
+     "village": "Jamunpani",
+     "gp": "Kosamdihi",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "0.917 hectare",
+     "khasra": "228/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जामुनपानी",
+     "holders": [
+      "मंगल नेताम",
+      "सुकवारो बाई नेताम"
+     ],
+     "khasra": "228/9",
+     "area": "0.917 हेक्टेयर"
+    }
+   },
+   "dev-13": {
+    "title": {
+     "holders": [
+      "रामदास उडके",
+      "फूलो बाई उडके"
+     ],
+     "parent": "सुखलाल उडके",
+     "dependents": [
+      "फूलो बाई उडके",
+      "जमुना बाई उडके"
+     ],
+     "address": "बांधाटोला, पोस्ट कोसमडीही",
+     "village": "बांधाटोला",
+     "gp": "कोसमडीही",
+     "tehsil": "मोतीनगर",
+     "district": "बनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.780 हेक्टेयर",
+     "khasra": "928/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बांधाटोला",
+     "holders": [
+      "रामदास उड़के"
+     ],
+     "khasra": "928/4",
+     "area": "0.780 हेक्टेयर"
+    }
+   },
+   "dev-14": {
+    "title": {
+     "holders": [
+      "Sukhlal Uikey",
+      "Mangli Bai Uikey"
+     ],
+     "parent": "Jethu Uikey",
+     "dependents": [
+      "Phulo Bai Uikey",
+      "Jamuna Bai Uikey"
+     ],
+     "address": "Jamunpani, Post Bandhatola",
+     "village": "Jamunpani",
+     "gp": "Bandhatola",
+     "tehsil": "Salhewada",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "6.33 acre",
+     "khasra": "943/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": false,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Jamunpani",
+     "holders": [
+      "Sukhlal Uikey",
+      "Mangli Bai Uikey"
+     ],
+     "khasra": "943/8",
+     "area": "2.562 hectare"
+    }
+   },
+   "dev-15": {
+    "title": {
+     "holders": [
+      "रामदास बैंगा",
+      "फुलो बाई बैंगा"
+     ],
+     "parent": "चेहू बैंगा",
+     "dependents": [
+      "अनुसूचित जनजाति"
+     ],
+     "address": "बामुनपानी, पोस्ट अमझिरी",
+     "village": "बमुनपानी",
+     "gp": "अमझिरी",
+     "tehsil": "मोतीनगर",
+     "district": "बनपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.19 एकड़",
+     "khasra": "325/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जामुनपानी",
+     "holders": [
+      "रामदास बैगा",
+      "फूलो बाई बैगा"
+     ],
+     "khasra": "325/1",
+     "area": "0.482 हेक्टेयर"
+    }
+   },
+   "dev-16": {
+    "title": {
+     "holders": [
+      "Mangal Ukey"
+     ],
+     "parent": "Ramdas Ukey",
+     "dependents": [
+      "Sita Bai Ukey",
+      "Jamuna Bai Ukey"
+     ],
+     "address": "Kosamdihi, Post Bandhatola",
+     "village": "Kosamdihi",
+     "gp": "Bandhatola",
+     "tehsil": "Motinagar",
+     "district": "Vanpur",
+     "category": "Scheduled Tribe",
+     "area": "5.74 acre",
+     "khasra": "174/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Kosamdihi",
+     "holders": [
+      "Mangal Uikey"
+     ],
+     "khasra": "174/1",
+     "area": "2.323 hectare"
+    }
+   }
+  }
+ }
+}

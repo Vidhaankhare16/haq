@@ -1,0 +1,213 @@
+[
+ {
+  "id": "dev-07",
+  "name": "जैदू नेताम",
+  "note": "कोसमडीही, वनपुर",
+  "images": {
+   "title": "dev/dev-07-title.jpg",
+   "record": "dev/dev-07-record.jpg"
+  },
+  "title": {
+   "holders": [
+    "जैदू नेताम",
+    "बुधराम नेताम"
+   ],
+   "parent": "मंगल नेताम",
+   "dependents": [
+    "मंगली बाई नेताम",
+    "सीता बाई नेताम"
+   ],
+   "address": "कोसमडीही, पोस्ट अमडीरी",
+   "village": "कोसमडीही",
+   "gp": "अमडीरी",
+   "tehsil": "मोतीनगर",
+   "district": "वनपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "3.401 हेक्टेयर",
+   "khasra": "461/6",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "village": "कोसमडीही",
+   "holders": [
+    "जेठू नेताम"
+   ],
+   "khasra": "461/6",
+   "area": "3.401 हेक्टेयर"
+  },
+  "seconds": 64.0
+ },
+ {
+  "id": "dev-02",
+  "name": "Budhram Netam",
+  "note": "Jamunpani, Vanpur",
+  "images": {
+   "title": "dev/dev-02-title.jpg",
+   "record": "dev/dev-02-record.jpg"
+  },
+  "title": {
+   "holders": "UNCLEAR",
+   "parent": "Ramdas Netam",
+   "dependents": [
+    "Sukwaro Bai Netam",
+    "Mangli Bai Netam"
+   ],
+   "address": "Jamunpani, Post Amjhiri",
+   "village": "Jamunpani",
+   "gp": "Amjhiri",
+   "tehsil": "Motinagar",
+   "district": "Vanpur",
+   "category": "Scheduled Tribe",
+   "area": "2.308 hectare",
+   "khasra": "707/4",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "village": "Jamunpani",
+   "holders": [
+    "Budhram Netam",
+    "Jamuna Bai Netam"
+   ],
+   "khasra": "707/4",
+   "area": "2.308 hectare"
+  },
+  "seconds": 46.2
+ },
+ {
+  "id": "dev-08",
+  "name": "Jethu Uikey",
+  "note": "Amjhiri, Vanpur",
+  "images": {
+   "title": "dev/dev-08-title.jpg",
+   "record": "dev/dev-08-record.jpg"
+  },
+  "title": {
+   "holders": [
+    "Jethu Uikey",
+    "Phulo Bai Uikey"
+   ],
+   "parent": "Mangal Uikey",
+   "dependents": [
+    "Jamuna Bai Uikey",
+    "Phulo Bai Uikey"
+   ],
+   "address": "Amjhiri, Post Bandhatola",
+   "village": "Amjhiri",
+   "gp": "Bandhatola",
+   "tehsil": "Motinagar",
+   "district": "Vanpur",
+   "category": "Scheduled Tribe",
+   "area": "0.624 hectare",
+   "khasra": "82/1",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "village": "Amjhiri",
+   "holders": [
+    "Jethu Uikey",
+    "Phulo Bai Uikey"
+   ],
+   "khasra": "82/1",
+   "area": "0.328 hectare"
+  },
+  "seconds": 47.5
+ },
+ {
+  "id": "dev-14",
+  "name": "Sukhlal Uikey",
+  "note": "Jamunpani, Vanpur",
+  "images": {
+   "title": "dev/dev-14-title.jpg",
+   "record": "dev/dev-14-record.jpg"
+  },
+  "title": {
+   "holders": [
+    "Sukhlal Uikey",
+    "Mangli Bai Uikey"
+   ],
+   "parent": "Jethu Uikey",
+   "dependents": [
+    "Phulo Bai Uikey",
+    "Jamuna Bai Uikey"
+   ],
+   "address": "Jamunpani, Post Bandhatola",
+   "village": "Jamunpani",
+   "gp": "Bandhatola",
+   "tehsil": "Salhewada",
+   "district": "Vanpur",
+   "category": "Scheduled Tribe",
+   "area": "6.33 acre",
+   "khasra": "943/8",
+   "signatures": {
+    "dfo": true,
+    "dtwo": false,
+    "collector": true
+   }
+  },
+  "record": {
+   "village": "Jamunpani",
+   "holders": [
+    "Sukhlal Uikey",
+    "Mangli Bai Uikey"
+   ],
+   "khasra": "943/8",
+   "area": "2.562 hectare"
+  },
+  "seconds": 48.0
+ },
+ {
+  "id": "dev-12",
+  "name": "Mangal Netam",
+  "note": "Jamunpani, Vanpur",
+  "images": {
+   "title": "dev/dev-12-title.jpg",
+   "record": "dev/dev-12-record.jpg"
+  },
+  "title": {
+   "holders": [
+    "Mangal Netam",
+    "Sukwaro Bai Netam"
+   ],
+   "parent": "Sukhlal Netam",
+   "dependents": [
+    "Mangli Bai Netam",
+    "Sita Bai Netam"
+   ],
+   "address": "Jamunpani, Post Kosamdihi",
+   "village": "Jamunpani",
+   "gp": "Kosamdihi",
+   "tehsil": "Motinagar",
+   "district": "Vanpur",
+   "category": "Scheduled Tribe",
+   "area": "0.917 hectare",
+   "khasra": "228/9",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "village": "जामुनपानी",
+   "holders": [
+    "मंगल नेताम",
+    "सुकवारो बाई नेताम"
+   ],
+   "khasra": "228/9",
+   "area": "0.917 हेक्टेयर"
+  },
+  "seconds": 49.6
+ }
+]

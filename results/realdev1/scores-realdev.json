@@ -1,0 +1,742 @@
+{
+ "baseline": {
+  "cases": 8,
+  "right": 3,
+  "right_verdict": 5,
+  "wrongly_named": 1,
+  "to_person": 2,
+  "lost_total": 4,
+  "lost_found": 3,
+  "lost_found_or_flagged": 4,
+  "passed_as_clear_wrongly": 0,
+  "false_alarm": 1,
+  "fields": {
+   "title.holders": 37.5,
+   "title.area": 87.5,
+   "title.khasra": 75.0,
+   "title.dependents": 12.5,
+   "title.parent": 12.5,
+   "title.village": 25.0,
+   "title.gp": 50.0,
+   "title.tehsil": 87.5,
+   "title.district": 37.5,
+   "title.category": 100.0,
+   "title.signatures": 95.8,
+   "record.holders": 87.5,
+   "record.area": 100.0,
+   "record.khasra": 100.0,
+   "record.village": 100.0
+  },
+  "field_accuracy": {
+   "hi": 52.5,
+   "all": 52.5
+  },
+  "by_problem": {
+   "clear": "0/2",
+   "holder_dropped": "0/1",
+   "khasra_changed": "1/1",
+   "stained": "1/1",
+   "unsigned": "0/1",
+   "wife_dropped": "1/2"
+  },
+  "wrong": [
+   {
+    "id": "realdev-01",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "right_lost",
+    "findings": [
+     "The title gives 245.000 ha. An individual title cannot exceed 4 ha.",
+     "The title gives 245.000 ha. The land record gives 2.450 ha, 242.550 ha less.",
+     "The title says village navahapur. The land record says naraharapur."
+    ]
+   },
+   {
+    "id": "realdev-02",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "'श्रीता अवरान' on the title and 'सीता जगत' in the land record do not match. Check whether they are the same person.",
+     "'उमित अवरान' on the title and 'भीम जगत' in the land record do not match. Check whether they are the same person.",
+     "The title says village dufarad. The land record says dhupagarh."
+    ]
+   },
+   {
+    "id": "realdev-03",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names अशा ध्रुव. The land record does not.",
+     "'रामकुमार ध्रुव' on the title and 'रामकुमार शूव' in the land record do not match. Check whether they are the same person.",
+     "The title gives plot 32/1. The land record gives plot 32/2."
+    ]
+   },
+   {
+    "id": "realdev-06",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names छांद्राम जगन्नाथ. The land record does not.",
+     "The title names अंजय जगन्नाथ. The land record does not.",
+     "'चित्राम जगन्नाथ' on the title and 'चितराम जगत' in the land record do not match. Check whether they are the same person.",
+     "The title says village baladevanagar. The land record says dhupagarh."
+    ]
+   },
+   {
+    "id": "realdev-08",
+    "problem": "unsigned",
+    "language": "hi",
+    "want": "title_defect",
+    "got": "right_lost",
+    "findings": [
+     "'बनवाहिना कोराम, मीना कोराम' on the title and 'बनवारीलाल कोराम' in the land record do not match. Check whether they are the same person.",
+     "'महेश कोराम' on the title and 'गीता कोराम' in the land record do not match. Check whether they are the same person.",
+     "The title gives plot 2117. The land record gives plot 211/7."
+    ]
+   }
+  ],
+  "seconds_per_case": 36.6,
+  "readings": {
+   "realdev-01": {
+    "title": {
+     "holders": [
+      "शिवराज कश्यप",
+      "विजय कश्यप"
+     ],
+     "parent": "विजय कश्यप",
+     "dependents": [
+      "गंगा कश्यप",
+      "सोनपति कश्यप"
+     ],
+     "address": "नवहपुर",
+     "village": "नवहपुर",
+     "gp": "बन्ददेवनचार",
+     "tehsil": "सीतापुर",
+     "district": "फतेहपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "245 हेक्टेयर",
+     "khasra": "172/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "शिवराज कश्यप",
+      "विजय कश्यप"
+     ],
+     "khasra": "172/1",
+     "area": "2.45 हेक्टेयर"
+    }
+   },
+   "realdev-02": {
+    "title": {
+     "holders": [
+      "उमित अवरान",
+      "श्रीता अवरान"
+     ],
+     "parent": "शंकर अवरान",
+     "dependents": [
+      "फूलमती अवरान",
+      "रा धीयारान"
+     ],
+     "address": "दुफ़ारद",
+     "village": "दुफ़ारद",
+     "gp": "नारायणपुर",
+     "tehsil": "फतेहपुर",
+     "district": "बरहपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.89 हेक्टेयर",
+     "khasra": "20/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "भीम जगत",
+      "सीता जगत"
+     ],
+     "khasra": "20/6",
+     "area": "1.89 हेक्टेयर"
+    }
+   },
+   "realdev-03": {
+    "title": {
+     "holders": [
+      "रामकुमार ध्रुव",
+      "अशा ध्रुव"
+     ],
+     "parent": "डुंकर ध्रुव",
+     "dependents": [
+      "शीता ध्रुव",
+      "अनुनीता ध्रुव"
+     ],
+     "address": "बनटेवनगर",
+     "village": "बनटेवनगर",
+     "gp": "सीतापुर",
+     "tehsil": "फरहपुर",
+     "district": "शामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.58 हेक्टेयर",
+     "khasra": "32/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बलदेवनगर",
+     "holders": [
+      "रामकुमार शूव"
+     ],
+     "khasra": "32/2",
+     "area": "3.58 हेक्टेयर"
+    }
+   },
+   "realdev-04": {
+    "title": {
+     "holders": [
+      "रामकुमार भट्ट",
+      "फूलमती भट्ट"
+     ],
+     "parent": "श्रीमती भट्ट",
+     "dependents": [
+      "सरस्वती जगत",
+      "उपा भट्ट"
+     ],
+     "address": "अग्रगढ़",
+     "village": "अग्रगढ़",
+     "gp": "अग्रगढ़",
+     "tehsil": "धूफगढ़",
+     "district": "नवदण्डपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.06 हेक्टेयर",
+     "khasra": "868/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "सीतापुर",
+     "holders": [
+      "रामकुमार जगत",
+      "फूलमती जगत"
+     ],
+     "khasra": "886/1",
+     "area": "2.06 हेक्टेयर"
+    }
+   },
+   "realdev-05": {
+    "title": {
+     "holders": [
+      "शंकर नेगी",
+      "लक्ष्मी नेगी"
+     ],
+     "parent": "परमादास नेगी",
+     "dependents": [
+      "कमला नेगी",
+      "कृष्णमती नेगी"
+     ],
+     "address": "धूफाड़",
+     "village": "धूफाड़",
+     "gp": "फारहपुर",
+     "tehsil": "बल्लदेवनगर",
+     "district": "नईपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.37 हेक्टेयर",
+     "khasra": "100/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "शंकर नेगी"
+     ],
+     "khasra": "100/5",
+     "area": "3.37 हेक्टेयर"
+    }
+   },
+   "realdev-06": {
+    "title": {
+     "holders": [
+      "चित्राम जगन्नाथ",
+      "छांद्राम जगन्नाथ",
+      "अंजय जगन्नाथ"
+     ],
+     "parent": "जगदीश जगन्नाथ",
+     "dependents": [
+      "गंगा जगन्नाथ",
+      "श्रुता जगन्नाथ"
+     ],
+     "address": "दूरभाष",
+     "village": "बलदेवनगर",
+     "gp": "जनकपुर",
+     "tehsil": "बलदेवनगर",
+     "district": "बिम्बनगर",
+     "category": "अनुसूचित जनजाति या अन्य परंपरागत वन निवासी",
+     "area": "0.55 हेक्टेयर",
+     "khasra": "277/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "चितराम जगत"
+     ],
+     "khasra": "277/3",
+     "area": "0.55 हेक्टेयर"
+    }
+   },
+   "realdev-07": {
+    "title": {
+     "holders": [
+      "किशन कश्यप",
+      "कश्यप"
+     ],
+     "parent": "शिवशंकर कश्यप",
+     "dependents": [
+      "मीना कश्यप",
+      "अशा कश्यप"
+     ],
+     "address": "नारायण",
+     "village": "नारायण",
+     "gp": "शमगढ़",
+     "tehsil": "सीतापुर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "110/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तारापुर",
+     "holders": [
+      "किशन कश्यप",
+      "कमला कश्यप"
+     ],
+     "khasra": "110/6",
+     "area": "0.70 हेक्टेयर"
+    }
+   },
+   "realdev-08": {
+    "title": {
+     "holders": [
+      "बनवाहिना कोराम, मीना कोराम",
+      "महेश कोराम"
+     ],
+     "parent": "महेश कोराम",
+     "dependents": [
+      "शुनीता कोराम",
+      "फूलमती कोराम"
+     ],
+     "address": "विजयनगर",
+     "village": "विजयनगर",
+     "gp": "बनदेवनगर",
+     "tehsil": "जनकपुर",
+     "district": "पटना",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.61 हेक्टेयर",
+     "khasra": "2117",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "विजयनगर",
+     "holders": [
+      "बनवारीलाल कोराम",
+      "गीता कोराम"
+     ],
+     "khasra": "211/7",
+     "area": "0.61 हेक्टेयर"
+    }
+   }
+  }
+ },
+ "haq": {
+  "cases": 8,
+  "right": 5,
+  "right_verdict": 7,
+  "wrongly_named": 1,
+  "to_person": 2,
+  "lost_total": 4,
+  "lost_found": 3,
+  "lost_found_or_flagged": 4,
+  "passed_as_clear_wrongly": 0,
+  "false_alarm": 0,
+  "fields": {
+   "title.holders": 37.5,
+   "title.area": 100.0,
+   "title.khasra": 75.0,
+   "title.dependents": 12.5,
+   "title.parent": 12.5,
+   "title.village": 37.5,
+   "title.gp": 50.0,
+   "title.tehsil": 62.5,
+   "title.district": 37.5,
+   "title.category": 100.0,
+   "title.signatures": 100.0,
+   "record.holders": 87.5,
+   "record.area": 100.0,
+   "record.khasra": 100.0,
+   "record.village": 100.0
+  },
+  "field_accuracy": {
+   "hi": 52.5,
+   "all": 52.5
+  },
+  "by_problem": {
+   "clear": "1/2",
+   "holder_dropped": "0/1",
+   "khasra_changed": "1/1",
+   "stained": "1/1",
+   "unsigned": "1/1",
+   "wife_dropped": "1/2"
+  },
+  "wrong": [
+   {
+    "id": "realdev-02",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "'श्रीता अवरान' on the title and 'सीता जगत' in the land record do not match. Check whether they are the same person.",
+     "'उमित अवरान' on the title and 'भीम जगत' in the land record do not match. Check whether they are the same person.",
+     "The title says village dufarad. The land record says dhupagarh."
+    ]
+   },
+   {
+    "id": "realdev-03",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names अशा ध्रुव. The land record does not.",
+     "'रामकुमार ध्रुव' on the title and 'रामकुमार शूव' in the land record do not match. Check whether they are the same person.",
+     "The title gives plot 32/1. The land record gives plot 32/2."
+    ]
+   },
+   {
+    "id": "realdev-06",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names छांद्राम जगन्नाथ. The land record does not.",
+     "The title names अंजय जगन्नाथ. The land record does not.",
+     "'चित्राम जगन्नाथ' on the title and 'चितराम जगत' in the land record do not match. Check whether they are the same person.",
+     "The title says village bimbanagar. The land record says dhupagarh."
+    ]
+   }
+  ],
+  "seconds_per_case": 60.2,
+  "readings": {
+   "realdev-01": {
+    "title": {
+     "holders": [
+      "शिवराज कश्यप",
+      "बिजय कश्यप"
+     ],
+     "parent": "उष्णदेव कश्यप",
+     "dependents": [
+      "गंगा कश्यप",
+      "सोनपति कश्यप"
+     ],
+     "address": "नईपुर",
+     "village": "नईपुर",
+     "gp": "बन्ददेवनचार",
+     "tehsil": "सीतापुर",
+     "district": "फतेहपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.45 हेक्टेयर",
+     "khasra": "172/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "शिवराज कश्यप",
+      "विजय कश्यप"
+     ],
+     "khasra": "172/1",
+     "area": "2.45 हेक्टेयर"
+    }
+   },
+   "realdev-02": {
+    "title": {
+     "holders": [
+      "उमित अवरान",
+      "श्रीता अवरान"
+     ],
+     "parent": "शंकर अवरान",
+     "dependents": [
+      "फूलमती अवरान",
+      "रा धीवरान"
+     ],
+     "address": "दुफ़ारद",
+     "village": "दुफ़ारद",
+     "gp": "नारायण",
+     "tehsil": "फतेहपुर",
+     "district": "बरहपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.89 हेक्टेयर",
+     "khasra": "20/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "भीम जगत",
+      "सीता जगत"
+     ],
+     "khasra": "20/6",
+     "area": "1.89 हेक्टेयर"
+    }
+   },
+   "realdev-03": {
+    "title": {
+     "holders": [
+      "रामकुमार ध्रुव",
+      "अशा ध्रुव"
+     ],
+     "parent": "डुंकर ध्रुव",
+     "dependents": [
+      "शीता ध्रुव",
+      "अनुनीता ध्रुव"
+     ],
+     "address": "बनटेवनगर",
+     "village": "बनटेवनगर",
+     "gp": "सीतापुर",
+     "tehsil": "फरहपुर",
+     "district": "शामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.58 हेक्टेयर",
+     "khasra": "32/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बलदेवनगर",
+     "holders": [
+      "रामकुमार शूव"
+     ],
+     "khasra": "32/2",
+     "area": "3.58 हेक्टेयर"
+    }
+   },
+   "realdev-04": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "श्रीमती भट्ट",
+     "dependents": [
+      "सरस्वती जगत",
+      "उपा भट्ट"
+     ],
+     "address": "अतिपुर",
+     "village": "अतिपुर",
+     "gp": "अतिपुर",
+     "tehsil": "दुर्गापुर",
+     "district": "अतिपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.06 हेक्टेयर",
+     "khasra": "868/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "सीतापुर",
+     "holders": [
+      "रामकुमार जगत",
+      "फूलमती जगत"
+     ],
+     "khasra": "886/1",
+     "area": "2.06 हेक्टेयर"
+    }
+   },
+   "realdev-05": {
+    "title": {
+     "holders": [
+      "शंकर नेगी",
+      "लक्ष्मी नेगी"
+     ],
+     "parent": "धूफ़ाद",
+     "dependents": [
+      "कमला नेगी",
+      "कृष्णमती नेगी"
+     ],
+     "address": "धूफ़ाद",
+     "village": "धूफ़ाद",
+     "gp": "फारहपुर",
+     "tehsil": "बल्लदेवनगर",
+     "district": "नईपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.37 हेक्टेयर",
+     "khasra": "100/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "शंकर नेगी"
+     ],
+     "khasra": "100/5",
+     "area": "3.37 हेक्टेयर"
+    }
+   },
+   "realdev-06": {
+    "title": {
+     "holders": [
+      "चित्राम जगन्नाथ",
+      "छांद्राम जगन्नाथ",
+      "अंजय जगन्नाथ"
+     ],
+     "parent": "जगदीश जगन्नाथ",
+     "dependents": [
+      "गंगा जगन्नाथ",
+      "श्रुता जगन्नाथ"
+     ],
+     "address": "खसरा क. 277/3, पूर्व : जंगल, पश्चिम : शाल",
+     "village": "बिम्बनगर",
+     "gp": "जनकपुर",
+     "tehsil": "कलेक्टर",
+     "district": "बिम्बनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.55 हेक्टेयर",
+     "khasra": "277/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "चितराम जगत"
+     ],
+     "khasra": "277/3",
+     "area": "0.55 हेक्टेयर"
+    }
+   },
+   "realdev-07": {
+    "title": {
+     "holders": [
+      "किशन कश्यप",
+      "कश्यप"
+     ],
+     "parent": "शिवशंकर कश्यप",
+     "dependents": [
+      "मीना कश्यप",
+      "अशा कश्यप"
+     ],
+     "address": "नारायण",
+     "village": "तागपुर",
+     "gp": "शमगढ़",
+     "tehsil": "सीतापुर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "110/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तारापुर",
+     "holders": [
+      "किशन कश्यप",
+      "कमला कश्यप"
+     ],
+     "khasra": "110/6",
+     "area": "0.70 हेक्टेयर"
+    }
+   },
+   "realdev-08": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "महेश कोराम",
+     "dependents": [
+      "शुनीता कोराम",
+      "फूलमती कोराम"
+     ],
+     "address": "विजयनगर",
+     "village": "विजयनगर",
+     "gp": "बनदेवनगर",
+     "tehsil": "जनकपुर",
+     "district": "पटना",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.61 हेक्टेयर",
+     "khasra": "UNCLEAR",
+     "signatures": {
+      "dfo": false,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "विजयनगर",
+     "holders": [
+      "बनवारीलाल कोराम",
+      "गीता कोराम"
+     ],
+     "khasra": "211/7",
+     "area": "0.61 हेक्टेयर"
+    }
+   }
+  }
+ }
+}

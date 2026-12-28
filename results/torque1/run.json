@@ -1,0 +1,16 @@
+{
+ "name": "torque1",
+ "quant": "fp16",
+ "jobs": 226,
+ "total_seconds": 656,
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "peak_gb": [
+  8.55,
+  9.66
+ ],
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

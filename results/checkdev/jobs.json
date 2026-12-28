@@ -1,0 +1,660 @@
+[
+ {
+  "id": "dev-01-title.jpg|91ce123a2b",
+  "case": "dev-01",
+  "kind": "own",
+  "names": [
+   "जेठू नेताम",
+   "सुखलाल नेताम",
+   "मंगल नेताम"
+  ],
+  "decoys": [
+   "रमेश नेताम",
+   "दिनेश नेताम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- रमेश नेताम\n- जेठू नेताम\n- दिनेश नेताम\n- सुखलाल नेताम\n- मंगल नेताम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-01-title.jpg|8006263cac",
+  "case": "dev-01",
+  "kind": "other",
+  "names": [
+   "सुखलाल मरकाम",
+   "मंगली बाई मरकाम"
+  ],
+  "decoys": [
+   "लता मरकाम",
+   "तुलसा मरकाम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- लता मरकाम\n- मंगली बाई मरकाम\n- सुखलाल मरकाम\n- तुलसा मरकाम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-02-title.jpg|1664e4e6e1",
+  "case": "dev-02",
+  "kind": "own",
+  "names": [
+   "Budhram Netam",
+   "Jamuna Bai Netam"
+  ],
+  "decoys": [
+   "Ramesh Netam",
+   "Tulsa Netam"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Budhram Netam\n- Jamuna Bai Netam\n- Tulsa Netam\n- Ramesh Netam\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-02-title.jpg|4aa1e7e08a",
+  "case": "dev-02",
+  "kind": "other",
+  "names": [
+   "Mangal Netam",
+   "Phulo Bai Netam"
+  ],
+  "decoys": [
+   "Gomti Netam",
+   "Dinesh Netam"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Phulo Bai Netam\n- Dinesh Netam\n- Gomti Netam\n- Mangal Netam\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-03-title.jpg|5e210687ac",
+  "case": "dev-03",
+  "kind": "own",
+  "names": [
+   "सुखलाल मरकाम",
+   "मंगली बाई मरकाम"
+  ],
+  "decoys": [
+   "गोमती मरकाम",
+   "कैलाश मरकाम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- गोमती मरकाम\n- मंगली बाई मरकाम\n- सुखलाल मरकाम\n- कैलाश मरकाम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-03-title.jpg|d05ccbeac2",
+  "case": "dev-03",
+  "kind": "other",
+  "names": [
+   "फागू उडके"
+  ],
+  "decoys": [
+   "गोमती उडके",
+   "कैलाश उडके"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- फागू उडके\n- कैलाश उडके\n- गोमती उडके\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-04-title.jpg|01129cd108",
+  "case": "dev-04",
+  "kind": "own",
+  "names": [
+   "Mangal Netam",
+   "Phulo Bai Netam"
+  ],
+  "decoys": [
+   "Tulsa Netam",
+   "Nirmala Netam"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Nirmala Netam\n- Phulo Bai Netam\n- Mangal Netam\n- Tulsa Netam\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-04-title.jpg|2f92d4fc37",
+  "case": "dev-04",
+  "kind": "other",
+  "names": [
+   "Sukhlal Markam",
+   "Jamuna Bai Markam"
+  ],
+  "decoys": [
+   "Harilal Markam",
+   "Kailash Markam"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Kailash Markam\n- Sukhlal Markam\n- Harilal Markam\n- Jamuna Bai Markam\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-05-title.jpg|d4b8ff70f6",
+  "case": "dev-05",
+  "kind": "own",
+  "names": [
+   "फागू उडके"
+  ],
+  "decoys": [
+   "पार्वती उडके",
+   "मोहन उडके"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- पार्वती उडके\n- मोहन उडके\n- फागू उडके\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-05-title.jpg|137311cd15",
+  "case": "dev-05",
+  "kind": "other",
+  "names": [
+   "जेठू नेताम"
+  ],
+  "decoys": [
+   "पार्वती नेताम",
+   "मोहन नेताम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- जेठू नेताम\n- मोहन नेताम\n- पार्वती नेताम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-06-title.jpg|42767b78b0",
+  "case": "dev-06",
+  "kind": "own",
+  "names": [
+   "Sukhlal Markam",
+   "Jamuna Bai Markam"
+  ],
+  "decoys": [
+   "Dinesh Markam",
+   "Mohan Markam"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Sukhlal Markam\n- Mohan Markam\n- Jamuna Bai Markam\n- Dinesh Markam\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-06-title.jpg|c5980e0910",
+  "case": "dev-06",
+  "kind": "other",
+  "names": [
+   "Jethu Uikey",
+   "Phulo Bai Uikey"
+  ],
+  "decoys": [
+   "Dinesh Uikey",
+   "Mohan Uikey"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Dinesh Uikey\n- Mohan Uikey\n- Jethu Uikey\n- Phulo Bai Uikey\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-07-title.jpg|9242538e3d",
+  "case": "dev-07",
+  "kind": "own",
+  "names": [
+   "जेठू नेताम"
+  ],
+  "decoys": [
+   "चंपा नेताम",
+   "रमेश नेताम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- चंपा नेताम\n- रमेश नेताम\n- जेठू नेताम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-07-title.jpg|dbacd2d3ca",
+  "case": "dev-07",
+  "kind": "other",
+  "names": [
+   "जेठू उइके"
+  ],
+  "decoys": [
+   "चंपा उइके",
+   "रमेश उइके"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- चंपा उइके\n- रमेश उइके\n- जेठू उइके\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-08-title.jpg|1ddeed0d18",
+  "case": "dev-08",
+  "kind": "own",
+  "names": [
+   "Jethu Uikey",
+   "Phulo Bai Uikey"
+  ],
+  "decoys": [
+   "Mohan Uikey",
+   "Lata Uikey"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Jethu Uikey\n- Mohan Uikey\n- Lata Uikey\n- Phulo Bai Uikey\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-08-title.jpg|967cdb0c6e",
+  "case": "dev-08",
+  "kind": "other",
+  "names": [
+   "Sukhlal Markam",
+   "Jamuna Bai Markam"
+  ],
+  "decoys": [
+   "Nirmala Markam",
+   "Lata Markam"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Sukhlal Markam\n- Jamuna Bai Markam\n- Nirmala Markam\n- Lata Markam\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-09-title.jpg|0d77446fd0",
+  "case": "dev-09",
+  "kind": "own",
+  "names": [
+   "जेठू उइके"
+  ],
+  "decoys": [
+   "चंपा उइके",
+   "रमेश उइके"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- जेठू उइके\n- चंपा उइके\n- रमेश उइके\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-09-title.jpg|fb3db48bfd",
+  "case": "dev-09",
+  "kind": "other",
+  "names": [
+   "रामदास मरकाम",
+   "सीता बाई मरकाम"
+  ],
+  "decoys": [
+   "चंपा मरकाम",
+   "गोमती मरकाम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- सीता बाई मरकाम\n- रामदास मरकाम\n- गोमती मरकाम\n- चंपा मरकाम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-10-title.jpg|b6c270c038",
+  "case": "dev-10",
+  "kind": "own",
+  "names": [
+   "Sukhlal Markam",
+   "Jamuna Bai Markam"
+  ],
+  "decoys": [
+   "Lata Markam",
+   "Harilal Markam"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Lata Markam\n- Jamuna Bai Markam\n- Harilal Markam\n- Sukhlal Markam\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-10-title.jpg|e083b8913c",
+  "case": "dev-10",
+  "kind": "other",
+  "names": [
+   "मंगल नेताम",
+   "सुकवारो बाई नेताम"
+  ],
+  "decoys": [
+   "रमेश नेताम",
+   "तुलसा नेताम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- रमेश नेताम\n- तुलसा नेताम\n- सुकवारो बाई नेताम\n- मंगल नेताम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-11-title.jpg|355c60c8c8",
+  "case": "dev-11",
+  "kind": "own",
+  "names": [
+   "रामदास मरकाम",
+   "सीता बाई मरकाम"
+  ],
+  "decoys": [
+   "गोमती मरकाम",
+   "दिनेश मरकाम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- गोमती मरकाम\n- दिनेश मरकाम\n- सीता बाई मरकाम\n- रामदास मरकाम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-11-title.jpg|4b0d787d2b",
+  "case": "dev-11",
+  "kind": "other",
+  "names": [
+   "रामदास उड़के"
+  ],
+  "decoys": [
+   "गोमती उड़के",
+   "दिनेश उड़के"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- गोमती उड़के\n- दिनेश उड़के\n- रामदास उड़के\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-12-title.jpg|6b710a6afc",
+  "case": "dev-12",
+  "kind": "own",
+  "names": [
+   "मंगल नेताम",
+   "सुकवारो बाई नेताम"
+  ],
+  "decoys": [
+   "हरिलाल नेताम",
+   "कैलाश नेताम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- मंगल नेताम\n- कैलाश नेताम\n- सुकवारो बाई नेताम\n- हरिलाल नेताम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-12-title.jpg|052c896b01",
+  "case": "dev-12",
+  "kind": "other",
+  "names": [
+   "Sukhlal Uikey",
+   "Mangli Bai Uikey"
+  ],
+  "decoys": [
+   "Harilal Uikey",
+   "Kailash Uikey"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Mangli Bai Uikey\n- Sukhlal Uikey\n- Harilal Uikey\n- Kailash Uikey\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-13-title.jpg|db24c13429",
+  "case": "dev-13",
+  "kind": "own",
+  "names": [
+   "रामदास उड़के"
+  ],
+  "decoys": [
+   "तुलसा उड़के",
+   "निर्मला उड़के"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- रामदास उड़के\n- निर्मला उड़के\n- तुलसा उड़के\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-13-title.jpg|203c81c566",
+  "case": "dev-13",
+  "kind": "other",
+  "names": [
+   "रामदास बैगा",
+   "फूलो बाई बैगा"
+  ],
+  "decoys": [
+   "तुलसा बैगा",
+   "निर्मला बैगा"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- निर्मला बैगा\n- तुलसा बैगा\n- फूलो बाई बैगा\n- रामदास बैगा\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-14-title.jpg|5c92635145",
+  "case": "dev-14",
+  "kind": "own",
+  "names": [
+   "Sukhlal Uikey",
+   "Mangli Bai Uikey"
+  ],
+  "decoys": [
+   "Dinesh Uikey",
+   "Mohan Uikey"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Mangli Bai Uikey\n- Mohan Uikey\n- Sukhlal Uikey\n- Dinesh Uikey\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-14-title.jpg|56bfc7cd7e",
+  "case": "dev-14",
+  "kind": "other",
+  "names": [
+   "Mangal Uikey"
+  ],
+  "decoys": [
+   "Dinesh Uikey",
+   "Mohan Uikey"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Mangal Uikey\n- Mohan Uikey\n- Dinesh Uikey\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-15-title.jpg|145f74f2e2",
+  "case": "dev-15",
+  "kind": "own",
+  "names": [
+   "रामदास बैगा",
+   "फूलो बाई बैगा"
+  ],
+  "decoys": [
+   "कैलाश बैगा",
+   "चंपा बैगा"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- कैलाश बैगा\n- रामदास बैगा\n- चंपा बैगा\n- फूलो बाई बैगा\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-15-title.jpg|c42c7fcab7",
+  "case": "dev-15",
+  "kind": "other",
+  "names": [
+   "जेठू नेताम",
+   "सुखलाल नेताम",
+   "मंगल नेताम"
+  ],
+  "decoys": [
+   "दिनेश नेताम",
+   "मोहन नेताम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- सुखलाल नेताम\n- जेठू नेताम\n- मंगल नेताम\n- दिनेश नेताम\n- मोहन नेताम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-16-title.jpg|0d2a773843",
+  "case": "dev-16",
+  "kind": "own",
+  "names": [
+   "Mangal Uikey"
+  ],
+  "decoys": [
+   "Champa Uikey",
+   "Ramesh Uikey"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Champa Uikey\n- Ramesh Uikey\n- Mangal Uikey\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "dev-16-title.jpg|88cdf591cd",
+  "case": "dev-16",
+  "kind": "other",
+  "names": [
+   "Budhram Netam",
+   "Jamuna Bai Netam"
+  ],
+  "decoys": [
+   "Kailash Netam",
+   "Champa Netam"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- Jamuna Bai Netam\n- Champa Netam\n- Budhram Netam\n- Kailash Netam\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-01-title.jpg|47a6e81fad",
+  "case": "realdev-01",
+  "kind": "own",
+  "names": [
+   "शिवराज कश्यप",
+   "विजय कश्यप"
+  ],
+  "decoys": [
+   "हरिलाल कश्यप",
+   "पार्वती कश्यप"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- विजय कश्यप\n- पार्वती कश्यप\n- हरिलाल कश्यप\n- शिवराज कश्यप\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-01-title.jpg|c66fbdc3ea",
+  "case": "realdev-01",
+  "kind": "other",
+  "names": [
+   "भीम जगत",
+   "सीता जगत"
+  ],
+  "decoys": [
+   "हरिलाल जगत",
+   "पार्वती जगत"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- सीता जगत\n- हरिलाल जगत\n- पार्वती जगत\n- भीम जगत\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-02-title.jpg|3fab42051b",
+  "case": "realdev-02",
+  "kind": "own",
+  "names": [
+   "भीम जगत",
+   "सीता जगत"
+  ],
+  "decoys": [
+   "दिनेश जगत",
+   "निर्मला जगत"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- भीम जगत\n- निर्मला जगत\n- सीता जगत\n- दिनेश जगत\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-02-title.jpg|04f2c89691",
+  "case": "realdev-02",
+  "kind": "other",
+  "names": [
+   "रामकुमार शूव"
+  ],
+  "decoys": [
+   "दिनेश शूव",
+   "निर्मला शूव"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- रामकुमार शूव\n- निर्मला शूव\n- दिनेश शूव\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-03-title.jpg|e48c930004",
+  "case": "realdev-03",
+  "kind": "own",
+  "names": [
+   "रामकुमार शूव"
+  ],
+  "decoys": [
+   "पार्वती शूव",
+   "मोहन शूव"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- पार्वती शूव\n- रामकुमार शूव\n- मोहन शूव\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-03-title.jpg|71be2c266e",
+  "case": "realdev-03",
+  "kind": "other",
+  "names": [
+   "रामकुमार जगत",
+   "फूलमती जगत"
+  ],
+  "decoys": [
+   "पार्वती जगत",
+   "मोहन जगत"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- फूलमती जगत\n- मोहन जगत\n- पार्वती जगत\n- रामकुमार जगत\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-04-title.jpg|57ab7fa1ae",
+  "case": "realdev-04",
+  "kind": "own",
+  "names": [
+   "रामकुमार जगत",
+   "फूलमती जगत"
+  ],
+  "decoys": [
+   "कैलाश जगत",
+   "चंपा जगत"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- कैलाश जगत\n- रामकुमार जगत\n- चंपा जगत\n- फूलमती जगत\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-04-title.jpg|5560e474f3",
+  "case": "realdev-04",
+  "kind": "other",
+  "names": [
+   "शंकर नेगी"
+  ],
+  "decoys": [
+   "कैलाश नेगी",
+   "चंपा नेगी"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- शंकर नेगी\n- कैलाश नेगी\n- चंपा नेगी\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-05-title.jpg|a16787e568",
+  "case": "realdev-05",
+  "kind": "own",
+  "names": [
+   "शंकर नेगी"
+  ],
+  "decoys": [
+   "निर्मला नेगी",
+   "अर्जुन नेगी"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- शंकर नेगी\n- निर्मला नेगी\n- अर्जुन नेगी\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-05-title.jpg|d9e1bd73fc",
+  "case": "realdev-05",
+  "kind": "other",
+  "names": [
+   "चितराम जगत"
+  ],
+  "decoys": [
+   "निर्मला जगत",
+   "अर्जुन जगत"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- निर्मला जगत\n- चितराम जगत\n- अर्जुन जगत\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-06-title.jpg|b3373906f2",
+  "case": "realdev-06",
+  "kind": "own",
+  "names": [
+   "चितराम जगत"
+  ],
+  "decoys": [
+   "मोहन जगत",
+   "लता जगत"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- लता जगत\n- मोहन जगत\n- चितराम जगत\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-06-title.jpg|772b2c81a4",
+  "case": "realdev-06",
+  "kind": "other",
+  "names": [
+   "किशन कश्यप",
+   "कमला कश्यप"
+  ],
+  "decoys": [
+   "मोहन कश्यप",
+   "लता कश्यप"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- किशन कश्यप\n- लता कश्यप\n- मोहन कश्यप\n- कमला कश्यप\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-07-title.jpg|3ad630cc42",
+  "case": "realdev-07",
+  "kind": "own",
+  "names": [
+   "किशन कश्यप",
+   "कमला कश्यप"
+  ],
+  "decoys": [
+   "चंपा कश्यप",
+   "रमेश कश्यप"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- किशन कश्यप\n- रमेश कश्यप\n- कमला कश्यप\n- चंपा कश्यप\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-07-title.jpg|636318ddfa",
+  "case": "realdev-07",
+  "kind": "other",
+  "names": [
+   "बनवारीलाल कोराम",
+   "गीता कोराम"
+  ],
+  "decoys": [
+   "गोमती कोराम",
+   "पार्वती कोराम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- पार्वती कोराम\n- गोमती कोराम\n- बनवारीलाल कोराम\n- गीता कोराम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-08-title.jpg|964d1ec94b",
+  "case": "realdev-08",
+  "kind": "own",
+  "names": [
+   "बनवारीलाल कोराम",
+   "गीता कोराम"
+  ],
+  "decoys": [
+   "मोहन कोराम",
+   "लता कोराम"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- लता कोराम\n- मोहन कोराम\n- बनवारीलाल कोराम\n- गीता कोराम\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ },
+ {
+  "id": "realdev-08-title.jpg|bd020675c5",
+  "case": "realdev-08",
+  "kind": "other",
+  "names": [
+   "शिवराज कश्यप",
+   "विजय कश्यप"
+  ],
+  "decoys": [
+   "अर्जुन कश्यप",
+   "गोमती कश्यप"
+  ],
+  "prompt": "Look only at the names written on line 1 of this form. Which of the names in this list are written there? Compare the letters carefully. Some names in the list are not on the form.\n- शिवराज कश्यप\n- अर्जुन कश्यप\n- गोमती कश्यप\n- विजय कश्यप\nReply with only the matching names from the list, separated by commas. Reply NONE if no name matches."
+ }
+]

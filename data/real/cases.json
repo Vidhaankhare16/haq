@@ -1,0 +1,1361 @@
+[
+ {
+  "id": "real-01",
+  "problem": "holder_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "भीम कोर्राम",
+    "महेश कोर्राम"
+   ],
+   "parent": "रामदास कोर्राम",
+   "dependents": [
+    "लक्ष्मी कोर्राम",
+    "फूलमती कोर्राम"
+   ],
+   "village": "नरहरपुर",
+   "gp": "फतेहपुर",
+   "tehsil": "धूपगढ़",
+   "district": "विजयनगर",
+   "category": "अनुसूचित जनजाति",
+   "area": "1.25 हेक्टेयर",
+   "khasra": "273/6",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "भीम कोर्राम"
+   ],
+   "village": "नरहरपुर",
+   "tehsil": "धूपगढ़",
+   "district": "विजयनगर",
+   "area": "1.25 हेक्टेयर",
+   "khasra": "273/6",
+   "serial": "RFR/3726"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-02",
+  "problem": "area_reduced",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 3,
+  "title": {
+   "holders": [
+    "भोलाराम नेगी",
+    "सरस्वती नेगी"
+   ],
+   "parent": "राजू नेगी",
+   "dependents": [
+    "राधा नेगी",
+    "फूलमती नेगी"
+   ],
+   "village": "धूपगढ़",
+   "gp": "विजयनगर",
+   "tehsil": "रामगढ़",
+   "district": "सीतापुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "0.70 हेक्टेयर",
+   "khasra": "426/7",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "भोलाराम नेगी",
+    "सरस्वती नेगी"
+   ],
+   "village": "धूपगढ़",
+   "tehsil": "रामगढ़",
+   "district": "सीतापुर",
+   "area": "0.47 हेक्टेयर",
+   "khasra": "426/7",
+   "serial": "RFR/6443"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "area_changed"
+  ]
+ },
+ {
+  "id": "real-03",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 2,
+  "title": {
+   "holders": [
+    "चरणदास नेगी",
+    "आशा नेगी"
+   ],
+   "parent": "संजय नेगी",
+   "dependents": [
+    "फूलमती नेगी",
+    "कमला नेगी"
+   ],
+   "village": "विजयनगर",
+   "gp": "धूपगढ़",
+   "tehsil": "बलदेवनगर",
+   "district": "रामगढ़",
+   "category": "अनुसूचित जनजाति",
+   "area": "0.85 हेक्टेयर",
+   "khasra": "367/2",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "चरणदास नेगी",
+    "आशा नेगी"
+   ],
+   "village": "विजयनगर",
+   "tehsil": "बलदेवनगर",
+   "district": "रामगढ़",
+   "area": "0.85 हेक्टेयर",
+   "khasra": "367/2",
+   "serial": "RFR/1052"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-04",
+  "problem": "khasra_changed",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "जगदीश ध्रुव",
+    "कमला ध्रुव"
+   ],
+   "parent": "लखन ध्रुव",
+   "dependents": [
+    "लक्ष्मी ध्रुव",
+    "फूलमती ध्रुव"
+   ],
+   "village": "जनकपुर",
+   "gp": "रामगढ़",
+   "tehsil": "नरहरपुर",
+   "district": "सीतापुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "3.03 हेक्टेयर",
+   "khasra": "511/7",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "जगदीश ध्रुव",
+    "कमला ध्रुव"
+   ],
+   "village": "जनकपुर",
+   "tehsil": "नरहरपुर",
+   "district": "सीतापुर",
+   "area": "3.03 हेक्टेयर",
+   "khasra": "529/7",
+   "serial": "RFR/2567"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "khasra_changed"
+  ]
+ },
+ {
+  "id": "real-05",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 3,
+  "title": {
+   "holders": [
+    "जगदीश जगत",
+    "आशा जगत"
+   ],
+   "parent": "श्रीलाल जगत",
+   "dependents": [
+    "सीता जगत",
+    "सुनीता जगत"
+   ],
+   "village": "बलदेवनगर",
+   "gp": "फतेहपुर",
+   "tehsil": "सीतापुर",
+   "district": "रामगढ़",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.11 हेक्टेयर",
+   "khasra": "29/7",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "जगदीश जगत",
+    "आशा जगत"
+   ],
+   "village": "बलदेवनगर",
+   "tehsil": "सीतापुर",
+   "district": "रामगढ़",
+   "area": "2.11 हेक्टेयर",
+   "khasra": "29/7",
+   "serial": "RFR/4727"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-06",
+  "problem": "khasra_changed",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 3,
+  "title": {
+   "holders": [
+    "रामदास ध्रुव",
+    "गीता ध्रुव"
+   ],
+   "parent": "जगदीश ध्रुव",
+   "dependents": [
+    "फूलमती ध्रुव",
+    "सीता ध्रुव"
+   ],
+   "village": "धूपगढ़",
+   "gp": "जनकपुर",
+   "tehsil": "रामगढ़",
+   "district": "बलदेवनगर",
+   "category": "अनुसूचित जनजाति",
+   "area": "3.51 हेक्टेयर",
+   "khasra": "818/6",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "रामदास ध्रुव",
+    "गीता ध्रुव"
+   ],
+   "village": "धूपगढ़",
+   "tehsil": "रामगढ़",
+   "district": "बलदेवनगर",
+   "area": "3.51 हेक्टेयर",
+   "khasra": "908/6",
+   "serial": "RFR/9053"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "khasra_changed"
+  ]
+ },
+ {
+  "id": "real-07",
+  "problem": "khasra_changed",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "अजय कश्यप",
+    "गीता कश्यप"
+   ],
+   "parent": "मनोहर कश्यप",
+   "dependents": [
+    "सीता कश्यप",
+    "आशा कश्यप"
+   ],
+   "village": "तारापुर",
+   "gp": "धूपगढ़",
+   "tehsil": "सीतापुर",
+   "district": "फतेहपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.46 हेक्टेयर",
+   "khasra": "407/9",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "अजय कश्यप",
+    "गीता कश्यप"
+   ],
+   "village": "तारापुर",
+   "tehsil": "सीतापुर",
+   "district": "फतेहपुर",
+   "area": "2.46 हेक्टेयर",
+   "khasra": "425/9",
+   "serial": "RFR/9484"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "khasra_changed"
+  ]
+ },
+ {
+  "id": "real-08",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "भीम कोर्राम",
+    "गीता कोर्राम"
+   ],
+   "parent": "मंगल कोर्राम",
+   "dependents": [
+    "गंगा कोर्राम",
+    "उषा कोर्राम"
+   ],
+   "village": "बलदेवनगर",
+   "gp": "विजयनगर",
+   "tehsil": "फतेहपुर",
+   "district": "रामगढ़",
+   "category": "अनुसूचित जनजाति",
+   "area": "1.91 हेक्टेयर",
+   "khasra": "638/9",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "भीम कोर्राम",
+    "गीता कोर्राम"
+   ],
+   "village": "बलदेवनगर",
+   "tehsil": "फतेहपुर",
+   "district": "रामगढ़",
+   "area": "1.91 हेक्टेयर",
+   "khasra": "638/9",
+   "serial": "RFR/8343"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-09",
+  "problem": "holder_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 0,
+  "title": {
+   "holders": [
+    "संजय जगत",
+    "दिनेश जगत",
+    "महेश जगत"
+   ],
+   "parent": "बलदेव जगत",
+   "dependents": [
+    "सोनपती जगत",
+    "राधा जगत"
+   ],
+   "village": "नरहरपुर",
+   "gp": "रामगढ़",
+   "tehsil": "जनकपुर",
+   "district": "तारापुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "0.92 हेक्टेयर",
+   "khasra": "204/6",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "संजय जगत"
+   ],
+   "village": "नरहरपुर",
+   "tehsil": "जनकपुर",
+   "district": "तारापुर",
+   "area": "0.92 हेक्टेयर",
+   "khasra": "204/6",
+   "serial": "RFR/3694"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost",
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-10",
+  "problem": "wife_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 0,
+  "title": {
+   "holders": [
+    "जगदीश ध्रुव",
+    "कमला ध्रुव"
+   ],
+   "parent": "रामपाल ध्रुव",
+   "dependents": [
+    "यमुना ध्रुव",
+    "लक्ष्मी ध्रुव"
+   ],
+   "village": "फतेहपुर",
+   "gp": "विजयनगर",
+   "tehsil": "नरहरपुर",
+   "district": "तारापुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "1.62 हेक्टेयर",
+   "khasra": "104/6",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "जगदीश ध्रुव"
+   ],
+   "village": "फतेहपुर",
+   "tehsil": "नरहरपुर",
+   "district": "तारापुर",
+   "area": "1.62 हेक्टेयर",
+   "khasra": "104/6",
+   "serial": "RFR/6764"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-11",
+  "problem": "wife_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "भीम जगत",
+    "राधा जगत"
+   ],
+   "parent": "मनोहर जगत",
+   "dependents": [
+    "सोनपती जगत",
+    "गीता जगत"
+   ],
+   "village": "विजयनगर",
+   "gp": "तारापुर",
+   "tehsil": "फतेहपुर",
+   "district": "नरहरपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "0.76 हेक्टेयर",
+   "khasra": "811/9",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "भीम जगत"
+   ],
+   "village": "विजयनगर",
+   "tehsil": "फतेहपुर",
+   "district": "नरहरपुर",
+   "area": "0.76 हेक्टेयर",
+   "khasra": "811/9",
+   "serial": "RFR/8523"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-12",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 2,
+  "title": {
+   "holders": [
+    "रामपाल ध्रुव",
+    "दिनेश ध्रुव"
+   ],
+   "parent": "महेश ध्रुव",
+   "dependents": [
+    "सोनपती ध्रुव",
+    "राधा ध्रुव"
+   ],
+   "village": "विजयनगर",
+   "gp": "धूपगढ़",
+   "tehsil": "फतेहपुर",
+   "district": "बलदेवनगर",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.51 हेक्टेयर",
+   "khasra": "269/5",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "रामपाल ध्रुव",
+    "दिनेश ध्रुव"
+   ],
+   "village": "विजयनगर",
+   "tehsil": "फतेहपुर",
+   "district": "बलदेवनगर",
+   "area": "2.51 हेक्टेयर",
+   "khasra": "269/5",
+   "serial": "RFR/7222"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-13",
+  "problem": "stained",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "चितराम कश्यप",
+    "सुनीता कश्यप"
+   ],
+   "parent": "अमरनाथ कश्यप",
+   "dependents": [
+    "फूलमती कश्यप",
+    "उषा कश्यप"
+   ],
+   "village": "जनकपुर",
+   "gp": "नरहरपुर",
+   "tehsil": "बलदेवनगर",
+   "district": "विजयनगर",
+   "category": "अनुसूचित जनजाति",
+   "area": "UNCLEAR",
+   "khasra": "350/1",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "चितराम कश्यप",
+    "सुनीता कश्यप"
+   ],
+   "village": "जनकपुर",
+   "tehsil": "बलदेवनगर",
+   "district": "विजयनगर",
+   "area": "0.48 हेक्टेयर",
+   "khasra": "350/1",
+   "serial": "RFR/2173"
+  },
+  "expected_status": "needs_person",
+  "expected_codes": [
+   "unclear_area"
+  ]
+ },
+ {
+  "id": "real-14",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 2,
+  "title": {
+   "holders": [
+    "अजय कोर्राम",
+    "चितराम कोर्राम"
+   ],
+   "parent": "राजू कोर्राम",
+   "dependents": [
+    "उषा कोर्राम",
+    "गंगा कोर्राम"
+   ],
+   "village": "बलदेवनगर",
+   "gp": "फतेहपुर",
+   "tehsil": "तारापुर",
+   "district": "जनकपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "3.34 हेक्टेयर",
+   "khasra": "244/4",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "अजय कोर्राम",
+    "चितराम कोर्राम"
+   ],
+   "village": "बलदेवनगर",
+   "tehsil": "तारापुर",
+   "district": "जनकपुर",
+   "area": "3.34 हेक्टेयर",
+   "khasra": "244/4",
+   "serial": "RFR/2528"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-15",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 2,
+  "title": {
+   "holders": [
+    "भोलाराम कश्यप",
+    "गीता कश्यप"
+   ],
+   "parent": "अमरनाथ कश्यप",
+   "dependents": [
+    "उषा कश्यप",
+    "सुनीता कश्यप"
+   ],
+   "village": "फतेहपुर",
+   "gp": "जनकपुर",
+   "tehsil": "तारापुर",
+   "district": "नरहरपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "3.35 हेक्टेयर",
+   "khasra": "458/7",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "भोलाराम कश्यप",
+    "गीता कश्यप"
+   ],
+   "village": "फतेहपुर",
+   "tehsil": "तारापुर",
+   "district": "नरहरपुर",
+   "area": "3.35 हेक्टेयर",
+   "khasra": "458/7",
+   "serial": "RFR/3816"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-16",
+  "problem": "wife_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 3,
+  "title": {
+   "holders": [
+    "संजय कोर्राम",
+    "यमुना कोर्राम"
+   ],
+   "parent": "बलदेव कोर्राम",
+   "dependents": [
+    "सीता कोर्राम",
+    "गंगा कोर्राम"
+   ],
+   "village": "धूपगढ़",
+   "gp": "तारापुर",
+   "tehsil": "सीतापुर",
+   "district": "रामगढ़",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.00 हेक्टेयर",
+   "khasra": "975/1",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "संजय कोर्राम"
+   ],
+   "village": "धूपगढ़",
+   "tehsil": "सीतापुर",
+   "district": "रामगढ़",
+   "area": "2.00 हेक्टेयर",
+   "khasra": "975/1",
+   "serial": "RFR/1939"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-17",
+  "problem": "wife_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 3,
+  "title": {
+   "holders": [
+    "चरणदास नेगी",
+    "सरस्वती नेगी"
+   ],
+   "parent": "जयदेव नेगी",
+   "dependents": [
+    "गंगा नेगी",
+    "गीता नेगी"
+   ],
+   "village": "जनकपुर",
+   "gp": "फतेहपुर",
+   "tehsil": "नरहरपुर",
+   "district": "विजयनगर",
+   "category": "अनुसूचित जनजाति",
+   "area": "1.56 हेक्टेयर",
+   "khasra": "366/8",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "चरणदास नेगी"
+   ],
+   "village": "जनकपुर",
+   "tehsil": "नरहरपुर",
+   "district": "विजयनगर",
+   "area": "1.56 हेक्टेयर",
+   "khasra": "366/8",
+   "serial": "RFR/9437"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-18",
+  "problem": "holder_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "किशन नेगी",
+    "चरणदास नेगी"
+   ],
+   "parent": "रामदास नेगी",
+   "dependents": [
+    "आशा नेगी",
+    "गीता नेगी"
+   ],
+   "village": "नरहरपुर",
+   "gp": "धूपगढ़",
+   "tehsil": "विजयनगर",
+   "district": "जनकपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "1.41 हेक्टेयर",
+   "khasra": "663/7",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "किशन नेगी"
+   ],
+   "village": "नरहरपुर",
+   "tehsil": "विजयनगर",
+   "district": "जनकपुर",
+   "area": "1.41 हेक्टेयर",
+   "khasra": "663/7",
+   "serial": "RFR/5327"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-19",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 0,
+  "title": {
+   "holders": [
+    "महेश नेगी",
+    "विजय नेगी",
+    "रामदास नेगी"
+   ],
+   "parent": "लखन नेगी",
+   "dependents": [
+    "सुनीता नेगी",
+    "कमला नेगी"
+   ],
+   "village": "जनकपुर",
+   "gp": "बलदेवनगर",
+   "tehsil": "नरहरपुर",
+   "district": "तारापुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "1.12 हेक्टेयर",
+   "khasra": "691/5",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "महेश नेगी",
+    "विजय नेगी",
+    "रामदास नेगी"
+   ],
+   "village": "जनकपुर",
+   "tehsil": "नरहरपुर",
+   "district": "तारापुर",
+   "area": "1.12 हेक्टेयर",
+   "khasra": "691/5",
+   "serial": "RFR/9673"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-20",
+  "problem": "holder_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 2,
+  "title": {
+   "holders": [
+    "मनोहर जगत",
+    "विजय जगत",
+    "चरणदास जगत"
+   ],
+   "parent": "बलराम जगत",
+   "dependents": [
+    "गीता जगत",
+    "लक्ष्मी जगत"
+   ],
+   "village": "सीतापुर",
+   "gp": "तारापुर",
+   "tehsil": "धूपगढ़",
+   "district": "रामगढ़",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.78 हेक्टेयर",
+   "khasra": "176/8",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "मनोहर जगत"
+   ],
+   "village": "सीतापुर",
+   "tehsil": "धूपगढ़",
+   "district": "रामगढ़",
+   "area": "2.78 हेक्टेयर",
+   "khasra": "176/8",
+   "serial": "RFR/1565"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost",
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-21",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 3,
+  "title": {
+   "holders": [
+    "अमरनाथ कश्यप",
+    "गीता कश्यप"
+   ],
+   "parent": "शिवराज कश्यप",
+   "dependents": [
+    "कमला कश्यप",
+    "सुनीता कश्यप"
+   ],
+   "village": "नरहरपुर",
+   "gp": "धूपगढ़",
+   "tehsil": "फतेहपुर",
+   "district": "बलदेवनगर",
+   "category": "अनुसूचित जनजाति",
+   "area": "1.43 हेक्टेयर",
+   "khasra": "747/5",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "अमरनाथ कश्यप",
+    "गीता कश्यप"
+   ],
+   "village": "नरहरपुर",
+   "tehsil": "फतेहपुर",
+   "district": "बलदेवनगर",
+   "area": "1.43 हेक्टेयर",
+   "khasra": "747/5",
+   "serial": "RFR/3512"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-22",
+  "problem": "clear",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "रामदास कोर्राम",
+    "शंकर कोर्राम",
+    "दिनेश कोर्राम"
+   ],
+   "parent": "श्रीलाल कोर्राम",
+   "dependents": [
+    "कमला कोर्राम",
+    "सोनपती कोर्राम"
+   ],
+   "village": "रामगढ़",
+   "gp": "विजयनगर",
+   "tehsil": "धूपगढ़",
+   "district": "जनकपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "3.37 हेक्टेयर",
+   "khasra": "488/2",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "रामदास कोर्राम",
+    "शंकर कोर्राम",
+    "दिनेश कोर्राम"
+   ],
+   "village": "रामगढ़",
+   "tehsil": "धूपगढ़",
+   "district": "जनकपुर",
+   "area": "3.37 हेक्टेयर",
+   "khasra": "488/2",
+   "serial": "RFR/9342"
+  },
+  "expected_status": "clear",
+  "expected_codes": []
+ },
+ {
+  "id": "real-23",
+  "problem": "unsigned",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 2,
+  "title": {
+   "holders": [
+    "महेश जगत",
+    "लक्ष्मी जगत"
+   ],
+   "parent": "अमरनाथ जगत",
+   "dependents": [
+    "फूलमती जगत",
+    "गीता जगत"
+   ],
+   "village": "रामगढ़",
+   "gp": "तारापुर",
+   "tehsil": "फतेहपुर",
+   "district": "नरहरपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.82 हेक्टेयर",
+   "khasra": "883/4",
+   "signatures": {
+    "dfo": true,
+    "dtwo": false,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "महेश जगत",
+    "लक्ष्मी जगत"
+   ],
+   "village": "रामगढ़",
+   "tehsil": "फतेहपुर",
+   "district": "नरहरपुर",
+   "area": "2.82 हेक्टेयर",
+   "khasra": "883/4",
+   "serial": "RFR/7278"
+  },
+  "expected_status": "title_defect",
+  "expected_codes": [
+   "unsigned_dtwo"
+  ]
+ },
+ {
+  "id": "real-24",
+  "problem": "wife_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 0,
+  "title": {
+   "holders": [
+    "छोटूराम कश्यप",
+    "सुनीता कश्यप"
+   ],
+   "parent": "अमरनाथ कश्यप",
+   "dependents": [
+    "गीता कश्यप",
+    "गंगा कश्यप"
+   ],
+   "village": "धूपगढ़",
+   "gp": "सीतापुर",
+   "tehsil": "विजयनगर",
+   "district": "तारापुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "1.35 हेक्टेयर",
+   "khasra": "786/1",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "छोटूराम कश्यप"
+   ],
+   "village": "धूपगढ़",
+   "tehsil": "विजयनगर",
+   "district": "तारापुर",
+   "area": "1.35 हेक्टेयर",
+   "khasra": "786/1",
+   "serial": "RFR/3316"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-25",
+  "problem": "wife_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 2,
+  "title": {
+   "holders": [
+    "लखन कोर्राम",
+    "लक्ष्मी कोर्राम"
+   ],
+   "parent": "रमेश कोर्राम",
+   "dependents": [
+    "उषा कोर्राम",
+    "गंगा कोर्राम"
+   ],
+   "village": "फतेहपुर",
+   "gp": "धूपगढ़",
+   "tehsil": "रामगढ़",
+   "district": "बलदेवनगर",
+   "category": "अनुसूचित जनजाति",
+   "area": "0.99 हेक्टेयर",
+   "khasra": "183/6",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "लखन कोर्राम"
+   ],
+   "village": "फतेहपुर",
+   "tehsil": "रामगढ़",
+   "district": "बलदेवनगर",
+   "area": "0.99 हेक्टेयर",
+   "khasra": "183/6",
+   "serial": "RFR/2733"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-26",
+  "problem": "wife_dropped",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 3,
+  "title": {
+   "holders": [
+    "महेश कश्यप",
+    "गीता कश्यप"
+   ],
+   "parent": "बनवारीलाल कश्यप",
+   "dependents": [
+    "सीता कश्यप",
+    "यमुना कश्यप"
+   ],
+   "village": "जनकपुर",
+   "gp": "बलदेवनगर",
+   "tehsil": "धूपगढ़",
+   "district": "रामगढ़",
+   "category": "अनुसूचित जनजाति",
+   "area": "3.28 हेक्टेयर",
+   "khasra": "678/3",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "महेश कश्यप"
+   ],
+   "village": "जनकपुर",
+   "tehsil": "धूपगढ़",
+   "district": "रामगढ़",
+   "area": "3.28 हेक्टेयर",
+   "khasra": "678/3",
+   "serial": "RFR/1677"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "holder_lost"
+  ]
+ },
+ {
+  "id": "real-27",
+  "problem": "stained",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 0,
+  "title": {
+   "holders": [
+    "राजू कोर्राम",
+    "लक्ष्मी कोर्राम"
+   ],
+   "parent": "अजय कोर्राम",
+   "dependents": [
+    "सीता कोर्राम",
+    "सुनीता कोर्राम"
+   ],
+   "village": "रामगढ़",
+   "gp": "फतेहपुर",
+   "tehsil": "विजयनगर",
+   "district": "सीतापुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "UNCLEAR",
+   "khasra": "125/2",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "राजू कोर्राम",
+    "लक्ष्मी कोर्राम"
+   ],
+   "village": "रामगढ़",
+   "tehsil": "विजयनगर",
+   "district": "सीतापुर",
+   "area": "1.73 हेक्टेयर",
+   "khasra": "125/2",
+   "serial": "RFR/8671"
+  },
+  "expected_status": "needs_person",
+  "expected_codes": [
+   "unclear_area"
+  ]
+ },
+ {
+  "id": "real-28",
+  "problem": "unsigned",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 1,
+  "title": {
+   "holders": [
+    "चितराम कोर्राम",
+    "फूलमती कोर्राम"
+   ],
+   "parent": "मनोहर कोर्राम",
+   "dependents": [
+    "आशा कोर्राम",
+    "उषा कोर्राम"
+   ],
+   "village": "सीतापुर",
+   "gp": "नरहरपुर",
+   "tehsil": "जनकपुर",
+   "district": "फतेहपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "3.09 हेक्टेयर",
+   "khasra": "691/2",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": false
+   }
+  },
+  "record": {
+   "holders": [
+    "चितराम कोर्राम",
+    "फूलमती कोर्राम"
+   ],
+   "village": "सीतापुर",
+   "tehsil": "जनकपुर",
+   "district": "फतेहपुर",
+   "area": "3.09 हेक्टेयर",
+   "khasra": "691/2",
+   "serial": "RFR/6476"
+  },
+  "expected_status": "title_defect",
+  "expected_codes": [
+   "unsigned_collector"
+  ]
+ },
+ {
+  "id": "real-29",
+  "problem": "area_reduced",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 3,
+  "title": {
+   "holders": [
+    "रमेश जगत",
+    "सरस्वती जगत"
+   ],
+   "parent": "विजय जगत",
+   "dependents": [
+    "यमुना जगत",
+    "लक्ष्मी जगत"
+   ],
+   "village": "सीतापुर",
+   "gp": "बलदेवनगर",
+   "tehsil": "जनकपुर",
+   "district": "रामगढ़",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.19 हेक्टेयर",
+   "khasra": "195/5",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "रमेश जगत",
+    "सरस्वती जगत"
+   ],
+   "village": "सीतापुर",
+   "tehsil": "जनकपुर",
+   "district": "रामगढ़",
+   "area": "1.58 हेक्टेयर",
+   "khasra": "195/5",
+   "serial": "RFR/8890"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "area_changed"
+  ]
+ },
+ {
+  "id": "real-30",
+  "problem": "area_reduced",
+  "language": "hi",
+  "fill": "real handwriting (public dataset words)",
+  "scan_level": 2,
+  "title": {
+   "holders": [
+    "मनोहर नेगी",
+    "यमुना नेगी"
+   ],
+   "parent": "चितराम नेगी",
+   "dependents": [
+    "कमला नेगी",
+    "लक्ष्मी नेगी"
+   ],
+   "village": "धूपगढ़",
+   "gp": "फतेहपुर",
+   "tehsil": "बलदेवनगर",
+   "district": "जनकपुर",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.32 हेक्टेयर",
+   "khasra": "195/6",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "holders": [
+    "मनोहर नेगी",
+    "यमुना नेगी"
+   ],
+   "village": "धूपगढ़",
+   "tehsil": "बलदेवनगर",
+   "district": "जनकपुर",
+   "area": "1.61 हेक्टेयर",
+   "khasra": "195/6",
+   "serial": "RFR/4555"
+  },
+  "expected_status": "right_lost",
+  "expected_codes": [
+   "area_changed"
+  ]
+ }
+]

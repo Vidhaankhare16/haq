@@ -1,0 +1,7 @@
+pillow>=11
+numpy>=2
+pymupdf>=1.25
+pyarrow>=18
+huggingface_hub>=0.34
+kaggle>=2.2
+pytest>=8

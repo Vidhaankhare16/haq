@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/private/
+work/
+# Page images built from datasets whose original licence we could not confirm, or that are downloaded again by a script
+data/hand/
+data/real/*-title.jpg
+data/realdev/*-title.jpg
+data/torque/*.jpg
+forms/
+videos/*/out/
+submission/*.zip
+results/live/
+submission/form.md

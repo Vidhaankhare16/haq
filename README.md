@@ -88,6 +88,13 @@ Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for
 | Accuracy on answered questions | 69.9% | 74.5% |
 | Questions answered | 100% | 90.3% |
 
+**4-bit weights against half precision: the same 24 tuning files, asked with Haq's questions**
+
+| | GPU | Files right | Field accuracy on the title | Seconds per file (2 pages) | Peak GPU memory |
+|---|---|---|---|---|---|
+| Half precision (fp16) | two T4s | 21 of 24 | 77.9% | 58.1 | 18.2 GB |
+| 4-bit (NF4) | one T4 | 18 of 24 | 75.8% | 50.3 | 8.3 GB |
+
 <!-- /results -->
 
 **What the results mean**
@@ -96,6 +103,8 @@ Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for
 - **It cannot be left alone with names.** Names and places were right 360 of 489 times, and on real handwriting every holder was right on only 6 of 30 titles. So a person always confirms them.
 - We chose this split after seeing the final results. The tuning files show the same pattern (140 of 141 against 115 of 164), but the split has not been tested on new files. We have not measured how much time it saves an office.
 - **Blocked titles.** 9 of the 72 titles had a missing plot number, a missing signature or an area above the limit. Haq found 7 and raised no false alarm. It missed 2 of the 5 missing signatures.
+
+- **4-bit weights are cheaper and less accurate.** On the 24 tuning files, 4-bit Patram ran on one T4 instead of two and was a little faster, but 18 files were right instead of 21. The image encoder must stay in half precision, because the model fails if it is quantised too. We report every other result at half precision.
 
 For the comparison with an existing record:
 
@@ -145,7 +154,7 @@ python scripts/evaluate_all.py  # scores the saved raw replies in results/, no G
 python -m pytest -q tests
 ```
 
-To produce the raw replies again, run `kaggle/live/worker.py` on Kaggle (GPU T4 x2, internet on, an `HF_TOKEN` secret). `scripts/make_live.py queue NAME=SPLIT` sends it the job lists. Decoding is greedy. We ran 338 of the questions twice, in separate Kaggle sessions, and every answer was identical (`python scripts/compare_reruns.py`).
+To produce the raw replies again, run `kaggle/live/worker.py` on Kaggle (GPU T4 x2, internet on, an `HF_TOKEN` secret). `scripts/make_live.py queue NAME=SPLIT` sends it the job lists. `kaggle/live/nf4.py` runs the 4-bit test. Decoding is greedy. We ran 338 of the questions twice, in separate Kaggle sessions, and every answer was identical (`python scripts/compare_reruns.py`).
 
 ## Test data
 
@@ -169,7 +178,6 @@ To produce the raw replies again, run `kaggle/live/worker.py` on Kaggle (GPU T4 
 - The land record in our tests is a clean printed extract. Real records vary by state.
 - No genuine title has been tested. A pilot with permission from holders is the next step.
 - The Hindi form labels are our own translation.
-- We did not finish a test of 4-bit weights, so their effect on accuracy is not known.
 - Haq prepares an entry. It does not decide who holds a right, and it is not connected to any government system.
 - The audit figures cover six districts of Odisha. We found no national count of titles missing from land records.
 

@@ -44,7 +44,7 @@ def load(quant):
     torch.cuda.empty_cache()
     kw = {"torch_dtype": torch.float16, "device_map": "auto", "attn_implementation": "sdpa"}
     if quant == "nf4":
-        kw.update(device_map={"": 0}, quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16))
+        kw.update(device_map={"": 0}, quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16, llm_int8_skip_modules=["vision_tower", "adapter", "lm_head"]))
     state.update(quant=quant, model=AutoModelForImageTextToText.from_pretrained(model_dir, trust_remote_code=True, **kw).eval())
     print("Patram loaded:", quant, "on", [torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())], flush=True)
 

@@ -1,0 +1,18 @@
+{
+ "Half precision (fp16)": {
+  "right": 21,
+  "cases": 24,
+  "accuracy": 77.9,
+  "seconds": 58.1,
+  "peak_gb": 18.2,
+  "gpus": 2
+ },
+ "4-bit (NF4)": {
+  "right": 18,
+  "cases": 24,
+  "accuracy": 75.8,
+  "seconds": 50.3,
+  "peak_gb": 8.3,
+  "gpus": 1
+ }
+}

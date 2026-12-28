@@ -1,0 +1,14 @@
+{
+ "name": "nf4dev",
+ "quant": "nf4, image encoder and output layer in fp16",
+ "jobs": 144,
+ "done": 144,
+ "gpus": [
+  "Tesla T4"
+ ],
+ "copies": 2,
+ "peak_gb": [
+  8.32
+ ],
+ "transformers": "4.57.6"
+}

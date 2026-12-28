@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 from evaluate import cases, torque
+from evaluate_nf4 import compare, table
 from haq.entry import CONFIRM, FILLED, draft_entry
 from haq.rules import UNCLEAR
 from haq.score import field_ok
@@ -83,20 +84,10 @@ def main() -> None:
         out["torque"] = t
         md += [f"**Public benchmark, TORQUE Hindi tables: {t['questions']} questions**", "", "| | Patram asked once | With the second look |", "|---|---|---|",
                f"| Accuracy on answered questions | {t['plain_accuracy']}% | {t['accuracy_when_answered']}% |", f"| Questions answered | 100% | {t['answered_after_second_look']}% |", ""]
-    if (ROOT / "results/nf4dev/replies.jsonl").exists() and (ROOT / "results/realdev1/replies.jsonl").exists():
-        runs = {"Half precision (fp16)": {"dev": "dev1", "realdev": "realdev1"}, "4-bit (NF4)": {"dev": "nf4dev", "realdev": "nf4dev"}}
-        md += ["**4-bit weights against half precision: the 24 tuning files, Kaggle T4 x2**", "", "| | Files right | Field accuracy on the title | Seconds per file | Peak GPU memory |", "|---|---|---|---|---|"]
-        nf = {}
-        for name, folders in runs.items():
-            got = [cases(ROOT / "results" / f, split)["haq"] for split, f in folders.items()]
-            n = sum(g["cases"] for g in got)
-            mean = lambda v: round(sum(v(g) * g["cases"] for g in got) / n, 1)
-            peak = round(sum(json.loads((ROOT / "results" / folders["dev"] / "run.json").read_text(encoding="utf-8"))["peak_gb"]), 1)
-            nf[name] = {"right": sum(g["right"] for g in got), "cases": n, "accuracy": mean(lambda g: g["field_accuracy"]["all"]), "seconds": mean(lambda g: g["seconds_per_case"]), "peak_gb": peak}
-            r = nf[name]
-            md.append(f"| {name} | {r['right']} of {n} | {r['accuracy']}% | {r['seconds']} | {r['peak_gb']} GB |")
-        md.append("")
+    if (ROOT / "results/nf4dev/replies.jsonl").exists():
+        nf = compare()
         (ROOT / "results" / "nf4.json").write_text(json.dumps(nf, indent=1), encoding="utf-8")
+        md += table(nf)
     if len(out) >= 2 and "real" in out and "test" in out:
         md = draft_table() + ["**Comparing the title with an existing land record**", ""] + md
     text = "\n".join(md)

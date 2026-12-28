@@ -31,7 +31,7 @@ def quant() -> str:
     if not nf:
         return " We did not finish a test of 4-bit weights, so their effect on accuracy is not known."
     a, b = nf["Half precision (fp16)"], nf["4-bit (NF4)"]
-    return f" On the 24 tuning files, 4-bit weights cut peak GPU memory from {a['peak_gb']} to {b['peak_gb']} GB. Files right went from {a['right']} to {b['right']}, field accuracy from {a['accuracy']}% to {b['accuracy']}%, and seconds per file from {a['seconds']} to {b['seconds']}."
+    return f" On {a['cases']} tuning files, 4-bit weights fit on one T4 and cut peak GPU memory from {a['peak_gb']} to {b['peak_gb']} GB. Files right went from {a['right']} to {b['right']}, field accuracy from {a['accuracy']}% to {b['accuracy']}%, and seconds per file from {a['seconds']} (two T4s) to {b['seconds']} (one T4). At the same price that is about ${b['seconds'] / 2 * 1000 * T4_PER_SECOND:.2f} per 1,000 pages."
 
 
 def cost() -> str:

@@ -1,0 +1,2562 @@
+{
+ "baseline": {
+  "cases": 30,
+  "right": 11,
+  "right_verdict": 19,
+  "wrongly_named": 9,
+  "to_person": 11,
+  "lost_total": 17,
+  "lost_found": 7,
+  "lost_found_or_flagged": 17,
+  "passed_as_clear_wrongly": 0,
+  "false_alarm": 0,
+  "fields": {
+   "title.holders": 20.0,
+   "title.area": 83.3,
+   "title.khasra": 90.0,
+   "title.dependents": 30.0,
+   "title.parent": 43.3,
+   "title.village": 63.3,
+   "title.gp": 53.3,
+   "title.tehsil": 70.0,
+   "title.district": 76.7,
+   "title.category": 100.0,
+   "title.signatures": 98.9,
+   "record.holders": 96.7,
+   "record.area": 100.0,
+   "record.khasra": 100.0,
+   "record.village": 96.7
+  },
+  "field_accuracy": {
+   "hi": 63.0,
+   "all": 63.0
+  },
+  "by_problem": {
+   "area_reduced": "2/3",
+   "clear": "2/9",
+   "holder_dropped": "1/4",
+   "khasra_changed": "3/3",
+   "stained": "2/2",
+   "unsigned": "0/2",
+   "wife_dropped": "1/7"
+  },
+  "wrong": [
+   {
+    "id": "real-01",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names कोरीम. The land record does not.",
+     "'भूमि कोरीम, मैथी' on the title and 'भीम कोरीम' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-05",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title, '2.11 हेन्द्रपुर', has no clear number and unit.",
+     "'आशा जर्मा' on the title and 'आशा जगत' in the land record do not match. Check whether they are the same person.",
+     "'ज्योतिश जर्मा' on the title and 'जगदीश जगत' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-08",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "'सीता कोरमि' on the title and 'गीता कोरम' in the land record do not match. Check whether they are the same person.",
+     "'श्रीम कोरमि' on the title and 'भीम कोरम' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-09",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names दिनेश जर्मा. The land record does not.",
+     "The title names महेश जर्मा. The land record does not.",
+     "'शंजय जर्मा' on the title and 'संजय जगत' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-11",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names श्रीम जमात. The land record does not.",
+     "'श्रीम जमात' on the title and 'भीम जगत' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-12",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "'हिन्दी ध्रुव' on the title and 'दिनेश धुव' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-14",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "'जितम कोरिम' on the title and 'चितराम कोरोम' in the land record do not match. Check whether they are the same person.",
+     "The title says village kandavanagar. The land record says baladevanagar."
+    ]
+   },
+   {
+    "id": "real-16",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "'Sangya Koirish, Yamuna Koirish' on the title and 'संजय कोरम' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-17",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names शरदता नेगी. The land record does not."
+    ]
+   },
+   {
+    "id": "real-19",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title, '691/', has no clear number and unit."
+    ]
+   },
+   {
+    "id": "real-20",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names विजय जरात. The land record does not.",
+     "The title names चन्द्रदास जरात. The land record does not.",
+     "'मनोहर जरात' on the title and 'मनोहर जगत' in the land record do not match. Check whether they are the same person.",
+     "The title says village sitapur. The land record says dhupagarh."
+    ]
+   },
+   {
+    "id": "real-21",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "'अमरनाथ केशयप, सीता केशयप' on the title and 'अमरनाथ कश्यप' in the land record do not match. Check whether they are the same person.",
+     "'शिवगल केशयप' on the title and 'गीता कश्यप' in the land record do not match. Check whether they are the same person.",
+     "The title says village narasapur. The land record says naraharapur."
+    ]
+   },
+   {
+    "id": "real-22",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The land record names रामदास कोरम. The title does not.",
+     "The land record names शंकर कोरम. The title does not.",
+     "The title says village dudhapur. The land record says ramagarh."
+    ]
+   },
+   {
+    "id": "real-23",
+    "problem": "unsigned",
+    "language": "hi",
+    "want": "title_defect",
+    "got": "right_lost",
+    "findings": [
+     "'लक्ष्मी जय' on the title and 'लक्ष्मी जगत' in the land record do not match. Check whether they are the same person.",
+     "'महेश जय' on the title and 'महेश जगत' in the land record do not match. Check whether they are the same person.",
+     "The title gives 2.320 ha. The land record gives 2.820 ha, 0.500 ha more.",
+     "The title gives plot 683/4. The land record gives plot 883/4.",
+     "The title says village narashapur. The land record says ramagarh."
+    ]
+   },
+   {
+    "id": "real-24",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names मुनीता केशव. The land record does not.",
+     "'श्रीदुर्गम केशव' on the title and 'छोटूराम कश्यप' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-25",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names रमेश कोरीम. The land record does not.",
+     "'लक्ष्मी कोरीम' on the title and 'लखन कोरिम' in the land record do not match. Check whether they are the same person.",
+     "The title says village phohapur. The land record says phatehapur."
+    ]
+   },
+   {
+    "id": "real-26",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names रीता कश्यप. The land record does not."
+    ]
+   },
+   {
+    "id": "real-28",
+    "problem": "unsigned",
+    "language": "hi",
+    "want": "title_defect",
+    "got": "right_lost",
+    "findings": [
+     "The District Collector has not signed the title.",
+     "'शिवराम कोरीम, फुलमती कोरिम' on the title and 'फूलमती कोरॉम' in the land record do not match. Check whether they are the same person.",
+     "'मनोहर कोरीम' on the title and 'चितराम कोरॉम' in the land record do not match. Check whether they are the same person.",
+     "The title gives plot 69/2. The land record gives plot 691/2."
+    ]
+   },
+   {
+    "id": "real-29",
+    "problem": "area_reduced",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title, 'दुनेपुर', has no clear number and unit.",
+     "'श्रवणी जर्मात' on the title and 'सरस्वती जगत' in the land record do not match. Check whether they are the same person.",
+     "'रमेश जर्मात' on the title and 'रमेश जगत' in the land record do not match. Check whether they are the same person.",
+     "The title says village ramagarh. The land record says sitapur."
+    ]
+   }
+  ],
+  "seconds_per_case": 35.4,
+  "readings": {
+   "real-01": {
+    "title": {
+     "holders": [
+      "भूमि कोरीम, मैथी",
+      "कोरीम"
+     ],
+     "parent": "शमदाम कोरीम",
+     "dependents": [
+      "लक्ष्मी कोरीम",
+      "फूलमती कोरीम"
+     ],
+     "address": "नरहपुर",
+     "village": "नरहपुर",
+     "gp": "फरहपुर",
+     "tehsil": "धुगांड",
+     "district": "विजयनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.25 हेक्टेयर",
+     "khasra": "273/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "भीम कोरीम"
+     ],
+     "khasra": "273/6",
+     "area": "1.25 हेक्टेयर"
+    }
+   },
+   "real-02": {
+    "title": {
+     "holders": [
+      "शंलाशम नेगी",
+      "शरवती नेगी"
+     ],
+     "parent": "राजु नेगी",
+     "dependents": [
+      "राधा नेगी",
+      "फलमती नेगी"
+     ],
+     "address": "धुपागढ़",
+     "village": "धुपागढ़",
+     "gp": "विजगनगर",
+     "tehsil": "रामगढ़",
+     "district": "श्रीतापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.70 हेक्टेयर",
+     "khasra": "426/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "भोलाराम नेगी",
+      "सरस्वती नेगी"
+     ],
+     "khasra": "426/7",
+     "area": "0.47 हेक्टेयर"
+    }
+   },
+   "real-03": {
+    "title": {
+     "holders": [
+      "चरणदास नेगी",
+      "आशा नेगी"
+     ],
+     "parent": "संजीव नेगी",
+     "dependents": [
+      "फुलमती नेगी",
+      "कमला नेगी"
+     ],
+     "address": "विजयनगर",
+     "village": "विजयनगर",
+     "gp": "दुधगढ़",
+     "tehsil": "बनदेवनगर",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.85 हेक्टेयर",
+     "khasra": "367/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "विजयनगर",
+     "holders": [
+      "चरणदास नेगी",
+      "आशा नेगी"
+     ],
+     "khasra": "367/2",
+     "area": "0.85 हेक्टेयर"
+    }
+   },
+   "real-04": {
+    "title": {
+     "holders": [
+      "चारदीश ध्रुव",
+      "कमला ध्रुव"
+     ],
+     "parent": "लक्ष्मण ध्रुव",
+     "dependents": [
+      "लक्ष्मी ध्रुव",
+      "फूलमती ध्रुव"
+     ],
+     "address": "जनकपुर",
+     "village": "जनकपुर",
+     "gp": "रामगढ़",
+     "tehsil": "नरहरपुर",
+     "district": "श्रीलापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.03 हेक्टेयर",
+     "khasra": "511/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "जगदीश शुव",
+      "कमला शुव"
+     ],
+     "khasra": "529/7",
+     "area": "3.03 हेक्टेयर"
+    }
+   },
+   "real-05": {
+    "title": {
+     "holders": [
+      "ज्योतिश जर्मा",
+      "आशा जर्मा"
+     ],
+     "parent": "जीलाल जर्मा",
+     "dependents": [
+      "श्रीला जर्मा",
+      "सुनीता जर्मा"
+     ],
+     "address": "बन्देवनगर",
+     "village": "बन्देवनगर",
+     "gp": "फरहदपुर",
+     "tehsil": "श्रीतापुर",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.11 हेन्द्रपुर",
+     "khasra": "29/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बलदेवनगर",
+     "holders": [
+      "जगदीश जगत",
+      "आशा जगत"
+     ],
+     "khasra": "29/7",
+     "area": "2.11 हेक्टेयर"
+    }
+   },
+   "real-06": {
+    "title": {
+     "holders": [
+      "रामदास ध्रुव",
+      "शीता ध्रुव"
+     ],
+     "parent": "जमादीश ध्रुव",
+     "dependents": [
+      "फूलमती ध्रुव",
+      "शीता ध्रुव"
+     ],
+     "address": "धुमराड़",
+     "village": "धुमराड़",
+     "gp": "जनकपुर",
+     "tehsil": "रामगढ़",
+     "district": "कल्देवनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.51 हेकेटर",
+     "khasra": "418/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "रामदास धूव",
+      "गीता धूव"
+     ],
+     "khasra": "908/6",
+     "area": "3.51 हेक्टेयर"
+    }
+   },
+   "real-07": {
+    "title": {
+     "holders": [
+      "अल्ला कश्यप",
+      "शीता कश्यप"
+     ],
+     "parent": "मनोहर कश्यप",
+     "dependents": [
+      "अशा कश्यप"
+     ],
+     "address": "अनुसूचित जनजाति",
+     "village": "नाशपुर",
+     "gp": "दुधपुर",
+     "tehsil": "शीतापुर",
+     "district": "फातेहपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.46 हेक्टेयर",
+     "khasra": "407/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तारापुर",
+     "holders": [
+      "अजय कश्यप",
+      "गीता कश्यप"
+     ],
+     "khasra": "425/9",
+     "area": "2.46 हेक्टेयर"
+    }
+   },
+   "real-08": {
+    "title": {
+     "holders": [
+      "श्रीम कोरमि",
+      "सीता कोरमि"
+     ],
+     "parent": "शंभु कोरमि",
+     "dependents": [
+      "शंभु कोरमि",
+      "उषा कोरमि"
+     ],
+     "address": "बन्देवनगर",
+     "village": "बन्देवनगर",
+     "gp": "बिजयनगर",
+     "tehsil": "फारहपुर",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.91 हेक्टेयर",
+     "khasra": "638/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बलदेवनगर",
+     "holders": [
+      "भीम कोरम",
+      "गीता कोरम"
+     ],
+     "khasra": "638/9",
+     "area": "1.91 हेक्टेयर"
+    }
+   },
+   "real-09": {
+    "title": {
+     "holders": [
+      "शंजय जर्मा",
+      "दिनेश जर्मा",
+      "महेश जर्मा"
+     ],
+     "parent": "बलवेव जर्मा",
+     "dependents": [
+      "श्रीनवती जर्मा",
+      "राधा जर्मा"
+     ],
+     "address": "नरहरपुर",
+     "village": "नरहरपुर",
+     "gp": "रामगढ़",
+     "tehsil": "जनकपुर",
+     "district": "नारायण",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.92 हेक्टेयर",
+     "khasra": "204/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "संजय जगत"
+     ],
+     "khasra": "204/6",
+     "area": "0.92 हेक्टेयर"
+    }
+   },
+   "real-10": {
+    "title": {
+     "holders": [
+      "जगदीश ध्रुव",
+      "कमला ध्रुव"
+     ],
+     "parent": "रामपाल ध्रुव",
+     "dependents": [
+      "रामदुर्ग ध्रुव",
+      "लक्ष्मी ध्रुव"
+     ],
+     "address": "पत्तेहुर",
+     "village": "नखरपुर",
+     "gp": "विजयनगर",
+     "tehsil": "नखरपुर",
+     "district": "नारायणपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.62 हेक्टेयर",
+     "khasra": "104/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "फतेहपुर",
+     "holders": [
+      "जगदीश धुव"
+     ],
+     "khasra": "104/6",
+     "area": "1.62 हेक्टेयर"
+    }
+   },
+   "real-11": {
+    "title": {
+     "holders": [
+      "श्रीम जमात",
+      "श्रीम जमात"
+     ],
+     "parent": "मनोहर जमात",
+     "dependents": [
+      "श्रीनवती जमात",
+      "सीता जमात"
+     ],
+     "address": "विजयनगर",
+     "village": "विजयनगर",
+     "gp": "मारापुर",
+     "tehsil": "फाटेपुर",
+     "district": "नरखपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.76 हेक्टेयर",
+     "khasra": "811/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "विजयनगर",
+     "holders": [
+      "भीम जगत"
+     ],
+     "khasra": "811/9",
+     "area": "0.76 हेक्टेयर"
+    }
+   },
+   "real-12": {
+    "title": {
+     "holders": [
+      "रामपाल ध्रुव",
+      "हिन्दी ध्रुव"
+     ],
+     "parent": "मोहन ध्रुव",
+     "dependents": [
+      "सोनपती ध्रुव",
+      "राधा ध्रुव"
+     ],
+     "address": "विजयनगर",
+     "village": "विजयनगर",
+     "gp": "ध्रुवगढ़",
+     "tehsil": "फारुदपुर",
+     "district": "कोल्हापूर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.51 हेक्टेयर",
+     "khasra": "269/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "विजयनगर",
+     "holders": [
+      "रामपाल धुव",
+      "दिनेश धुव"
+     ],
+     "khasra": "269/5",
+     "area": "2.51 हेक्टेयर"
+    }
+   },
+   "real-13": {
+    "title": {
+     "holders": [
+      "चित्रशम कश्यप",
+      "सुनीता कश्यप"
+     ],
+     "parent": "अमरनाथ कश्यप",
+     "dependents": [
+      "फलमती कश्यप",
+      "उषा कश्यप"
+     ],
+     "address": "जनकपुर",
+     "village": "जनकपुर",
+     "gp": "नरशपुर",
+     "tehsil": "कालदेवनगर",
+     "district": "विजयनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "350/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "चितराम कश्यप",
+      "सुनीता कश्यप"
+     ],
+     "khasra": "350/1",
+     "area": "0.48 हेक्टेयर"
+    }
+   },
+   "real-14": {
+    "title": {
+     "holders": [
+      "अजय कोरिम",
+      "जितम कोरिम"
+     ],
+     "parent": "राज कोरिम",
+     "dependents": [
+      "उषा कोरिम",
+      "गंगा कोरिम"
+     ],
+     "address": "कन्दवनगार",
+     "village": "कन्दवनगार",
+     "gp": "फारेहपुर",
+     "tehsil": "तारापुर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.34 हेक्टेयर",
+     "khasra": "244/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बलदेवनगर",
+     "holders": [
+      "अजय कोरोम",
+      "चितराम कोरोम"
+     ],
+     "khasra": "244/4",
+     "area": "3.34 हेक्टेयर"
+    }
+   },
+   "real-15": {
+    "title": {
+     "holders": [
+      "भोलाराम कश्यप",
+      "गीता कश्यप"
+     ],
+     "parent": "अमरनाथ कश्यप",
+     "dependents": [
+      "उपा कश्यप",
+      "मुनीता कश्यप"
+     ],
+     "address": "फातेहपुर",
+     "village": "फातेहपुर",
+     "gp": "जनकपुर",
+     "tehsil": "तारापुर",
+     "district": "नरहरपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.35 हेक्टेयर",
+     "khasra": "458/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "फतेहपुर",
+     "holders": [
+      "भोलाराम कश्यप",
+      "गीता कश्यप"
+     ],
+     "khasra": "458/7",
+     "area": "3.35 हेक्टेयर"
+    }
+   },
+   "real-16": {
+    "title": {
+     "holders": [
+      "Sangya Koirish, Yamuna Koirish"
+     ],
+     "parent": "Baldev Koirish",
+     "dependents": [
+      "Shila Koirish",
+      "Ganga Koirish"
+     ],
+     "address": "Dhupgarh",
+     "village": "Dhupgarh",
+     "gp": "Nagarapur",
+     "tehsil": "Shitapur",
+     "district": "Ramsagar",
+     "category": "Anusuchit Janjati ya Any Parparagat Vani",
+     "area": "2.00 Hectare",
+     "khasra": "975/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "संजय कोरम"
+     ],
+     "khasra": "975/1",
+     "area": "2.00 हेक्टेयर"
+    }
+   },
+   "real-17": {
+    "title": {
+     "holders": [
+      "चरणदास नेगी",
+      "शरदता नेगी"
+     ],
+     "parent": "अजदेव नेगी",
+     "dependents": [
+      "रंजा नेगी",
+      "गीता नेगी"
+     ],
+     "address": "जनकपुर",
+     "village": "जनकपुर",
+     "gp": "पतेहपुर",
+     "tehsil": "नरशपुर",
+     "district": "विजयनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.56 हेक्टेयर",
+     "khasra": "366/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "चरणदास नेगी"
+     ],
+     "khasra": "366/8",
+     "area": "1.56 हेक्टेयर"
+    }
+   },
+   "real-18": {
+    "title": {
+     "holders": [
+      "किशन नेगी",
+      "चरणदास नेगी"
+     ],
+     "parent": "शमदास नेगी",
+     "dependents": [
+      "अशा नेगी",
+      "रीता नेगी"
+     ],
+     "address": "नरहरपुर",
+     "village": "नरहरपुर",
+     "gp": "बुपमाद",
+     "tehsil": "विजयनगर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.41 हेक्टेयर",
+     "khasra": "663/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "किशन नेगी"
+     ],
+     "khasra": "663/7",
+     "area": "1.41 हेक्टेयर"
+    }
+   },
+   "real-19": {
+    "title": {
+     "holders": [
+      "महेश नेगी",
+      "विजय नेगी",
+      "शमदास नेगी"
+     ],
+     "parent": "लक्ष्मण नेगी",
+     "dependents": [
+      "अनुसूचित जनजाति",
+      "जनजाति"
+     ],
+     "address": "112 इंचेपुर",
+     "village": "जनकपुर",
+     "gp": "कलदेवनगर",
+     "tehsil": "नरहरपुर",
+     "district": "तारापुर",
+     "category": "अनुसूचित जनजाति या अन्य परंपरागत वन निवासी",
+     "area": "691/",
+     "khasra": "691/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "महेश नेगी",
+      "विजय नेगी",
+      "रामदास नेगी"
+     ],
+     "khasra": "691/5",
+     "area": "1.12 हेक्टेयर"
+    }
+   },
+   "real-20": {
+    "title": {
+     "holders": [
+      "मनोहर जरात",
+      "विजय जरात",
+      "चन्द्रदास जरात"
+     ],
+     "parent": "बलराम जरात",
+     "dependents": [
+      "सीता जरात",
+      "नन्दी जरात"
+     ],
+     "address": "चीतापुर",
+     "village": "सीतापुर",
+     "gp": "नाशपुर",
+     "tehsil": "धुपराड",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.78 हेक्टेयर",
+     "khasra": "176/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "मनोहर जगत"
+     ],
+     "khasra": "176/8",
+     "area": "2.78 हेक्टेयर"
+    }
+   },
+   "real-21": {
+    "title": {
+     "holders": [
+      "अमरनाथ केशयप, सीता केशयप",
+      "शिवगल केशयप"
+     ],
+     "parent": "शिवगल केशयप",
+     "dependents": [
+      "कमला केशयप",
+      "मुनीता केशयप"
+     ],
+     "address": "नरसपुर",
+     "village": "नरसपुर",
+     "gp": "धपमार",
+     "tehsil": "फरहदपुर",
+     "district": "कल्देवनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.43 हेक्टेयर",
+     "khasra": "747/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "अमरनाथ कश्यप",
+      "गीता कश्यप"
+     ],
+     "khasra": "747/5",
+     "area": "1.43 हेक्टेयर"
+    }
+   },
+   "real-22": {
+    "title": {
+     "holders": [
+      "रामदास कोरम, शंकर कोरम, दिनेश कोरम"
+     ],
+     "parent": "शीलान कोरम",
+     "dependents": [
+      "फेमला कोरम, श्रीनपती कोरम"
+     ],
+     "address": "जनकपुर",
+     "village": "दुधपुर",
+     "gp": "विजयनगर",
+     "tehsil": "दुधपुर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.37 हेक्टेयर",
+     "khasra": "488/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "रामगढ़",
+     "holders": [
+      "रामदास कोरम",
+      "शंकर कोरम",
+      "दिनेश कोरम"
+     ],
+     "khasra": "488/2",
+     "area": "3.37 हेक्टेयर"
+    }
+   },
+   "real-23": {
+    "title": {
+     "holders": [
+      "महेश जय",
+      "लक्ष्मी जय"
+     ],
+     "parent": "अमरनाथ जय",
+     "dependents": [
+      "फुलसती जय",
+      "गीता जय"
+     ],
+     "address": "गौरवपुर",
+     "village": "नरशपुर",
+     "gp": "नारायणपुर",
+     "tehsil": "फोहरपुर",
+     "district": "नरशपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.32 हेक्टेयर",
+     "khasra": "683/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "रामगढ़",
+     "holders": [
+      "महेश जगत",
+      "लक्ष्मी जगत"
+     ],
+     "khasra": "883/4",
+     "area": "2.82 हेक्टेयर"
+    }
+   },
+   "real-24": {
+    "title": {
+     "holders": [
+      "श्रीदुर्गम केशव",
+      "मुनीता केशव"
+     ],
+     "parent": "अभिराज केशव",
+     "dependents": [
+      "गीता केशव",
+      "गंगा केशव"
+     ],
+     "address": "धुपगढ़",
+     "village": "धुपगढ़",
+     "gp": "सीतापुर",
+     "tehsil": "विजयनगर",
+     "district": "तारापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.35 हेक्टेयर",
+     "khasra": "786/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "छोटूराम कश्यप"
+     ],
+     "khasra": "786/1",
+     "area": "1.35 हेक्टेयर"
+    }
+   },
+   "real-25": {
+    "title": {
+     "holders": [
+      "लक्ष्मी कोरीम",
+      "रमेश कोरीम"
+     ],
+     "parent": "रमेश कोरीम",
+     "dependents": [
+      "अथा कोरीम",
+      "गंगा कोरीम"
+     ],
+     "address": "फोहपुर",
+     "village": "फोहपुर",
+     "gp": "दुर्गापुर",
+     "tehsil": "रामगढ़",
+     "district": "बल्लेवनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.99 हेक्टेयर",
+     "khasra": "183/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "फतेहपुर",
+     "holders": [
+      "लखन कोरिम"
+     ],
+     "khasra": "183/6",
+     "area": "0.99 हेक्टेयर"
+    }
+   },
+   "real-26": {
+    "title": {
+     "holders": [
+      "मेहेश कश्यप",
+      "रीता कश्यप"
+     ],
+     "parent": "बनवारिनाल कश्यप",
+     "dependents": [
+      "शीता कश्यप",
+      "रामकुमार कश्यप"
+     ],
+     "address": "जनकपुर",
+     "village": "जनकपुर",
+     "gp": "बनदेवनगर",
+     "tehsil": "धुगार",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.28 हेक्टेयर",
+     "khasra": "678/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "महेश कश्यप"
+     ],
+     "khasra": "678/3",
+     "area": "3.28 हेक्टेयर"
+    }
+   },
+   "real-27": {
+    "title": {
+     "holders": [
+      "राजू कोरीम",
+      "लक्ष्मी कोरीम"
+     ],
+     "parent": "अजय कोरीम",
+     "dependents": [
+      "सीता कोरीम",
+      "मुनीता कोरीम"
+     ],
+     "address": "खसरा क्र. 125/2, पुर्वी: अंगल, पश्चिम: लालब",
+     "village": "खिलापुर",
+     "gp": "फारहपुर",
+     "tehsil": "विजयनगर",
+     "district": "खिलापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "125/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "रामगढ़",
+     "holders": [
+      "राजू कोरम",
+      "लक्ष्मी कोरम"
+     ],
+     "khasra": "125/2",
+     "area": "1.73 हेक्टेयर"
+    }
+   },
+   "real-28": {
+    "title": {
+     "holders": [
+      "शिवराम कोरीम, फुलमती कोरिम",
+      "मनोहर कोरीम"
+     ],
+     "parent": "मनोहर कोरीम",
+     "dependents": [
+      "अशा कोरीम",
+      "उपा कोरिम"
+     ],
+     "address": "चित्तापुर",
+     "village": "सीतापुर",
+     "gp": "नरहरपुर",
+     "tehsil": "जनकपुर",
+     "district": "फारहपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.09 हेक्टेयर",
+     "khasra": "69/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": false
+     }
+    },
+    "record": {
+     "village": "सीतापुर",
+     "holders": [
+      "चितराम कोरॉम",
+      "फूलमती कोरॉम"
+     ],
+     "khasra": "691/2",
+     "area": "3.09 हेक्टेयर"
+    }
+   },
+   "real-29": {
+    "title": {
+     "holders": [
+      "रमेश जर्मात",
+      "श्रवणी जर्मात"
+     ],
+     "parent": "विजय जर्मात",
+     "dependents": [
+      "अनुसूचित जनजाति"
+     ],
+     "address": "2.19 दुनेपुर",
+     "village": "रामगढ़",
+     "gp": "कान्देवनगर",
+     "tehsil": "जनकपुर",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "दुनेपुर",
+     "khasra": "195/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "सीतापुर",
+     "holders": [
+      "रमेश जगत",
+      "सरस्वती जगत"
+     ],
+     "khasra": "195/5",
+     "area": "1.58 हेक्टेयर"
+    }
+   },
+   "real-30": {
+    "title": {
+     "holders": [
+      "मनोहर नेगी",
+      "गमुना नेगी"
+     ],
+     "parent": "चित्राम नेगी",
+     "dependents": [
+      "कमला नेगी",
+      "लक्ष्मी नेगी"
+     ],
+     "address": "दुधगढ़",
+     "village": "दुधगढ़",
+     "gp": "फारहपुर",
+     "tehsil": "बन्देवनगर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.32 हेक्टेयर",
+     "khasra": "195/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "मनोहर नेगी",
+      "यमुना नेगी"
+     ],
+     "khasra": "195/6",
+     "area": "1.61 हेक्टेयर"
+    }
+   }
+  }
+ },
+ "haq": {
+  "cases": 30,
+  "right": 12,
+  "right_verdict": 15,
+  "wrongly_named": 4,
+  "to_person": 17,
+  "lost_total": 17,
+  "lost_found": 8,
+  "lost_found_or_flagged": 17,
+  "passed_as_clear_wrongly": 0,
+  "false_alarm": 0,
+  "fields": {
+   "title.holders": 20.0,
+   "title.area": 66.7,
+   "title.khasra": 90.0,
+   "title.dependents": 33.3,
+   "title.parent": 40.0,
+   "title.village": 56.7,
+   "title.gp": 50.0,
+   "title.tehsil": 76.7,
+   "title.district": 73.3,
+   "title.category": 93.3,
+   "title.signatures": 98.9,
+   "record.holders": 96.7,
+   "record.area": 100.0,
+   "record.khasra": 100.0,
+   "record.village": 96.7
+  },
+  "field_accuracy": {
+   "hi": 60.0,
+   "all": 60.0
+  },
+  "by_problem": {
+   "area_reduced": "2/3",
+   "clear": "1/9",
+   "holder_dropped": "1/4",
+   "khasra_changed": "3/3",
+   "stained": "2/2",
+   "unsigned": "1/2",
+   "wife_dropped": "2/7"
+  },
+  "wrong": [
+   {
+    "id": "real-01",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it."
+    ]
+   },
+   {
+    "id": "real-03",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it."
+    ]
+   },
+   {
+    "id": "real-05",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it.",
+     "The area on the title cannot be read. A person must look at it.",
+     "The khasra or compartment number on the title cannot be read. A person must look at it."
+    ]
+   },
+   {
+    "id": "real-08",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it.",
+     "'सीता कोरमि' on the title and 'गीता कोरम' in the land record do not match. Check whether they are the same person.",
+     "'श्रीम कोरमि' on the title and 'भीम कोरम' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-09",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names दिनेश जर्मा. The land record does not.",
+     "The title names महेश जर्मा. The land record does not.",
+     "'शंजय जर्मा' on the title and 'संजय जगत' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-11",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it.",
+     "The title says village banajati. The land record says vijayanagar."
+    ]
+   },
+   {
+    "id": "real-12",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "'हिन्दी ध्रुव' on the title and 'दिनेश धुव' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "real-14",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it.",
+     "'निताम कोरिम' on the title and 'चितराम कोरोम' in the land record do not match. Check whether they are the same person.",
+     "The title says village kandavanagar. The land record says baladevanagar."
+    ]
+   },
+   {
+    "id": "real-17",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names शरदता नेगी. The land record does not.",
+     "The title says village vijaganagar. The land record says janakapur."
+    ]
+   },
+   {
+    "id": "real-19",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it."
+    ]
+   },
+   {
+    "id": "real-20",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it.",
+     "The title says village sitapur. The land record says dhupagarh."
+    ]
+   },
+   {
+    "id": "real-21",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it.",
+     "The title says village narasapur. The land record says naraharapur."
+    ]
+   },
+   {
+    "id": "real-22",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it.",
+     "The title says village janakapur. The land record says ramagarh."
+    ]
+   },
+   {
+    "id": "real-23",
+    "problem": "unsigned",
+    "language": "hi",
+    "want": "title_defect",
+    "got": "needs_person",
+    "findings": [
+     "'लक्ष्मी जय' on the title and 'लक्ष्मी जगत' in the land record do not match. Check whether they are the same person.",
+     "'महेश जय' on the title and 'महेश जगत' in the land record do not match. Check whether they are the same person.",
+     "The title gives 2.320 ha. The land record gives 2.820 ha, 0.500 ha more.",
+     "The title says village naraharapur. The land record says ramagarh."
+    ]
+   },
+   {
+    "id": "real-24",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it.",
+     "The area on the title cannot be read. A person must look at it."
+    ]
+   },
+   {
+    "id": "real-25",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it.",
+     "The title says village pharahapur. The land record says phatehapur."
+    ]
+   },
+   {
+    "id": "real-26",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it.",
+     "The title names रीता कश्यप. The land record does not."
+    ]
+   },
+   {
+    "id": "real-30",
+    "problem": "area_reduced",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it.",
+     "'गमुना नेगी' on the title and 'यमुना नेगी' in the land record do not match. Check whether they are the same person.",
+     "The title says village janakapur. The land record says dhupagarh."
+    ]
+   }
+  ],
+  "seconds_per_case": 59.5,
+  "readings": {
+   "real-01": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "शमदाम कोरीम",
+     "dependents": [
+      "लक्ष्मी कोरीम",
+      "फूलमती कोरीम"
+     ],
+     "address": "नरहपुर",
+     "village": "नरहपुर",
+     "gp": "फरहपुर",
+     "tehsil": "धुगांड",
+     "district": "विजयनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.25 हेक्टेयर",
+     "khasra": "273/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "भीम कोरीम"
+     ],
+     "khasra": "273/6",
+     "area": "1.25 हेक्टेयर"
+    }
+   },
+   "real-02": {
+    "title": {
+     "holders": [
+      "शंलाशम नेगी",
+      "शरवती नेगी"
+     ],
+     "parent": "राजु नेगी",
+     "dependents": [
+      "राधा नेगी",
+      "फलमती नेगी"
+     ],
+     "address": "धुपागढ़",
+     "village": "धुपागढ़",
+     "gp": "विजगनगर",
+     "tehsil": "रामगढ़",
+     "district": "श्रीतापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.70 हेक्टेयर",
+     "khasra": "426/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "भोलाराम नेगी",
+      "सरस्वती नेगी"
+     ],
+     "khasra": "426/7",
+     "area": "0.47 हेक्टेयर"
+    }
+   },
+   "real-03": {
+    "title": {
+     "holders": [
+      "चरणदास नेगी",
+      "आशा नेगी"
+     ],
+     "parent": "संजीव नेगी",
+     "dependents": [
+      "फुलमती नेगी",
+      "कमला नेगी"
+     ],
+     "address": "विजयनगर",
+     "village": "विजयनगर",
+     "gp": "दुधगढ़",
+     "tehsil": "बनदेवनगर",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "367/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "विजयनगर",
+     "holders": [
+      "चरणदास नेगी",
+      "आशा नेगी"
+     ],
+     "khasra": "367/2",
+     "area": "0.85 हेक्टेयर"
+    }
+   },
+   "real-04": {
+    "title": {
+     "holders": [
+      "चारदीश ध्रुव",
+      "कमला ध्रुव"
+     ],
+     "parent": "लक्ष्मण ध्रुव",
+     "dependents": [
+      "लक्ष्मी ध्रुव",
+      "फूलमती ध्रुव"
+     ],
+     "address": "जनकपुर",
+     "village": "जनकपुर",
+     "gp": "रामगढ़",
+     "tehsil": "नरहरपुर",
+     "district": "छत्तीसगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.03 हेक्टेयर",
+     "khasra": "511/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "जगदीश शुव",
+      "कमला शुव"
+     ],
+     "khasra": "529/7",
+     "area": "3.03 हेक्टेयर"
+    }
+   },
+   "real-05": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "जीलाल जर्मात",
+     "dependents": [
+      "शीला जर्मात",
+      "सुनीता जर्मात"
+     ],
+     "address": "बन्देवनगर",
+     "village": "बन्देवनगर",
+     "gp": "फरहदपुर",
+     "tehsil": "श्रीतापुर",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "UNCLEAR",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बलदेवनगर",
+     "holders": [
+      "जगदीश जगत",
+      "आशा जगत"
+     ],
+     "khasra": "29/7",
+     "area": "2.11 हेक्टेयर"
+    }
+   },
+   "real-06": {
+    "title": {
+     "holders": [
+      "रामदास ध्रुव",
+      "शीता ध्रुव"
+     ],
+     "parent": "जमादीश ध्रुव",
+     "dependents": [
+      "फूलमती ध्रुव",
+      "शीता ध्रुव"
+     ],
+     "address": "धुमराड़",
+     "village": "धुमराड़",
+     "gp": "जनकपुर",
+     "tehsil": "रामगढ़",
+     "district": "कल्देवनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "418/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "रामदास धूव",
+      "गीता धूव"
+     ],
+     "khasra": "908/6",
+     "area": "3.51 हेक्टेयर"
+    }
+   },
+   "real-07": {
+    "title": {
+     "holders": [
+      "अल्ला कश्यप",
+      "शीता कश्यप"
+     ],
+     "parent": "मनोहर कश्यप",
+     "dependents": [
+      "शीता कश्यप",
+      "आशा कश्यप"
+     ],
+     "address": "अनुसूचित जनजाति",
+     "village": "जनजाति",
+     "gp": "दुधपुर",
+     "tehsil": "शीतापुर",
+     "district": "फातेहपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.46 हेक्टेयर",
+     "khasra": "407/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तारापुर",
+     "holders": [
+      "अजय कश्यप",
+      "गीता कश्यप"
+     ],
+     "khasra": "425/9",
+     "area": "2.46 हेक्टेयर"
+    }
+   },
+   "real-08": {
+    "title": {
+     "holders": [
+      "श्रीम कोरमि",
+      "सीता कोरमि"
+     ],
+     "parent": "शंकर कोरमि",
+     "dependents": [
+      "शंकर कोरमि",
+      "उपा कोरमि"
+     ],
+     "address": "बन्देवनगर",
+     "village": "बन्देवनगर",
+     "gp": "बिजयनगर",
+     "tehsil": "फारहपुर",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "638/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बलदेवनगर",
+     "holders": [
+      "भीम कोरम",
+      "गीता कोरम"
+     ],
+     "khasra": "638/9",
+     "area": "1.91 हेक्टेयर"
+    }
+   },
+   "real-09": {
+    "title": {
+     "holders": [
+      "शंजय जर्मा",
+      "दिनेश जर्मा",
+      "महेश जर्मा"
+     ],
+     "parent": "बलवेंद्र जर्मा",
+     "dependents": [
+      "श्रीनवती जर्मा",
+      "राधा जर्मा"
+     ],
+     "address": "नरहरपुर",
+     "village": "नरहरपुर",
+     "gp": "रामगढ़",
+     "tehsil": "जनकपुर",
+     "district": "नारायण",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.92 हेक्टेयर",
+     "khasra": "204/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "संजय जगत"
+     ],
+     "khasra": "204/6",
+     "area": "0.92 हेक्टेयर"
+    }
+   },
+   "real-10": {
+    "title": {
+     "holders": [
+      "जगदीश ध्रुव",
+      "कमला ध्रुव"
+     ],
+     "parent": "रामपाल ध्रुव",
+     "dependents": [
+      "अबुसुचित",
+      "जानजाति"
+     ],
+     "address": "फरहपुर",
+     "village": "नारहपुर",
+     "gp": "विजयनगर",
+     "tehsil": "नरहपुर",
+     "district": "नारायणपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.62 हेक्टेयर",
+     "khasra": "104/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "फतेहपुर",
+     "holders": [
+      "जगदीश धुव"
+     ],
+     "khasra": "104/6",
+     "area": "1.62 हेक्टेयर"
+    }
+   },
+   "real-11": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "मनोहर जमात",
+     "dependents": [
+      "श्रीनवती जमात",
+      "रीता जमात"
+     ],
+     "address": "अनुसूचित जनजाति",
+     "village": "बनजाति",
+     "gp": "तारापुर",
+     "tehsil": "फाटेपुर",
+     "district": "नरखपुर",
+     "category": "0.76 हेक्टेयर",
+     "area": "0.76 हेक्टेयर",
+     "khasra": "811/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "विजयनगर",
+     "holders": [
+      "भीम जगत"
+     ],
+     "khasra": "811/9",
+     "area": "0.76 हेक्टेयर"
+    }
+   },
+   "real-12": {
+    "title": {
+     "holders": [
+      "रामपाल ध्रुव",
+      "हिन्दी ध्रुव"
+     ],
+     "parent": "मोहन ध्रुव",
+     "dependents": [
+      "सोनपती ध्रुव",
+      "राधा ध्रुव"
+     ],
+     "address": "विजयनगर",
+     "village": "विजयनगर",
+     "gp": "धुगांड",
+     "tehsil": "फारेहपुर",
+     "district": "कोल्हापूर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.51 हेक्टेयर",
+     "khasra": "269/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "विजयनगर",
+     "holders": [
+      "रामपाल धुव",
+      "दिनेश धुव"
+     ],
+     "khasra": "269/5",
+     "area": "2.51 हेक्टेयर"
+    }
+   },
+   "real-13": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "अमरनाथ कश्यप",
+     "dependents": [
+      "फलमती कश्यप",
+      "उषा कश्यप"
+     ],
+     "address": "जनकपुर",
+     "village": "जनकपुर",
+     "gp": "नरखपुर",
+     "tehsil": "कालदेवनगर",
+     "district": "विजयनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "350/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "चितराम कश्यप",
+      "सुनीता कश्यप"
+     ],
+     "khasra": "350/1",
+     "area": "0.48 हेक्टेयर"
+    }
+   },
+   "real-14": {
+    "title": {
+     "holders": [
+      "अजय कोरिम",
+      "निताम कोरिम"
+     ],
+     "parent": "राज कोरिम",
+     "dependents": [
+      "उषा कोरिम",
+      "गंगा कोरिम"
+     ],
+     "address": "कन्दवनगार",
+     "village": "कन्दवनगार",
+     "gp": "फारहपुर",
+     "tehsil": "तारापुर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "244/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बलदेवनगर",
+     "holders": [
+      "अजय कोरोम",
+      "चितराम कोरोम"
+     ],
+     "khasra": "244/4",
+     "area": "3.34 हेक्टेयर"
+    }
+   },
+   "real-15": {
+    "title": {
+     "holders": [
+      "भोलाराम कश्यप",
+      "गीता कश्यप"
+     ],
+     "parent": "अमरनाथ कश्यप",
+     "dependents": [
+      "उपा कश्यप",
+      "मुनीता कश्यप"
+     ],
+     "address": "फातेहपुर",
+     "village": "फातेहपुर",
+     "gp": "जनकपुर",
+     "tehsil": "तारापुर",
+     "district": "नरहरपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.35 हेक्टेयर",
+     "khasra": "458/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "फतेहपुर",
+     "holders": [
+      "भोलाराम कश्यप",
+      "गीता कश्यप"
+     ],
+     "khasra": "458/7",
+     "area": "3.35 हेक्टेयर"
+    }
+   },
+   "real-16": {
+    "title": {
+     "holders": [
+      "संजय कोरिया",
+      "यमुना कोरिया"
+     ],
+     "parent": "बलवेव कोरिया",
+     "dependents": [
+      "श्रीता कोरिया",
+      "गंगा कोरिया"
+     ],
+     "address": "धुपगढ़",
+     "village": "धुपगढ़",
+     "gp": "नागपुर",
+     "tehsil": "श्रीतापुर",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.00 हेक्टेयर",
+     "khasra": "975/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "संजय कोरम"
+     ],
+     "khasra": "975/1",
+     "area": "2.00 हेक्टेयर"
+    }
+   },
+   "real-17": {
+    "title": {
+     "holders": [
+      "चरणदास नेगी",
+      "शरदता नेगी"
+     ],
+     "parent": "अजदेव नेगी",
+     "dependents": [
+      "अनुसूचित जनजाति"
+     ],
+     "address": "जनकपुर",
+     "village": "विजगनगर",
+     "gp": "पतेहपुर",
+     "tehsil": "नरशपुर",
+     "district": "पटाड़ा",
+     "category": "जनजाति",
+     "area": "1.56 हेक्टेयर",
+     "khasra": "366/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "चरणदास नेगी"
+     ],
+     "khasra": "366/8",
+     "area": "1.56 हेक्टेयर"
+    }
+   },
+   "real-18": {
+    "title": {
+     "holders": [
+      "किशन नेगी",
+      "चरणदास नेगी"
+     ],
+     "parent": "शमदास नेगी",
+     "dependents": [
+      "अशा नेगी",
+      "रीता नेगी"
+     ],
+     "address": "नरहरपुर",
+     "village": "नरहरपुर",
+     "gp": "बुपमाद",
+     "tehsil": "विजयनगर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.41 हेक्टेयर",
+     "khasra": "663/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "किशन नेगी"
+     ],
+     "khasra": "663/7",
+     "area": "1.41 हेक्टेयर"
+    }
+   },
+   "real-19": {
+    "title": {
+     "holders": [
+      "महेश नेगी",
+      "विजय नेगी",
+      "शमदास नेगी"
+     ],
+     "parent": "लक्ष्मण नेगी",
+     "dependents": [
+      "अनुसूचित जनजाति",
+      "जनजाति"
+     ],
+     "address": "112 इंचेपुर",
+     "village": "जनकपुर",
+     "gp": "कलदेवनगर",
+     "tehsil": "नरहरपुर",
+     "district": "तारापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "691/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "महेश नेगी",
+      "विजय नेगी",
+      "रामदास नेगी"
+     ],
+     "khasra": "691/5",
+     "area": "1.12 हेक्टेयर"
+    }
+   },
+   "real-20": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "बलराम जरात",
+     "dependents": [
+      "सीता जरात",
+      "नूरु जरात"
+     ],
+     "address": "चित्तापुर",
+     "village": "सीतापुर",
+     "gp": "नाशपुर",
+     "tehsil": "धुपराड़",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.78 हेक्टेयर",
+     "khasra": "176/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "मनोहर जगत"
+     ],
+     "khasra": "176/8",
+     "area": "2.78 हेक्टेयर"
+    }
+   },
+   "real-21": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "शिवगल केशयप",
+     "dependents": [
+      "कमला केशयप",
+      "मुनीता केशयप"
+     ],
+     "address": "नरसपुर",
+     "village": "नरसपुर",
+     "gp": "धपमार",
+     "tehsil": "फरहदपुर",
+     "district": "कल्देवनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.43 हेक्टेयर",
+     "khasra": "747/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नरहरपुर",
+     "holders": [
+      "अमरनाथ कश्यप",
+      "गीता कश्यप"
+     ],
+     "khasra": "747/5",
+     "area": "1.43 हेक्टेयर"
+    }
+   },
+   "real-22": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "शीलाल कोरम",
+     "dependents": [
+      "फेमला कोरम, श्रीनगरी कोरम"
+     ],
+     "address": "अनुसूचित जनजाति",
+     "village": "जनकपुर",
+     "gp": "विजयनगर",
+     "tehsil": "धुणगढ़",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.37 हेक्टेयर",
+     "khasra": "488/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "रामगढ़",
+     "holders": [
+      "रामदास कोरम",
+      "शंकर कोरम",
+      "दिनेश कोरम"
+     ],
+     "khasra": "488/2",
+     "area": "3.37 हेक्टेयर"
+    }
+   },
+   "real-23": {
+    "title": {
+     "holders": [
+      "महेश जय",
+      "लक्ष्मी जय"
+     ],
+     "parent": "अमरनाथ जय",
+     "dependents": [
+      "अनुसूचित जनजाति"
+     ],
+     "address": "गौरी जय",
+     "village": "नरहरपुर",
+     "gp": "नारायणपुर",
+     "tehsil": "फोहरपुर",
+     "district": "नरहरपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.32 हेक्टेयर",
+     "khasra": "883/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "रामगढ़",
+     "holders": [
+      "महेश जगत",
+      "लक्ष्मी जगत"
+     ],
+     "khasra": "883/4",
+     "area": "2.82 हेक्टेयर"
+    }
+   },
+   "real-24": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "अभिराज केशय",
+     "dependents": [
+      "गीता केशय",
+      "गंगा केशय"
+     ],
+     "address": "धुपगढ़",
+     "village": "धुपगढ़",
+     "gp": "सीतापुर",
+     "tehsil": "विजयनगर",
+     "district": "तारापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "786/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "छोटूराम कश्यप"
+     ],
+     "khasra": "786/1",
+     "area": "1.35 हेक्टेयर"
+    }
+   },
+   "real-25": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "रमेश कोरीम",
+     "dependents": [
+      "अथा कोरीम",
+      "गंगा कोरीम"
+     ],
+     "address": "फरहपुर",
+     "village": "फरहपुर",
+     "gp": "दुर्गापुर",
+     "tehsil": "रामगढ़",
+     "district": "बल्लेहवनगर",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.99 हेक्टेयर",
+     "khasra": "183/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "फतेहपुर",
+     "holders": [
+      "लखन कोरिम"
+     ],
+     "khasra": "183/6",
+     "area": "0.99 हेक्टेयर"
+    }
+   },
+   "real-26": {
+    "title": {
+     "holders": [
+      "मेहश कश्यप",
+      "रीता कश्यप"
+     ],
+     "parent": "बनवारिनान कश्यप",
+     "dependents": [
+      "अनुसूचित जनजाति"
+     ],
+     "address": "जनकपुर",
+     "village": "जनकपुर",
+     "gp": "बनदोवनगर",
+     "tehsil": "धुगार",
+     "district": "रामगढ़",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "678/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "जनकपुर",
+     "holders": [
+      "महेश कश्यप"
+     ],
+     "khasra": "678/3",
+     "area": "3.28 हेक्टेयर"
+    }
+   },
+   "real-27": {
+    "title": {
+     "holders": [
+      "राजू कोरीम",
+      "लक्ष्मी कोरीम"
+     ],
+     "parent": "अजय कोरीम",
+     "dependents": [
+      "सीता कोरीम",
+      "मुनीता कोरीम"
+     ],
+     "address": "खसरा क्र. 125/2, पुर्व : जंगल, पश्चिम : लालब",
+     "village": "खिलापुर",
+     "gp": "फारहपुर",
+     "tehsil": "विजयनगर",
+     "district": "खिलापुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "125/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "रामगढ़",
+     "holders": [
+      "राजू कोरम",
+      "लक्ष्मी कोरम"
+     ],
+     "khasra": "125/2",
+     "area": "1.73 हेक्टेयर"
+    }
+   },
+   "real-28": {
+    "title": {
+     "holders": [
+      "शिवराम कोरीम",
+      "फुलमती कोरीम"
+     ],
+     "parent": "मनोहर कोरीम",
+     "dependents": [
+      "अशा कोरीम",
+      "उपा कोरीम"
+     ],
+     "address": "चित्तापुर",
+     "village": "सीतापुर",
+     "gp": "नरहपुर",
+     "tehsil": "जनकपुर",
+     "district": "फारहपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.09 हेक्टेयर",
+     "khasra": "UNCLEAR",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": false
+     }
+    },
+    "record": {
+     "village": "सीतापुर",
+     "holders": [
+      "चितराम कोरॉम",
+      "फूलमती कोरॉम"
+     ],
+     "khasra": "691/2",
+     "area": "3.09 हेक्टेयर"
+    }
+   },
+   "real-29": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "विजय जर्मात",
+     "dependents": [
+      "अनुसूचित जनजाति"
+     ],
+     "address": "खसरा क्र. 195/5, पूर्व : पंगलन, पी छम : तालख",
+     "village": "रामगढ़",
+     "gp": "कान्देवनगर",
+     "tehsil": "जनकपुर",
+     "district": "अहमदाबाद",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.19 हेक्टेयर",
+     "khasra": "195/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "सीतापुर",
+     "holders": [
+      "रमेश जगत",
+      "सरस्वती जगत"
+     ],
+     "khasra": "195/5",
+     "area": "1.58 हेक्टेयर"
+    }
+   },
+   "real-30": {
+    "title": {
+     "holders": [
+      "मनोहर नेगी",
+      "गमुना नेगी"
+     ],
+     "parent": "चित्रशम नेगी",
+     "dependents": [
+      "कमला नेगी",
+      "लक्ष्मी नेगी"
+     ],
+     "address": "बन्देवनगर",
+     "village": "जनकपुर",
+     "gp": "फारहपुर",
+     "tehsil": "बन्देवनगर",
+     "district": "जनकपुर",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "195/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "धूपगढ़",
+     "holders": [
+      "मनोहर नेगी",
+      "यमुना नेगी"
+     ],
+     "khasra": "195/6",
+     "area": "1.61 हेक्टेयर"
+    }
+   }
+  }
+ }
+}

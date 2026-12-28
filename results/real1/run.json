@@ -1,0 +1,16 @@
+{
+ "name": "real1",
+ "quant": "fp16",
+ "jobs": 210,
+ "total_seconds": 2607,
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "peak_gb": [
+  8.56,
+  9.66
+ ],
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

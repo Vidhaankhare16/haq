@@ -12,6 +12,21 @@ Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for
 
 <!-- results -->
 
+**Real handwriting: 30 files**
+
+| | Patram asked once | Haq |
+|---|---|---|
+| Right verdict, reason and names | 11 of 30 | 12 of 30 |
+| Right verdict | 19 of 30 | 15 of 30 |
+| Lost rights found | 7 of 17 | 8 of 17 |
+| Lost rights found or sent to a person | 17 of 17 | 17 of 17 |
+| Problem files passed as fine | 0 | 0 |
+| False alarms | 0 | 0 |
+| People wrongly named as lost | 9 | 4 |
+| Files sent to a person | 11 | 17 |
+| Field accuracy on the title | 63.0% | 60.0% |
+| Seconds per file (2 pages, Kaggle T4 x2) | 35.4 | 59.5 |
+
 **Public benchmark, TORQUE Hindi tables: 113 questions**
 
 | | Patram asked once | With the second look |
@@ -19,9 +34,9 @@ Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for
 | Accuracy on answered questions | 69.9% | 74.5% |
 | Questions answered | 100% | 90.3% |
 
-The final tests on 72 files are still running. Their rules were locked in `results/frozen.sha256` first.
-
 <!-- /results -->
+
+**What the real-handwriting result means.** Haq does not read handwriting better than Patram asked once: 12 files right against 11 is no real difference. It guesses less. It stated wrong holder names on 14 files instead of 24, a wrong area on 1 instead of 5, and wrongly reported 4 people as lost instead of 9. The price is more work for people: it flagged 29 of the 30 files, including 8 of the 9 with nothing wrong. So "17 of 17 lost rights found or sent to a person" says little on this set. On real handwriting, Haq is a careful assistant and does not save much work yet.
 
 A file is **right** only if the verdict, the reason and the people named are all correct. A given name must match by sound, and a surname may be one letter off. Exact spelling is measured by field accuracy.
 

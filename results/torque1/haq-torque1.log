@@ -1,0 +1,38 @@
+[{"stream_name":"stderr","time":19.223539313,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":19.223599437,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":19.223606622,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":19.223611201,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":19.223615482,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.273808453,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":49.273839563,"data":"I0000 00:00:1798464109.198677       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":56.801692306,"data":"Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\n"}
+,{"stream_name":"stderr","time":58.550013226,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":3779.64235239,"data":"\rLoading checkpoint shards:   0%|          | 0/3 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  33%|███▎      | 1/3 [22:39\u003c45:19, 1359.91s/it]\rLoading checkpoint shards:  67%|██████▋   | 2/3 [44:19\u003c22:04, 1324.25s/it]\rLoading checkpoint shards: 100%|██████████| 3/3 [1:01:59\u003c00:00, 1203.92s/it]\rLoading checkpoint shards: 100%|██████████| 3/3 [1:01:59\u003c00:00, 1239.97s/it]\n"}
+,{"stream_name":"stdout","time":3779.898007964,"data":"loaded in 3725 s on ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":3786.546064243,"data":"1 / 226 torque-hin-1.jpg|0b68b7ef3a 6.28 s | तमिलनाडु\n"}
+,{"stream_name":"stdout","time":3790.670248541,"data":"2 / 226 torque-hin-1.jpg|f66c2108c5 4.12 s | तमिलनाडु: 23.3%\n"}
+,{"stream_name":"stdout","time":3794.060649185,"data":"3 / 226 torque-hin-1.jpg|d0677a3fad 3.39 s | 15.1%\n"}
+,{"stream_name":"stdout","time":3797.475911429,"data":"4 / 226 torque-hin-1.jpg|0c79c36837 3.42 s | 15.1%\n"}
+,{"stream_name":"stdout","time":3800.924208444,"data":"5 / 226 torque-hin-1.jpg|c4bfc3ac50 3.45 s | 14.1%\n"}
+,{"stream_name":"stdout","time":3804.436119979,"data":"6 / 226 torque-hin-1.jpg|0c1876252b 3.51 s | 14.1%\n"}
+,{"stream_name":"stdout","time":3806.714316979,"data":"7 / 226 torque-hin-100.jpg|97209ec81e 2.0 s | 3354\n"}
+,{"stream_name":"stdout","time":3808.751849023,"data":"8 / 226 torque-hin-100.jpg|346ea6f7ef 2.04 s | 3354\n"}
+,{"stream_name":"stdout","time":3839.016607985,"data":"20 / 226 torque-hin-1021-55-244-011-1.jpg|ce065e0a09 1.19 s | UNCLEAR\n"}
+,{"stream_name":"stdout","time":3878.397579775,"data":"40 / 226 torque-hin-1031-55-39-004.jpg|bcb4b1eb82 1.26 s | कं.\n"}
+,{"stream_name":"stdout","time":3932.569527612,"data":"60 / 226 torque-hin-1106-55-671-002.jpg|4ee9d76c08 2.06 s | परिसर अधिस्तेट\n"}
+,{"stream_name":"stdout","time":3989.202725454,"data":"80 / 226 torque-hin-1131-55-843-013.jpg|c5df0f591a 1.46 s | 16-10-2015\n"}
+,{"stream_name":"stdout","time":4067.336025747,"data":"100 / 226 torque-hin-1159-55-944-003.jpg|9913727576 2.87 s | से.नि. सहा. ग्रेड-दो\n"}
+,{"stream_name":"stdout","time":4105.807375299,"data":"120 / 226 torque-hin-1169-55-959-005.jpg|e6e69c5f23 1.12 s | 60\n"}
+,{"stream_name":"stdout","time":4168.782339546,"data":"140 / 226 torque-hin-24.jpg|40735fd8cc 2.42 s | 12\n"}
+,{"stream_name":"stdout","time":4247.120234839,"data":"160 / 226 torque-hin-38.jpg|8e8091c7c8 4.67 s | 2,19,092\n"}
+,{"stream_name":"stdout","time":4308.303971762,"data":"180 / 226 torque-hin-48.jpg|b6dd5606f3 3.65 s | 9\n"}
+,{"stream_name":"stdout","time":4359.127402992,"data":"200 / 226 torque-hin-68.jpg|b9d369a074 3.68 s | कुटकी\n"}
+,{"stream_name":"stdout","time":4446.221698895,"data":"220 / 226 torque-hin-90.jpg|45e4cdadf6 2.54 s | 61.6\n"}
+,{"stream_name":"stdout","time":4469.222084769,"data":"FINISHED {'settings': {'name': 'torque1', 'splits': ['torque'], 'quant': 'fp16'}, 'gpus': ['Tesla T4', 'Tesla T4'], 'jobs': 226, 'done': 226, 'torch': '2.11.0+cu130', 'transformers': '4.57.6', 'peak_gb': [8.54, 9.66], 'total_seconds': 4415}\n"}
+,{"stream_name":"stderr","time":4475.410448048,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4475.410494615,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4475.612513885,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4475.612569597,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4476.371154345,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4476.862988794,"data":"[NbConvertApp] Writing 295218 bytes to __results__.html\n"}
+]

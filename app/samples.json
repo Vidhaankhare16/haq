@@ -1,30 +1,32 @@
 [
  {
-  "id": "dev-07",
-  "name": "जैदू नेताम",
-  "note": "कोसमडीही, वनपुर",
+  "id": "test-14",
+  "name": "Shivcharan Maravi",
+  "note": "Karanjtola, Devgiri",
   "images": {
-   "title": "dev/dev-07-title.jpg",
-   "record": "dev/dev-07-record.jpg"
+   "title": "test/test-14-title.jpg",
+   "record": "test/test-14-record.jpg"
   },
   "title": {
    "holders": [
-    "जैदू नेताम",
-    "बुधराम नेताम"
+    "Shivcharan Maravi",
+    "Bhaiyalal Maravi",
+    "Tularam Maravi",
+    "Dhaniram Maravi"
    ],
-   "parent": "मंगल नेताम",
+   "parent": "Lakhan Maravi",
    "dependents": [
-    "मंगली बाई नेताम",
-    "सीता बाई नेताम"
+    "Ramkali Maravi",
+    "Sonkunwar Maravi"
    ],
-   "address": "कोसमडीही, पोस्ट अमडीरी",
-   "village": "कोसमडीही",
-   "gp": "अमडीरी",
-   "tehsil": "मोतीनगर",
-   "district": "वनपुर",
-   "category": "अनुसूचित जनजाति",
-   "area": "3.401 हेक्टेयर",
-   "khasra": "461/6",
+   "address": "Karanjtola, Post Bansaghat",
+   "village": "Karanjtola",
+   "gp": "Bansaghat",
+   "tehsil": "Rampahad",
+   "district": "Devgiri",
+   "category": "Scheduled Tribe",
+   "area": "3.099 hectare",
+   "khasra": "794/6",
    "signatures": {
     "dfo": true,
     "dtwo": true,
@@ -32,14 +34,60 @@
    }
   },
   "record": {
-   "village": "कोसमडीही",
+   "village": "Karanjtola",
    "holders": [
-    "जेठू नेताम"
+    "Shivcharan Maravi",
+    "Bhaiyalal Maravi",
+    "Tularam Maravi"
    ],
-   "khasra": "461/6",
-   "area": "3.401 हेक्टेयर"
+   "khasra": "794/6",
+   "area": "3.099 hectare"
   },
-  "seconds": 64.0
+  "seconds": 53.2
+ },
+ {
+  "id": "test-09",
+  "name": "जगदेव टेकाम",
+  "note": "हरीटोला, देवगिरी",
+  "images": {
+   "title": "test/test-09-title.jpg",
+   "record": "test/test-09-record.jpg"
+  },
+  "title": {
+   "holders": [
+    "जगदेव टेकाम",
+    "बिसाहू टेकाम",
+    "शिवचरण टेकाम",
+    "धासीराम टेकाम"
+   ],
+   "parent": "इतवारी टेकाम",
+   "dependents": [
+    "कौशल्या टेकाम",
+    "बिसाहिन बाई टेकाम"
+   ],
+   "address": "हरीटोला, पोस्ट करंजटोला",
+   "village": "हरीटोला",
+   "gp": "करंजटोला",
+   "tehsil": "पीपलखार",
+   "district": "देवगिरी",
+   "category": "अनुसूचित जनजाति",
+   "area": "2.828 हेक्टेयर",
+   "khasra": "83",
+   "signatures": {
+    "dfo": true,
+    "dtwo": true,
+    "collector": true
+   }
+  },
+  "record": {
+   "village": "हरटोला",
+   "holders": [
+    "जगदेव टेकाम"
+   ],
+   "khasra": "83/5",
+   "area": "2.828 हेक्टेयर"
+  },
+  "seconds": 70.5
  },
  {
   "id": "dev-02",

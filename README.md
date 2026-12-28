@@ -2,15 +2,32 @@
 
 **Finds the people a land record left out.**
 
-When a forest rights title (patta) is typed into a digital land record, names can disappear. In [one reported case](https://www.theindiaforum.in/forum/agristack-leaves-out-many-adivasi-farmers-ap), four Adivasi brothers in Andhra Pradesh held one title, the digital record kept one name, and the other three were shut out of the Farmer ID.
+Many families in India live in forests and farm small plots there. Since the Forest Rights Act of 2006, a family can get an official paper, called a title or patta, that names everyone who holds the land. These papers are now being entered in digital land records, and names get lost. In [one reported case](https://www.theindiaforum.in/forum/agristack-leaves-out-many-adivasi-farmers-ap), four Adivasi brothers in Andhra Pradesh were on one title and the digital record kept one name. The other three are left out of the farmer registry and may lose farm payments and bank credit.
 
 Haq reads a photo of the title and the land record with [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B), compares them, shows who or what was lost, and drafts the correction request in Hindi and English.
+
+[See the demo](https://vidhaankhare16.github.io/haq/). It shows invented files with the answers Patram gave.
 
 Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for staff in district forest rights cells and for groups that help title holders.
 
 ## Results
 
 <!-- results -->
+
+**All 72 final files together**
+
+| | Patram asked once | Haq |
+|---|---|---|
+| Right verdict, reason and names | 45 of 72 | 46 of 72 |
+| Right verdict | 54 of 72 | 51 of 72 |
+| Lost rights found | 25 of 36 | 24 of 36 |
+| Lost rights found or sent to a person | 36 of 36 | 36 of 36 |
+| Problem files passed as fine | 3 | 1 |
+| False alarms | 1 | 0 |
+| People wrongly named as lost | 11 | 5 |
+| Files sent to a person | 17 | 26 |
+| Holder names stated wrongly | 32 | 20 |
+| Area stated wrongly | 9 | 1 |
 
 **Real handwriting: 30 files**
 
@@ -27,6 +44,21 @@ Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for
 | Field accuracy on the title | 63.0% | 60.0% |
 | Seconds per file (2 pages, Kaggle T4 x2) | 35.4 | 59.5 |
 
+**Typed and handwriting fonts: 42 files**
+
+| | Patram asked once | Haq |
+|---|---|---|
+| Right verdict, reason and names | 34 of 42 | 34 of 42 |
+| Right verdict | 35 of 42 | 36 of 42 |
+| Lost rights found | 18 of 19 | 16 of 19 |
+| Lost rights found or sent to a person | 19 of 19 | 19 of 19 |
+| Problem files passed as fine | 3 | 1 |
+| False alarms | 1 | 0 |
+| People wrongly named as lost | 2 | 1 |
+| Files sent to a person | 6 | 9 |
+| Field accuracy on the title | 91.4% | 89.8% |
+| Seconds per file (2 pages, Kaggle T4 x2) | 34.4 | 57.3 |
+
 **Public benchmark, TORQUE Hindi tables: 113 questions**
 
 | | Patram asked once | With the second look |
@@ -36,7 +68,13 @@ Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for
 
 <!-- /results -->
 
-**What the real-handwriting result means.** Haq does not read handwriting better than Patram asked once: 12 files right against 11 is no real difference. It guesses less. It stated wrong holder names on 14 files instead of 24, a wrong area on 1 instead of 5, and wrongly reported 4 people as lost instead of 9. The price is more work for people: it flagged 29 of the 30 files, including 8 of the 9 with nothing wrong. So "17 of 17 lost rights found or sent to a person" says little on this set. On real handwriting, Haq is a careful assistant and does not save much work yet.
+**What the results mean**
+
+- Haq is right about as often as Patram asked once: 46 of 72 files against 45. The second look does not make Patram read better.
+- It claims less when it is unsure. It wrongly reported 5 people as lost instead of 11, stated wrong holder names on 20 files instead of 32, and passed 1 problem file as fine instead of 3.
+- The price is more checking and more time: 26 files went to a person instead of 17.
+- On real handwriting, Patram got every holder right on only 6 of 30 files. Haq flagged 29 of those 30 files, including 8 of the 9 with nothing wrong. It is careful there, but does not save much work yet.
+- On typed and handwriting-font pages, Haq was fully right on 20 of 21 English files and 14 of 21 Hindi files. The single prompt did better on Hindi, with 16 of 21.
 
 A file is **right** only if the verdict, the reason and the people named are all correct. A given name must match by sound, and a surname may be one letter off. Exact spelling is measured by field accuracy.
 

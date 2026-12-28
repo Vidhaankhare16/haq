@@ -1,0 +1,16 @@
+{
+ "name": "test1",
+ "quant": "fp16",
+ "jobs": 294,
+ "total_seconds": 3531,
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "peak_gb": [
+  8.56,
+  9.66
+ ],
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
+}

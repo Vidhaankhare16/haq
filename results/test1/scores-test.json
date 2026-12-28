@@ -1,0 +1,3212 @@
+{
+ "baseline": {
+  "cases": 42,
+  "right": 34,
+  "right_verdict": 35,
+  "wrongly_named": 2,
+  "to_person": 6,
+  "lost_total": 19,
+  "lost_found": 18,
+  "lost_found_or_flagged": 19,
+  "passed_as_clear_wrongly": 3,
+  "false_alarm": 1,
+  "fields": {
+   "title.holders": 81.0,
+   "title.area": 90.5,
+   "title.khasra": 100.0,
+   "title.dependents": 88.1,
+   "title.parent": 88.1,
+   "title.village": 81.0,
+   "title.gp": 100.0,
+   "title.tehsil": 95.2,
+   "title.district": 90.5,
+   "title.category": 100.0,
+   "title.signatures": 97.6,
+   "record.holders": 100.0,
+   "record.area": 100.0,
+   "record.khasra": 100.0,
+   "record.village": 100.0
+  },
+  "field_accuracy": {
+   "hi": 83.8,
+   "en": 99.0,
+   "all": 91.4
+  },
+  "by_problem": {
+   "area_reduced": "4/4",
+   "clear": "3/4",
+   "clear_acres": "1/2",
+   "clear_cross_script": "2/3",
+   "clear_respelled": "3/3",
+   "holder_dropped": "4/5",
+   "khasra_changed": "4/4",
+   "no_khasra": "2/2",
+   "over_limit": "2/2",
+   "stained": "3/4",
+   "unsigned": "0/3",
+   "wife_dropped": "6/6"
+  },
+  "wrong": [
+   {
+    "id": "test-01",
+    "problem": "unsigned",
+    "language": "hi",
+    "want": "title_defect",
+    "got": "clear",
+    "findings": []
+   },
+   {
+    "id": "test-05",
+    "problem": "clear_acres",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title, '6.38 फकड़', has no clear number and unit.",
+     "'कार्तिक गरावी' on the title and 'कार्तिक मरावी' in the land record do not match. Check whether they are the same person.",
+     "'धनीराम गरावी' on the title and 'धनीराम मरावी' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "test-08",
+    "problem": "stained",
+    "language": "en",
+    "want": "needs_person",
+    "got": "right_lost",
+    "findings": [
+     "The title names Sankarwar Paraste. The land record does not.",
+     "'Sankarwar Paraste' on the title and 'Sonkunwar Paraste' in the land record do not match. Check whether they are the same person.",
+     "'Biswajit Paraste' on the title and 'Bisahu Paraste' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "test-10",
+    "problem": "unsigned",
+    "language": "en",
+    "want": "title_defect",
+    "got": "clear",
+    "findings": []
+   },
+   {
+    "id": "test-17",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title, '2.04 फुकड़', has no clear number and unit.",
+     "'दुर्यपती कोरांग' on the title and 'दुरपती कोरॉम' in the land record do not match. Check whether they are the same person.",
+     "'भैयालाल कोरांग' on the title and 'भैयालाल कोरॉम' in the land record do not match. Check whether they are the same person.",
+     "The title says village sonabhumi. The land record says dumarapani."
+    ]
+   },
+   {
+    "id": "test-20",
+    "problem": "unsigned",
+    "language": "en",
+    "want": "title_defect",
+    "got": "clear",
+    "findings": []
+   },
+   {
+    "id": "test-21",
+    "problem": "clear_cross_script",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title, '2.573 हेकेटेयर', has no clear number and unit.",
+     "'श्रीराम पोया' on the title and 'Dhaniram Poya' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "test-25",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names लगदेव पोया. The land record does not.",
+     "The title names समास पोया. The land record does not.",
+     "The title names चैतू पोया. The land record does not."
+    ]
+   }
+  ],
+  "seconds_per_case": 34.4,
+  "readings": {
+   "test-01": {
+    "title": {
+     "holders": [
+      "भैंगलाल पोया",
+      "दुरपती पोया"
+     ],
+     "parent": "जगदेव पोया",
+     "dependents": [
+      "दुरपती पोया",
+      "कौशल्या पोया"
+     ],
+     "address": "करंजटोला, पोस्ट तेंदुडीही",
+     "village": "करंजटोला",
+     "gp": "तेंदुडीही",
+     "tehsil": "रामपहाड़",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.432 हेक्टेयर",
+     "khasra": "749/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "करंजटोला",
+     "holders": [
+      "भैयालाल पोया",
+      "दुरपती पोया"
+     ],
+     "khasra": "749/1",
+     "area": "1.432 हेक्टेयर"
+    }
+   },
+   "test-02": {
+    "title": {
+     "holders": [
+      "Shivcharan Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "parent": "Bisahu Paraste",
+     "dependents": [
+      "Ramkali Paraste",
+      "Phulmati Paraste"
+     ],
+     "address": "Bijadhar, Post Dumarpani",
+     "village": "Bijadhar",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "2.795 hectare",
+     "khasra": "652/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bijadhar",
+     "holders": [
+      "Shivcharan Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "khasra": "652/2",
+     "area": "2.795 hectare"
+    }
+   },
+   "test-03": {
+    "title": {
+     "holders": [
+      "जुलाराम सरोता",
+      "तीजन बाई सरोता"
+     ],
+     "parent": "इतवारी सरोता",
+     "dependents": [
+      "बिसाहिन बाई सरोता",
+      "सोनकुवर सरोता"
+     ],
+     "address": "सरईपानी, पोस्ट हरिटोला",
+     "village": "हरिटोला",
+     "gp": "हरिटोला",
+     "tehsil": "रामपहाड़",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "4.941 हेक्टेयर",
+     "khasra": "606/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "सरईपानी",
+     "holders": [
+      "तुलाराम सरोता",
+      "तीजन बाई सरोता"
+     ],
+     "khasra": "606/7",
+     "area": "4.941 हेक्टेयर"
+    }
+   },
+   "test-04": {
+    "title": {
+     "holders": [
+      "Jagdev Tekam",
+      "Samaru Tekam"
+     ],
+     "parent": "Bisahu Tekam",
+     "dependents": [
+      "Sonkunwar Tekam",
+      "Anita Tekam"
+     ],
+     "address": "Bansaghat, Post Karanjtola",
+     "village": "Bansaghat",
+     "gp": "Karanjtola",
+     "tehsil": "Girwar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "7.08 acre",
+     "khasra": "264/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bansaghat",
+     "holders": [
+      "Jagdev Tekam",
+      "Samaru Tekam"
+     ],
+     "khasra": "264/4",
+     "area": "2.865 hectare"
+    }
+   },
+   "test-05": {
+    "title": {
+     "holders": [
+      "धनीराम गरावी",
+      "कार्तिक गरावी"
+     ],
+     "parent": "सगार गरावी",
+     "dependents": [
+      "बुधनी बाई गरावी",
+      "लक्ष्मी बाई गरावी"
+     ],
+     "address": "करंजटोला, पोस्ट बांसाघाट",
+     "village": "करंजटोला",
+     "gp": "बांसाघाट",
+     "tehsil": "रामघाट",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "6.38 फकड़",
+     "khasra": "486/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "करंजटोला",
+     "holders": [
+      "धनीराम मरावी",
+      "कार्तिक मरावी"
+     ],
+     "khasra": "486/2",
+     "area": "2.582 हेक्टेयर"
+    }
+   },
+   "test-06": {
+    "title": {
+     "holders": [
+      "Kartik Poya",
+      "Phulmati Poya"
+     ],
+     "parent": "Bisahu Poya",
+     "dependents": [
+      "Tijan Bai Poya",
+      "Bisahin Bai Poya"
+     ],
+     "address": "Nimjhar, Post Saraipani",
+     "village": "Nimjhar",
+     "gp": "Saraipani",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "0.967 hectare",
+     "khasra": "615/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Nimjhar",
+     "holders": [
+      "Kartick Poya",
+      "Phoolmati Poya"
+     ],
+     "khasra": "615/9",
+     "area": "0.967 hectare"
+    }
+   },
+   "test-07": {
+    "title": {
+     "holders": [
+      "इतवारी कोरम",
+      "रामकली कोरम"
+     ],
+     "parent": "धासीराम कोरम",
+     "dependents": [
+      "फूलमती कोरम",
+      "सोनकुवर कोरम"
+     ],
+     "address": "नीमझर, पोस्ट डूसरपानी",
+     "village": "नीमझर",
+     "gp": "डूसरपानी",
+     "tehsil": "गिरवर",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "4.84 एकड़",
+     "khasra": "626/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नीमझर",
+     "holders": [
+      "इतवारी कोरैम"
+     ],
+     "khasra": "626/4",
+     "area": "1.959 हेक्टेयर"
+    }
+   },
+   "test-08": {
+    "title": {
+     "holders": [
+      "Biswajit Paraste",
+      "Sankarwar Paraste",
+      "Sankarwar Paraste"
+     ],
+     "parent": "Samaru Paraste",
+     "dependents": [
+      "Anita Paraste",
+      "Phulmati Paraste"
+     ],
+     "address": "Mahuadand, Post Nimjhar",
+     "village": "Mahuadand",
+     "gp": "Nimjhar",
+     "tehsil": "Girwar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "2.441 hectare",
+     "khasra": "184/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Mahuadand",
+     "holders": [
+      "Bisahu Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "khasra": "184/9",
+     "area": "2.441 hectare"
+    }
+   },
+   "test-09": {
+    "title": {
+     "holders": [
+      "जगदेव टेकाम",
+      "बिसाहू टेकाम",
+      "शिवचरण टेकाम",
+      "धासीराम टेकाम"
+     ],
+     "parent": "इतवारी टेकाम",
+     "dependents": [
+      "कौशल्या टेकाम",
+      "बिसाहिन बाई टेकाम"
+     ],
+     "address": "हरीटोला, पोस्ट करंजटोला",
+     "village": "हरीटोला",
+     "gp": "करंजटोला",
+     "tehsil": "पीपलखार",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.828 हेक्टेयर",
+     "khasra": "83/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "हरटोला",
+     "holders": [
+      "जगदेव टेकाम"
+     ],
+     "khasra": "83/5",
+     "area": "2.828 हेक्टेयर"
+    }
+   },
+   "test-10": {
+    "title": {
+     "holders": [
+      "Bhaiyalal Dhurve",
+      "Tijan Bai Dhurve"
+     ],
+     "parent": "Jagdev Dhurve",
+     "dependents": [
+      "Ramkali Dhurve",
+      "Budhni Bai Dhurve"
+     ],
+     "address": "Karanjtola, Post Nimjhar",
+     "village": "Karanjtola",
+     "gp": "Nimjhar",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "0.610 hectare",
+     "khasra": "931/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Bhaiyalal Dhurve",
+      "Tijan Bai Dhurve"
+     ],
+     "khasra": "931/8",
+     "area": "0.610 hectare"
+    }
+   },
+   "test-11": {
+    "title": {
+     "holders": [
+      "कार्तिक धुर्वे",
+      "फुलमती धुर्वे"
+     ],
+     "parent": "इतवारी धुर्वे",
+     "dependents": [
+      "फुलमती धुर्वे",
+      "सोनकुवर धुर्वे"
+     ],
+     "address": "नीमझर, पोस्ट हरटोला",
+     "village": "नीमझर",
+     "gp": "हरटोला",
+     "tehsil": "रामपहाड़",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.138 हेक्टेयर",
+     "khasra": "350/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नीमझार",
+     "holders": [
+      "कार्तिक धुर्वे",
+      "फूलमती धुर्वे"
+     ],
+     "khasra": "530/1",
+     "area": "3.138 हेक्टेयर"
+    }
+   },
+   "test-12": {
+    "title": {
+     "holders": [
+      "Tularam Paraste",
+      "Ramkali Paraste"
+     ],
+     "parent": "Shivcharan Paraste",
+     "dependents": [
+      "Sonkunwar Paraste",
+      "Phulmati Paraste"
+     ],
+     "address": "Saraipani, Post Karanjtola",
+     "village": "Saraipani",
+     "gp": "Karanjtola",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "3.108 hectare",
+     "khasra": null,
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Saraipani",
+     "holders": [
+      "Tularam Paraste",
+      "Ramkali Paraste"
+     ],
+     "khasra": "263/9",
+     "area": "3.108 hectare"
+    }
+   },
+   "test-13": {
+    "title": {
+     "holders": [
+      "धनीराम टेकाम",
+      "दुरपती टेकाम"
+     ],
+     "parent": "धासीराम टेकाम",
+     "dependents": [
+      "बिसाहिन बाई टेकाम",
+      "फुलमती टेकाम"
+     ],
+     "address": "हरिटोला, पोस्ट महुआडांड",
+     "village": "हरिटोला",
+     "gp": "महुआडांड",
+     "tehsil": "पीपलखार",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.553 हेक्टेयर",
+     "khasra": "780/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "हरंटोला",
+     "holders": [
+      "धनीराम टेकाम",
+      "दुरपती टेकाम"
+     ],
+     "khasra": "780/1",
+     "area": "0.782 हेक्टेयर"
+    }
+   },
+   "test-14": {
+    "title": {
+     "holders": [
+      "Shivcharan Maravi",
+      "Bhaiyalal Maravi",
+      "Tularam Maravi",
+      "Dhaniram Maravi"
+     ],
+     "parent": "Lakhan Maravi",
+     "dependents": [
+      "Ramkali Maravi",
+      "Sonkunwar Maravi"
+     ],
+     "address": "Karanjtola, Post Bansaghat",
+     "village": "Karanjtola",
+     "gp": "Bansaghat",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "3.099 hectare",
+     "khasra": "794/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Shivcharan Maravi",
+      "Bhaiyalal Maravi",
+      "Tularam Maravi"
+     ],
+     "khasra": "794/6",
+     "area": "3.099 hectare"
+    }
+   },
+   "test-15": {
+    "title": {
+     "holders": [
+      "चैतू मरावी",
+      "कौशल्या मरावी"
+     ],
+     "parent": "तुलाराम मरावी",
+     "dependents": [
+      "तीजन बाई मरावी",
+      "विसाहिन बाई मरावी"
+     ],
+     "address": "सरईयानी, पोसुट हरूराटोला",
+     "village": "सोनभूमि",
+     "gp": "हरूराटोला",
+     "tehsil": "पीपलखार",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.490 हेक्टेयर",
+     "khasra": null,
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "सरईपानी",
+     "holders": [
+      "चैतू मरावी",
+      "कौशल्या मरावी"
+     ],
+     "khasra": "765/3",
+     "area": "3.490 हेक्टेयर"
+    }
+   },
+   "test-16": {
+    "title": {
+     "holders": [
+      "Lakhan Dhurve",
+      "Ramkali Dhurve"
+     ],
+     "parent": "Bhaiyalal Dhurve",
+     "dependents": [
+      "Budhni Bai Dhurve",
+      "Durpati Dhurve"
+     ],
+     "address": "Harratola, Post Bijadhar",
+     "village": "Harratola",
+     "gp": "Bijadhar",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "2.264 hectare",
+     "khasra": "337/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Harratola",
+     "holders": [
+      "Lakhan Dhurve",
+      "Ramkali Dhurve"
+     ],
+     "khasra": "337/8",
+     "area": "1.922 hectare"
+    }
+   },
+   "test-17": {
+    "title": {
+     "holders": [
+      "भैयालाल कोरांग",
+      "दुर्यपती कोरांग"
+     ],
+     "parent": "जगदेव कोरांग",
+     "dependents": [
+      "फूलगती कोरांग",
+      "बिसाहिन बाई कोरांग"
+     ],
+     "address": "इगरपानी, पोस्ट तेंदुडीही",
+     "village": "सोनभूमि",
+     "gp": "तेंदुडीही",
+     "tehsil": "पीपलखार",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.04 फुकड़",
+     "khasra": "548/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "डुमरपानी",
+     "holders": [
+      "भैयालाल कोरॉम",
+      "दुरपती कोरॉम"
+     ],
+     "khasra": "548/9",
+     "area": "0.826 हेक्टेयर"
+    }
+   },
+   "test-18": {
+    "title": {
+     "holders": [
+      "Jagdev Poya",
+      "Dhaniram Poya",
+      "Samaru Poya"
+     ],
+     "parent": "Kartik Poya",
+     "dependents": [
+      "Ramkali Poya",
+      "Bisahin Bai Poya"
+     ],
+     "address": "Tendudih, Post Nimjhar",
+     "village": "Tendudih",
+     "gp": "Nimjhar",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "1.364 hectare",
+     "khasra": "148/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "टेंडुडीही",
+     "holders": [
+      "जगदेव पोया",
+      "धनीराम पोया",
+      "समारू पोया"
+     ],
+     "khasra": "148/7",
+     "area": "1.364 हेक्टेयर"
+    }
+   },
+   "test-19": {
+    "title": {
+     "holders": [
+      "भैयालाल मरावी",
+      "सोनकुंवर मरावी"
+     ],
+     "parent": "इतवारी मरावी",
+     "dependents": [
+      "तीजन बाई मरावी",
+      "दुरपती मरावी"
+     ],
+     "address": "मुहआडांड, पोस्ट नीमझर",
+     "village": "सोनभूमि",
+     "gp": "नीमझर",
+     "tehsil": "पीपलखार",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.664 हेक्टेयर",
+     "khasra": "335/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Mahuadand",
+     "holders": [
+      "Bhaiyalal Maravi",
+      "Sonkunwar Maravi"
+     ],
+     "khasra": "335/1",
+     "area": "1.664 hectare"
+    }
+   },
+   "test-20": {
+    "title": {
+     "holders": [
+      "Kartik Maravi",
+      "Durpati Maravi"
+     ],
+     "parent": "Jagdev Maravi",
+     "dependents": [
+      "Ramkali Maravi",
+      "Tijan Bai Maravi"
+     ],
+     "address": "Karanjtola, Post Bijadhar",
+     "village": "Karanjtola",
+     "gp": "Bijadhar",
+     "tehsil": "Rampahad",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "1.944 hectare",
+     "khasra": "786/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Kartik Maravi",
+      "Durpati Maravi"
+     ],
+     "khasra": "786/4",
+     "area": "1.944 hectare"
+    }
+   },
+   "test-21": {
+    "title": {
+     "holders": [
+      "तुलाराम पोया",
+      "श्रीराम पोया",
+      "चैतु पोया"
+     ],
+     "parent": "इतवारी पोया",
+     "dependents": [
+      "बुधनी बाई पोया",
+      "रामकली पोया"
+     ],
+     "address": "हर्याटोला, पोस्ट तेंदुडीही",
+     "village": "हर्याटोला",
+     "gp": "तेंदुडीही",
+     "tehsil": "गिरवर",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.573 हेकेटेयर",
+     "khasra": "208/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Harratola",
+     "holders": [
+      "Tularam Poya",
+      "Dhaniram Poya",
+      "Chaitu Poya"
+     ],
+     "khasra": "208/5",
+     "area": "2.573 hectare"
+    }
+   },
+   "test-22": {
+    "title": {
+     "holders": [
+      "Tularam Korram",
+      "Budhni Bai Korram"
+     ],
+     "parent": "Itwari Korram",
+     "dependents": [
+      "Ramkali Korram",
+      "Kaushalya Korram"
+     ],
+     "address": "Saraipani, Post Harratola",
+     "village": "Saraipani",
+     "gp": "Harratola",
+     "tehsil": "Pipalkhar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "1.974 hectare",
+     "khasra": "945/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Saraipani",
+     "holders": [
+      "Tularam Korram"
+     ],
+     "khasra": "945/6",
+     "area": "1.974 hectare"
+    }
+   },
+   "test-23": {
+    "title": {
+     "holders": [
+      "धनीराम शूर्व",
+      "कौशल्या शूर्व"
+     ],
+     "parent": "तुलाराम शूर्व",
+     "dependents": [
+      "अनीता शूर्व",
+      "कौशल्या शूर्व"
+     ],
+     "address": "करंजटोला, पोरट बांसाघाट",
+     "village": "सोनभूमि",
+     "gp": "बांसाघाट",
+     "tehsil": "गिरवर",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "5.41 एकड़",
+     "khasra": "UNCLEAR",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "करंजटोला",
+     "holders": [
+      "धनीराम धुर्वे",
+      "कौशल्या धुर्वे"
+     ],
+     "khasra": "72/4",
+     "area": "2.189 हेक्टेयर"
+    }
+   },
+   "test-24": {
+    "title": {
+     "holders": [
+      "Dhaniram Paraste",
+      "Shivcharan Paraste"
+     ],
+     "parent": "Itwari Paraste",
+     "dependents": [
+      "Bisahin Bai Paraste",
+      "Kaushalya Paraste"
+     ],
+     "address": "Harratola, Post Bansaghat",
+     "village": "Harratola",
+     "gp": "Bansaghat",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "2.945 hectare",
+     "khasra": "608/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Harratola",
+     "holders": [
+      "Dhaniram Paraste",
+      "Shivcharan Paraste"
+     ],
+     "khasra": "608/1",
+     "area": "2.945 hectare"
+    }
+   },
+   "test-25": {
+    "title": {
+     "holders": [
+      "कातिक पोया",
+      "लगदेव पोया",
+      "समास पोया",
+      "चैतू पोया"
+     ],
+     "parent": "तुलाराम पोया",
+     "dependents": [
+      "बुधनी बाई पोया",
+      "कौशल्या पोया"
+     ],
+     "address": "इमरपानी, पोस्ट सरईपानी",
+     "village": "इमरपानी",
+     "gp": "सरईपानी",
+     "tehsil": "गिरवर",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.569 हेक्टेयर",
+     "khasra": "103/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "डुमरपानी",
+     "holders": [
+      "कार्तिक पोया"
+     ],
+     "khasra": "103/9",
+     "area": "1.569 हेक्टेयर"
+    }
+   },
+   "test-26": {
+    "title": {
+     "holders": [
+      "Jagdev Paraste",
+      "Kaushalya Paraste"
+     ],
+     "parent": "Samaru Paraste",
+     "dependents": [
+      "Ramkali Paraste",
+      "Tijan Bai Paraste"
+     ],
+     "address": "Bansaghat, Post Dumarpani",
+     "village": "Bansaghat",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "1.559 hectare",
+     "khasra": "247/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bansaghat",
+     "holders": [
+      "Jagdev Paraste",
+      "Kaushalya Paraste"
+     ],
+     "khasra": "427/9",
+     "area": "1.559 hectare"
+    }
+   },
+   "test-27": {
+    "title": {
+     "holders": [
+      "जगदेव कोईराम",
+      "कुलमती कोईराम"
+     ],
+     "parent": "समारू कोईराम",
+     "dependents": [
+      "रामकली कोईराम",
+      "लकूयमी बाई कोईराम"
+     ],
+     "address": "तेंदुडीही, पोसुट डुमरपानी",
+     "village": "तेंदुडीही",
+     "gp": "डुमरपानी",
+     "tehsil": "रामपहाड़",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "7.08 एकड़",
+     "khasra": "325/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तेंदुडीही",
+     "holders": [
+      "जगदेव कोरम"
+     ],
+     "khasra": "325/8",
+     "area": "2.865 हेक्टेयर"
+    }
+   },
+   "test-28": {
+    "title": {
+     "holders": [
+      "Samaru Maravi",
+      "Bisahin Bai Maravi"
+     ],
+     "parent": "Jagdev Maravi",
+     "dependents": [
+      "Phulmati Maravi",
+      "Tijan Bai Maravi"
+     ],
+     "address": "Karanjtola, Post Harratola",
+     "village": "Karanjtola",
+     "gp": "Harratola",
+     "tehsil": "Girwar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "2.111 hectare",
+     "khasra": "487/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Samaru Maravi",
+      "Bisahin Bai Maravi"
+     ],
+     "khasra": "487/9",
+     "area": "1.680 hectare"
+    }
+   },
+   "test-29": {
+    "title": {
+     "holders": [
+      "जगदेव परसने",
+      "दुर्पती परसने"
+     ],
+     "parent": "कार्तिक परसने",
+     "dependents": [
+      "दुर्पती परसने",
+      "सोनकुंवर परसने"
+     ],
+     "address": "बीजाधार, पोस्ट नीगझर",
+     "village": "सोनभूमि",
+     "gp": "नीगझर",
+     "tehsil": "गिरवर",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.135 हेकेटर",
+     "khasra": "168/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बीजाधार",
+     "holders": [
+      "जगदेव परस्ते"
+     ],
+     "khasra": "168/2",
+     "area": "3.135 हेक्टेयर"
+    }
+   },
+   "test-30": {
+    "title": {
+     "holders": [
+      "Tularam Tekam",
+      "Anita Tekam"
+     ],
+     "parent": "Jagdev Tekam",
+     "dependents": [
+      "Tijan Bai Tekam",
+      "Ramkali Tekam"
+     ],
+     "address": "Bijadhar, Post Dumarpani",
+     "village": "Bijadhar",
+     "gp": "Dumarpani",
+     "tehsil": "Girwar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "0.453 hectare",
+     "khasra": "401/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bijadhar",
+     "holders": [
+      "Tularam Tekam",
+      "Anita Tekam"
+     ],
+     "khasra": "411/3",
+     "area": "0.453 hectare"
+    }
+   },
+   "test-31": {
+    "title": {
+     "holders": [
+      "भैयालाल मरावी",
+      "दुरपती मरावी"
+     ],
+     "parent": "घासीराम मरावी",
+     "dependents": [
+      "फूलमती मरावी",
+      "रामकली मरावी"
+     ],
+     "address": "बीजाधार, पोसुट हरूराटोला",
+     "village": "बीजाधार",
+     "gp": "हरूराटोला",
+     "tehsil": "गिरवर",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.020 हेक्टेयर",
+     "khasra": "745/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बीजाधार",
+     "holders": [
+      "भैयालाल मरावी",
+      "दुरपती मरावी"
+     ],
+     "khasra": "745/6",
+     "area": "3.020 हेक्टेयर"
+    }
+   },
+   "test-32": {
+    "title": {
+     "holders": [
+      "Lakhan Maravi",
+      "Samaru Maravi"
+     ],
+     "parent": "Kartik Maravi",
+     "dependents": [
+      "Phulmati Maravi",
+      "Durpati Maravi"
+     ],
+     "address": "Karanjtola, Post Dumarpani",
+     "village": "Karanjtola",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "4.60 acre",
+     "khasra": "741/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Lakhan Maravi"
+     ],
+     "khasra": "741/3",
+     "area": "1.862 hectare"
+    }
+   },
+   "test-33": {
+    "title": {
+     "holders": [
+      "कारूतिक मरावी",
+      "कूलमती मरावी"
+     ],
+     "parent": "तुलाराम मरावी",
+     "dependents": [
+      "कौशल्या मरावी",
+      "बुधनी बाई मरावी"
+     ],
+     "address": "तेंदुडीही, पोस्ट महुआडांड",
+     "village": "तेंदुडीही",
+     "gp": "महुआडांड",
+     "tehsil": "गिरवर",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.03 एकड़",
+     "khasra": "426/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तेंदुडीही",
+     "holders": [
+      "कार्तिक मरावी",
+      "फूलमती मरावी"
+     ],
+     "khasra": "246/9",
+     "area": "0.822 हेक्टेयर"
+    }
+   },
+   "test-34": {
+    "title": {
+     "holders": [
+      "Bhaiyalal Maravi",
+      "Anita Maravi"
+     ],
+     "parent": "Samaru Maravi",
+     "dependents": [
+      "Anita Maravi",
+      "Budhni Bai Maravi"
+     ],
+     "address": "Dumarpani, Post Mahuadand",
+     "village": "Dumarpani",
+     "gp": "Mahuadand",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "0.463 hectare",
+     "khasra": "78/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Dumarpani",
+     "holders": [
+      "Bhaiyalal Maravi"
+     ],
+     "khasra": "78/3",
+     "area": "0.463 hectare"
+    }
+   },
+   "test-35": {
+    "title": {
+     "holders": [
+      "बिसाहु मरावी",
+      "दुर्गपती मरावी"
+     ],
+     "parent": "घासीराम मरावी",
+     "dependents": [
+      "सोनकुंवर मरावी",
+      "अनीता मरावी"
+     ],
+     "address": "नीगड़ार, पोस्ट करंजटोला",
+     "village": "नीगड़ार",
+     "gp": "करंजटोला",
+     "tehsil": "रामघाड़ा",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.086 हेक्टेयर",
+     "khasra": "63/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नीमझार",
+     "holders": [
+      "बिसाहू मरावी"
+     ],
+     "khasra": "63/4",
+     "area": "2.086 हेक्टेयर"
+    }
+   },
+   "test-36": {
+    "title": {
+     "holders": [
+      "Sonkunwar Korram Bai",
+      "Tijan Bai Korram"
+     ],
+     "parent": "Chaitu Korram",
+     "dependents": [
+      "Sonkunwar Korram",
+      "Tijan Bai Korram"
+     ],
+     "address": "Karanjtola, Post Bijadhar",
+     "village": "Karanjtola",
+     "gp": "Bijadhar",
+     "tehsil": "Pipalkhar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "0.504 hectare",
+     "khasra": "591/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Bisahu Korram",
+      "Bisahin Bai Korram"
+     ],
+     "khasra": "591/8",
+     "area": "0.504 hectare"
+    }
+   },
+   "test-37": {
+    "title": {
+     "holders": [
+      "धनीराम सरोता",
+      "अनीता सरोता"
+     ],
+     "parent": "शैयलाल सरोता",
+     "dependents": [
+      "कौशल्या सरोता",
+      "अनीता सरोता"
+     ],
+     "address": "बीनाधार, पोस्ट महुआडांड",
+     "village": "बीनाधार",
+     "gp": "महुआडांड",
+     "tehsil": "रामपहाड़",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "708/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बीजाधार",
+     "holders": [
+      "धनीराम सरोता",
+      "अनीता सरोता"
+     ],
+     "khasra": "708/4",
+     "area": "2.749 हेक्टेयर"
+    }
+   },
+   "test-38": {
+    "title": {
+     "holders": [
+      "Shivcharan Dhurve",
+      "Samaru Dhurve"
+     ],
+     "parent": "Dhaniram Dhurve",
+     "dependents": [
+      "Sonkunwar Dhurve",
+      "Phulmati Dhurve"
+     ],
+     "address": "Tendudihi, Post Dumarpani",
+     "village": "Tendudihi",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "2.204 hectare",
+     "khasra": "669/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Tendudih",
+     "holders": [
+      "Shivcharan Dhurve"
+     ],
+     "khasra": "669/6",
+     "area": "2.204 hectare"
+    }
+   },
+   "test-39": {
+    "title": {
+     "holders": [
+      "चैतू टेकाम",
+      "बुधनी बाई टेकाम"
+     ],
+     "parent": "समार टेकाम",
+     "dependents": [
+      "फूलमती टेकाम",
+      "अनीता टेकाम"
+     ],
+     "address": "तेंदुडीही, पोस्ट डुमरपानी",
+     "village": "तेंदुडीही",
+     "gp": "डुमरपानी",
+     "tehsil": "गिरवर",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.661 हेक्टेयर",
+     "khasra": "88/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तेंदुडीही",
+     "holders": [
+      "चैतू टेकाम",
+      "बुधनी बाई टेकाम"
+     ],
+     "khasra": "88/5",
+     "area": "0.661 हेक्टेयर"
+    }
+   },
+   "test-40": {
+    "title": {
+     "holders": [
+      "Shivcharan Sarota",
+      "Tijan Bai Sarota"
+     ],
+     "parent": "Ghasiram Sarota",
+     "dependents": [
+      "Phulmati Sarota",
+      "Bisahin Bai Sarota"
+     ],
+     "address": "Nimjhar, Post Dumarpani",
+     "village": "Nimjhar",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "4.33 acre",
+     "khasra": "478/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Nimjhar",
+     "holders": [
+      "Shiv Charan Sarota",
+      "Tijan Bai Sarota"
+     ],
+     "khasra": "478/6",
+     "area": "1.752 hectare"
+    }
+   },
+   "test-41": {
+    "title": {
+     "holders": [
+      "समार टेकाम",
+      "रामकली टेकाम"
+     ],
+     "parent": "शिवचरण टेकाम",
+     "dependents": [
+      "सोनकुंकर टेकाम",
+      "फुलमती टेकाम"
+     ],
+     "address": "बीनाधार, पोस्ट करंजटोला",
+     "village": "सोनभूमि",
+     "gp": "करंजटोला",
+     "tehsil": "रामपहाड़",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.081 हेक्टेयर",
+     "khasra": "136/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बीजाधार",
+     "holders": [
+      "समारू टेकाम",
+      "रामकली टेकाम"
+     ],
+     "khasra": "136/7",
+     "area": "0.728 हेक्टेयर"
+    }
+   },
+   "test-42": {
+    "title": {
+     "holders": [
+      "Tularam Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "parent": "Itwari Paraste",
+     "dependents": [
+      "Kaushalya Paraste",
+      "Bisahin Bai Paraste"
+     ],
+     "address": "Mahuadand, Post Bijadhar",
+     "village": "Mahuadand",
+     "gp": "Bijadhar",
+     "tehsil": "Pipalkhar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "5.352 hectare",
+     "khasra": "815/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Mahuadand",
+     "holders": [
+      "Tularam Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "khasra": "815/3",
+     "area": "5.352 hectare"
+    }
+   }
+  }
+ },
+ "haq": {
+  "cases": 42,
+  "right": 34,
+  "right_verdict": 36,
+  "wrongly_named": 1,
+  "to_person": 9,
+  "lost_total": 19,
+  "lost_found": 16,
+  "lost_found_or_flagged": 19,
+  "passed_as_clear_wrongly": 1,
+  "false_alarm": 0,
+  "fields": {
+   "title.holders": 81.0,
+   "title.area": 88.1,
+   "title.khasra": 97.6,
+   "title.dependents": 85.7,
+   "title.parent": 90.5,
+   "title.village": 76.2,
+   "title.gp": 100.0,
+   "title.tehsil": 95.2,
+   "title.district": 83.3,
+   "title.category": 100.0,
+   "title.signatures": 99.2,
+   "record.holders": 100.0,
+   "record.area": 100.0,
+   "record.khasra": 100.0,
+   "record.village": 100.0
+  },
+  "field_accuracy": {
+   "hi": 79.5,
+   "en": 100.0,
+   "all": 89.8
+  },
+  "by_problem": {
+   "area_reduced": "4/4",
+   "clear": "3/4",
+   "clear_acres": "1/2",
+   "clear_cross_script": "2/3",
+   "clear_respelled": "3/3",
+   "holder_dropped": "3/5",
+   "khasra_changed": "4/4",
+   "no_khasra": "2/2",
+   "over_limit": "2/2",
+   "stained": "4/4",
+   "unsigned": "2/3",
+   "wife_dropped": "4/6"
+  },
+  "wrong": [
+   {
+    "id": "test-05",
+    "problem": "clear_acres",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it.",
+     "'कार्तिक गरावी' on the title and 'कार्तिक मरावी' in the land record do not match. Check whether they are the same person.",
+     "'धनीराम गरावी' on the title and 'धनीराम मरावी' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "test-09",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names बिसाहू टेकाम. The land record does not.",
+     "The title names शिवचरण टेकाम. The land record does not.",
+     "The title names धासीराम टेकाम. The land record does not.",
+     "The title gives plot 83. The land record gives plot 83/5."
+    ]
+   },
+   {
+    "id": "test-10",
+    "problem": "unsigned",
+    "language": "en",
+    "want": "title_defect",
+    "got": "clear",
+    "findings": []
+   },
+   {
+    "id": "test-17",
+    "problem": "clear",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it.",
+     "'दुर्यपती कोरांग' on the title and 'दुरपती कोरॉम' in the land record do not match. Check whether they are the same person.",
+     "'भैयालाल कोरांग' on the title and 'भैयालाल कोरॉम' in the land record do not match. Check whether they are the same person.",
+     "The title says village sonabhumi. The land record says dumarapani."
+    ]
+   },
+   {
+    "id": "test-21",
+    "problem": "clear_cross_script",
+    "language": "hi",
+    "want": "clear",
+    "got": "needs_person",
+    "findings": [
+     "The area on the title cannot be read. A person must look at it.",
+     "'श्रीराम पोया' on the title and 'Dhaniram Poya' in the land record do not match. Check whether they are the same person."
+    ]
+   },
+   {
+    "id": "test-25",
+    "problem": "holder_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "right_lost",
+    "findings": [
+     "The title names लगदेव पोया. The land record does not.",
+     "The title names समास पोया. The land record does not.",
+     "The title names चैतू पोया. The land record does not."
+    ]
+   },
+   {
+    "id": "test-27",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it."
+    ]
+   },
+   {
+    "id": "test-35",
+    "problem": "wife_dropped",
+    "language": "hi",
+    "want": "right_lost",
+    "got": "needs_person",
+    "findings": [
+     "The holder names on the title cannot be read. A person must look at it.",
+     "The title says village nigarar. The land record says nimajhar."
+    ]
+   }
+  ],
+  "seconds_per_case": 57.3,
+  "readings": {
+   "test-01": {
+    "title": {
+     "holders": [
+      "भैंगलाल पोया",
+      "दुरपती पोया"
+     ],
+     "parent": "जगदेव पोया",
+     "dependents": [
+      "दुरपती पोया",
+      "कौशल्या पोया"
+     ],
+     "address": "करंजटोला, पोस्ट तेंदुडीही",
+     "village": "करंजटोला",
+     "gp": "तेंदुडीही",
+     "tehsil": "रामपहाड़",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.432 हेक्टेयर",
+     "khasra": "749/1",
+     "signatures": {
+      "dfo": false,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "करंजटोला",
+     "holders": [
+      "भैयालाल पोया",
+      "दुरपती पोया"
+     ],
+     "khasra": "749/1",
+     "area": "1.432 हेक्टेयर"
+    }
+   },
+   "test-02": {
+    "title": {
+     "holders": [
+      "Shivcharan Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "parent": "Bisahu Paraste",
+     "dependents": [
+      "Ramkali Paraste",
+      "Phulmati Paraste"
+     ],
+     "address": "Bijadhar, Post Dumarpani",
+     "village": "Bijadhar",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "2.795 hectare",
+     "khasra": "652/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bijadhar",
+     "holders": [
+      "Shivcharan Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "khasra": "652/2",
+     "area": "2.795 hectare"
+    }
+   },
+   "test-03": {
+    "title": {
+     "holders": [
+      "जुलाराम सरोता",
+      "तीजन बाई सरोता"
+     ],
+     "parent": "इतवारी सरोता",
+     "dependents": [
+      "बिसाहिन बाई सरोता",
+      "सोनकुवर सरोता"
+     ],
+     "address": "सरईपानी, पोस्ट हरिटोला",
+     "village": "हरिटोला",
+     "gp": "हरिटोला",
+     "tehsil": "रामपहाड़",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "4.941 हेक्टेयर",
+     "khasra": "606/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "सरईपानी",
+     "holders": [
+      "तुलाराम सरोता",
+      "तीजन बाई सरोता"
+     ],
+     "khasra": "606/7",
+     "area": "4.941 हेक्टेयर"
+    }
+   },
+   "test-04": {
+    "title": {
+     "holders": [
+      "Jagdev Tekam",
+      "Samaru Tekam"
+     ],
+     "parent": "Bisahu Tekam",
+     "dependents": [
+      "Sonkunwar Tekam",
+      "Anita Tekam"
+     ],
+     "address": "Bansaghat, Post Karanjtola",
+     "village": "Bansaghat",
+     "gp": "Karanjtola",
+     "tehsil": "Girwar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "7.08 acre",
+     "khasra": "264/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bansaghat",
+     "holders": [
+      "Jagdev Tekam",
+      "Samaru Tekam"
+     ],
+     "khasra": "264/4",
+     "area": "2.865 hectare"
+    }
+   },
+   "test-05": {
+    "title": {
+     "holders": [
+      "धनीराम गरावी",
+      "कार्तिक गरावी"
+     ],
+     "parent": "सगार गरावी",
+     "dependents": [
+      "बुधनी बाई गरावी",
+      "लक्ष्मी बाई गरावी"
+     ],
+     "address": "करंजटोला, पोस्ट बांसाघाट",
+     "village": "करंजटोला",
+     "gp": "बांसाघाट",
+     "tehsil": "रामघाट",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "486/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "करंजटोला",
+     "holders": [
+      "धनीराम मरावी",
+      "कार्तिक मरावी"
+     ],
+     "khasra": "486/2",
+     "area": "2.582 हेक्टेयर"
+    }
+   },
+   "test-06": {
+    "title": {
+     "holders": [
+      "Kartik Poya",
+      "Phulmati Poya"
+     ],
+     "parent": "Bisahu Poya",
+     "dependents": [
+      "Tijan Bai Poya",
+      "Bisahin Bai Poya"
+     ],
+     "address": "Nimjhar, Post Saraipani",
+     "village": "Nimjhar",
+     "gp": "Saraipani",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "0.967 hectare",
+     "khasra": "615/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Nimjhar",
+     "holders": [
+      "Kartick Poya",
+      "Phoolmati Poya"
+     ],
+     "khasra": "615/9",
+     "area": "0.967 hectare"
+    }
+   },
+   "test-07": {
+    "title": {
+     "holders": [
+      "इतवारी कोरम",
+      "रामकली कोरम"
+     ],
+     "parent": "धासीराम कोरम",
+     "dependents": [
+      "फूलमती कोरम",
+      "सोनकुवर कोरम"
+     ],
+     "address": "नीमझर, पोस्ट डूसरपानी",
+     "village": "सोनभूमि",
+     "gp": "डूसरपानी",
+     "tehsil": "गिरवर",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "4.84 एकड़",
+     "khasra": "626/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नीमझर",
+     "holders": [
+      "इतवारी कोरैम"
+     ],
+     "khasra": "626/4",
+     "area": "1.959 हेक्टेयर"
+    }
+   },
+   "test-08": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "Samaru Paraste",
+     "dependents": [
+      "Anita Paraste",
+      "Phulmati Paraste"
+     ],
+     "address": "Mahuadand, Post Nimjhar",
+     "village": "Mahuadand",
+     "gp": "Nimjhar",
+     "tehsil": "Girwar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "2.441 hectare",
+     "khasra": "184/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Mahuadand",
+     "holders": [
+      "Bisahu Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "khasra": "184/9",
+     "area": "2.441 hectare"
+    }
+   },
+   "test-09": {
+    "title": {
+     "holders": [
+      "जगदेव टेकाम",
+      "बिसाहू टेकाम",
+      "शिवचरण टेकाम",
+      "धासीराम टेकाम"
+     ],
+     "parent": "इतवारी टेकाम",
+     "dependents": [
+      "कौशल्या टेकाम",
+      "बिसाहिन बाई टेकाम"
+     ],
+     "address": "हरीटोला, पोस्ट करंजटोला",
+     "village": "हरीटोला",
+     "gp": "करंजटोला",
+     "tehsil": "पीपलखार",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.828 हेक्टेयर",
+     "khasra": "83",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "हरटोला",
+     "holders": [
+      "जगदेव टेकाम"
+     ],
+     "khasra": "83/5",
+     "area": "2.828 हेक्टेयर"
+    }
+   },
+   "test-10": {
+    "title": {
+     "holders": [
+      "Bhaiyalal Dhurve",
+      "Tijan Bai Dhurve"
+     ],
+     "parent": "Jagdev Dhurve",
+     "dependents": [
+      "Ramkali Dhurve",
+      "Budhni Bai Dhurve"
+     ],
+     "address": "Karanjtola, Post Nimjhar",
+     "village": "Karanjtola",
+     "gp": "Nimjhar",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "0.610 hectare",
+     "khasra": "931/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Bhaiyalal Dhurve",
+      "Tijan Bai Dhurve"
+     ],
+     "khasra": "931/8",
+     "area": "0.610 hectare"
+    }
+   },
+   "test-11": {
+    "title": {
+     "holders": [
+      "कार्तिक धुर्वे",
+      "फुलमती धुर्वे"
+     ],
+     "parent": "इतवारी धुर्वे",
+     "dependents": [
+      "फुलमती धुर्वे",
+      "सोनकुवर धुर्वे"
+     ],
+     "address": "नीमझर, पोस्ट हरटोला",
+     "village": "नीमझर",
+     "gp": "हरटोला",
+     "tehsil": "रामपहाड़",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.138 हेक्टेयर",
+     "khasra": "350/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नीमझार",
+     "holders": [
+      "कार्तिक धुर्वे",
+      "फूलमती धुर्वे"
+     ],
+     "khasra": "530/1",
+     "area": "3.138 हेक्टेयर"
+    }
+   },
+   "test-12": {
+    "title": {
+     "holders": [
+      "Tularam Paraste",
+      "Ramkali Paraste"
+     ],
+     "parent": "Shivcharan Paraste",
+     "dependents": [
+      "Sonkunwar Paraste",
+      "Phulmati Paraste"
+     ],
+     "address": "Saraipani, Post Karanjtola",
+     "village": "Saraipani",
+     "gp": "Karanjtola",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "3.108 hectare",
+     "khasra": null,
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Saraipani",
+     "holders": [
+      "Tularam Paraste",
+      "Ramkali Paraste"
+     ],
+     "khasra": "263/9",
+     "area": "3.108 hectare"
+    }
+   },
+   "test-13": {
+    "title": {
+     "holders": [
+      "धनीराम टेकाम",
+      "दुरपती टेकाम"
+     ],
+     "parent": "धासीराम टेकाम",
+     "dependents": [
+      "बिसाहिन बाई टेकाम",
+      "फुलमती टेकाम"
+     ],
+     "address": "हरिटोला, पोस्ट महुआडांड",
+     "village": "हरिटोला",
+     "gp": "महुआडांड",
+     "tehsil": "पीपलखार",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.553 हेक्टेयर",
+     "khasra": "780/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "हरंटोला",
+     "holders": [
+      "धनीराम टेकाम",
+      "दुरपती टेकाम"
+     ],
+     "khasra": "780/1",
+     "area": "0.782 हेक्टेयर"
+    }
+   },
+   "test-14": {
+    "title": {
+     "holders": [
+      "Shivcharan Maravi",
+      "Bhaiyalal Maravi",
+      "Tularam Maravi",
+      "Dhaniram Maravi"
+     ],
+     "parent": "Lakhan Maravi",
+     "dependents": [
+      "Ramkali Maravi",
+      "Sonkunwar Maravi"
+     ],
+     "address": "Karanjtola, Post Bansaghat",
+     "village": "Karanjtola",
+     "gp": "Bansaghat",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "3.099 hectare",
+     "khasra": "794/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Shivcharan Maravi",
+      "Bhaiyalal Maravi",
+      "Tularam Maravi"
+     ],
+     "khasra": "794/6",
+     "area": "3.099 hectare"
+    }
+   },
+   "test-15": {
+    "title": {
+     "holders": [
+      "चैतू मरावी",
+      "कौशल्या मरावी"
+     ],
+     "parent": "तुलाराम मरावी",
+     "dependents": [
+      "तीजन बाई मरावी",
+      "विसाहिन बाई मरावी"
+     ],
+     "address": "सरईयानी, पोसुट हरूराटोला",
+     "village": "सोनभूमि",
+     "gp": "हरूराटोला",
+     "tehsil": "पीपलखार",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.490 हेक्टेयर",
+     "khasra": null,
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "सरईपानी",
+     "holders": [
+      "चैतू मरावी",
+      "कौशल्या मरावी"
+     ],
+     "khasra": "765/3",
+     "area": "3.490 हेक्टेयर"
+    }
+   },
+   "test-16": {
+    "title": {
+     "holders": [
+      "Lakhan Dhurve",
+      "Ramkali Dhurve"
+     ],
+     "parent": "Bhaiyalal Dhurve",
+     "dependents": [
+      "Budhni Bai Dhurve",
+      "Durpati Dhurve"
+     ],
+     "address": "Harratola, Post Bijadhar",
+     "village": "Harratola",
+     "gp": "Bijadhar",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "2.264 hectare",
+     "khasra": "337/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Harratola",
+     "holders": [
+      "Lakhan Dhurve",
+      "Ramkali Dhurve"
+     ],
+     "khasra": "337/8",
+     "area": "1.922 hectare"
+    }
+   },
+   "test-17": {
+    "title": {
+     "holders": [
+      "भैयालाल कोरांग",
+      "दुर्यपती कोरांग"
+     ],
+     "parent": "जगदेव कोरांग",
+     "dependents": [
+      "फूलगती कोरांग",
+      "बिसाहिन बाई कोरांग"
+     ],
+     "address": "इगरपानी, पोस्ट तेंदुडीही",
+     "village": "सोनभूमि",
+     "gp": "तेंदुडीही",
+     "tehsil": "पीपलखार",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "548/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "डुमरपानी",
+     "holders": [
+      "भैयालाल कोरॉम",
+      "दुरपती कोरॉम"
+     ],
+     "khasra": "548/9",
+     "area": "0.826 हेक्टेयर"
+    }
+   },
+   "test-18": {
+    "title": {
+     "holders": [
+      "Jagdev Poya",
+      "Dhaniram Poya",
+      "Samaru Poya"
+     ],
+     "parent": "Kartik Poya",
+     "dependents": [
+      "Ramkali Poya",
+      "Bisahin Bai Poya"
+     ],
+     "address": "Tendudih, Post Nimjhar",
+     "village": "Tendudih",
+     "gp": "Nimjhar",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "1.364 hectare",
+     "khasra": "148/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "टेंडुडीही",
+     "holders": [
+      "जगदेव पोया",
+      "धनीराम पोया",
+      "समारू पोया"
+     ],
+     "khasra": "148/7",
+     "area": "1.364 हेक्टेयर"
+    }
+   },
+   "test-19": {
+    "title": {
+     "holders": [
+      "भैयालाल मरावी",
+      "सोनकुंवर मरावी"
+     ],
+     "parent": "इतवारी मरावी",
+     "dependents": [
+      "तीजन बाई मरावी",
+      "दुरपती मरावी"
+     ],
+     "address": "मुहाडांड, पोस्ट नीमझर",
+     "village": "सोनभूमि",
+     "gp": "नीमझर",
+     "tehsil": "पीपलखार",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.664 हेक्टेयर",
+     "khasra": "335/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Mahuadand",
+     "holders": [
+      "Bhaiyalal Maravi",
+      "Sonkunwar Maravi"
+     ],
+     "khasra": "335/1",
+     "area": "1.664 hectare"
+    }
+   },
+   "test-20": {
+    "title": {
+     "holders": [
+      "Kartik Maravi",
+      "Durpati Maravi"
+     ],
+     "parent": "Jagdev Maravi",
+     "dependents": [
+      "Ramkali Maravi",
+      "Tijan Bai Maravi"
+     ],
+     "address": "Karanjtola, Post Bijadhar",
+     "village": "Karanjtola",
+     "gp": "Bijadhar",
+     "tehsil": "Rampahad",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "1.944 hectare",
+     "khasra": "786/4",
+     "signatures": {
+      "dfo": false,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Kartik Maravi",
+      "Durpati Maravi"
+     ],
+     "khasra": "786/4",
+     "area": "1.944 hectare"
+    }
+   },
+   "test-21": {
+    "title": {
+     "holders": [
+      "तुलाराम पोया",
+      "श्रीराम पोया",
+      "चैतु पोया"
+     ],
+     "parent": "इतवारी पोया",
+     "dependents": [
+      "अनुसूचित जनजाति"
+     ],
+     "address": "हर्याटोला, पोस्ट तेंदुडीही",
+     "village": "हर्याटोला",
+     "gp": "तेंदुडीही",
+     "tehsil": "गिरवर",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "208/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Harratola",
+     "holders": [
+      "Tularam Poya",
+      "Dhaniram Poya",
+      "Chaitu Poya"
+     ],
+     "khasra": "208/5",
+     "area": "2.573 hectare"
+    }
+   },
+   "test-22": {
+    "title": {
+     "holders": [
+      "Tularam Korram",
+      "Budhni Bai Korram"
+     ],
+     "parent": "Itwari Korram",
+     "dependents": [
+      "Ramkali Korram",
+      "Kaushalya Korram"
+     ],
+     "address": "Saraipani, Post Harratola",
+     "village": "Saraipani",
+     "gp": "Harratola",
+     "tehsil": "Pipalkhar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "1.974 hectare",
+     "khasra": "945/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Saraipani",
+     "holders": [
+      "Tularam Korram"
+     ],
+     "khasra": "945/6",
+     "area": "1.974 hectare"
+    }
+   },
+   "test-23": {
+    "title": {
+     "holders": [
+      "धनीराम शूर्व",
+      "कौशल्या शूर्व"
+     ],
+     "parent": "तुलाराम शूर्व",
+     "dependents": [
+      "अनीता शूर्व",
+      "कौशल्या शूर्व"
+     ],
+     "address": "करंजटोला, पोरट बांसाघाट",
+     "village": "सोनभूमि",
+     "gp": "बांसाघाट",
+     "tehsil": "गिरवर",
+     "district": "UNCLEAR",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "UNCLEAR",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "करंजटोला",
+     "holders": [
+      "धनीराम धुर्वे",
+      "कौशल्या धुर्वे"
+     ],
+     "khasra": "72/4",
+     "area": "2.189 हेक्टेयर"
+    }
+   },
+   "test-24": {
+    "title": {
+     "holders": [
+      "Dhaniram Paraste",
+      "Shivcharan Paraste"
+     ],
+     "parent": "Itwari Paraste",
+     "dependents": [
+      "Bisahin Bai Paraste",
+      "Kaushalya Paraste"
+     ],
+     "address": "Harratola, Post Bansaghat",
+     "village": "Harratola",
+     "gp": "Bansaghat",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "2.945 hectare",
+     "khasra": "608/1",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Harratola",
+     "holders": [
+      "Dhaniram Paraste",
+      "Shivcharan Paraste"
+     ],
+     "khasra": "608/1",
+     "area": "2.945 hectare"
+    }
+   },
+   "test-25": {
+    "title": {
+     "holders": [
+      "कार्तिक पोया",
+      "लगदेव पोया",
+      "समास पोया",
+      "चैतू पोया"
+     ],
+     "parent": "तुलाराम पोया",
+     "dependents": [
+      "बुधनी बाई पोया",
+      "कौशल्या पोया"
+     ],
+     "address": "इमरपानी, पोस्ट सरईपानी",
+     "village": "इमरपानी",
+     "gp": "सरईपानी",
+     "tehsil": "गिरवर",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.569 हेक्टेयर",
+     "khasra": "103/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "डुमरपानी",
+     "holders": [
+      "कार्तिक पोया"
+     ],
+     "khasra": "103/9",
+     "area": "1.569 हेक्टेयर"
+    }
+   },
+   "test-26": {
+    "title": {
+     "holders": [
+      "Jagdev Paraste",
+      "Kaushalya Paraste"
+     ],
+     "parent": "Samaru Paraste",
+     "dependents": [
+      "Ramkali Paraste",
+      "Tijan Bai Paraste"
+     ],
+     "address": "Bansaghat, Post Dumarpani",
+     "village": "Bansaghat",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "1.559 hectare",
+     "khasra": "247/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bansaghat",
+     "holders": [
+      "Jagdev Paraste",
+      "Kaushalya Paraste"
+     ],
+     "khasra": "427/9",
+     "area": "1.559 hectare"
+    }
+   },
+   "test-27": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "समारू कोईराम",
+     "dependents": [
+      "रामकली कोईराम",
+      "लकूयमी बाई कोईराम"
+     ],
+     "address": "तेंदुडीही, पोसुट डुमरपानी",
+     "village": "तेंदुडीही",
+     "gp": "डुमरपानी",
+     "tehsil": "रामपहाड़",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "7.08 एकड़",
+     "khasra": "325/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तेंदुडीही",
+     "holders": [
+      "जगदेव कोरम"
+     ],
+     "khasra": "325/8",
+     "area": "2.865 हेक्टेयर"
+    }
+   },
+   "test-28": {
+    "title": {
+     "holders": [
+      "Samaru Maravi",
+      "Bisahin Bai Maravi"
+     ],
+     "parent": "Jagdev Maravi",
+     "dependents": [
+      "Phulmati Maravi",
+      "Tijan Bai Maravi"
+     ],
+     "address": "Karanjtola, Post Harratola",
+     "village": "Karanjtola",
+     "gp": "Harratola",
+     "tehsil": "Girwar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "2.111 hectare",
+     "khasra": "487/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Samaru Maravi",
+      "Bisahin Bai Maravi"
+     ],
+     "khasra": "487/9",
+     "area": "1.680 hectare"
+    }
+   },
+   "test-29": {
+    "title": {
+     "holders": [
+      "जगदेव परसने",
+      "दुर्पती परसने"
+     ],
+     "parent": "कार्तिक परसने",
+     "dependents": [
+      "दुर्पती परसने",
+      "सोनकुंवर परसने"
+     ],
+     "address": "बीजाधार, पोस्ट नीगझर",
+     "village": "सोनभूमि",
+     "gp": "नीगझर",
+     "tehsil": "गिरवर",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "168/2",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बीजाधार",
+     "holders": [
+      "जगदेव परस्ते"
+     ],
+     "khasra": "168/2",
+     "area": "3.135 हेक्टेयर"
+    }
+   },
+   "test-30": {
+    "title": {
+     "holders": [
+      "Tularam Tekam",
+      "Anita Tekam"
+     ],
+     "parent": "Jagdev Tekam",
+     "dependents": [
+      "Tijan Bai Tekam",
+      "Ramkali Tekam"
+     ],
+     "address": "Bijadhar, Post Dumarpani",
+     "village": "Bijadhar",
+     "gp": "Dumarpani",
+     "tehsil": "Girwar",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "0.453 hectare",
+     "khasra": "401/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Bijadhar",
+     "holders": [
+      "Tularam Tekam",
+      "Anita Tekam"
+     ],
+     "khasra": "411/3",
+     "area": "0.453 hectare"
+    }
+   },
+   "test-31": {
+    "title": {
+     "holders": [
+      "भैयालाल मरावी",
+      "दुरपती मरावी"
+     ],
+     "parent": "घासीराम मरावी",
+     "dependents": [
+      "फूलमती मरावी",
+      "रामकली मरावी"
+     ],
+     "address": "बीजाधार, पोस्ट हरूराटोला",
+     "village": "बीजाधार",
+     "gp": "हरूराटोला",
+     "tehsil": "गिरवर",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "3.020 हेक्टेयर",
+     "khasra": "745/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बीजाधार",
+     "holders": [
+      "भैयालाल मरावी",
+      "दुरपती मरावी"
+     ],
+     "khasra": "745/6",
+     "area": "3.020 हेक्टेयर"
+    }
+   },
+   "test-32": {
+    "title": {
+     "holders": [
+      "Lakhan Maravi",
+      "Samaru Maravi"
+     ],
+     "parent": "Kartik Maravi",
+     "dependents": [
+      "Phulmati Maravi",
+      "Durpati Maravi"
+     ],
+     "address": "Karanjtola, Post Dumarpani",
+     "village": "Karanjtola",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "4.60 acre",
+     "khasra": "741/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Lakhan Maravi"
+     ],
+     "khasra": "741/3",
+     "area": "1.862 hectare"
+    }
+   },
+   "test-33": {
+    "title": {
+     "holders": [
+      "कार्यतिक मरावी",
+      "कूलमती मरावी"
+     ],
+     "parent": "तुलाराम मरावी",
+     "dependents": [
+      "कौशल्या मरावी",
+      "बुधनी बाई मरावी"
+     ],
+     "address": "तेंदुडीही, पोस्ट महुआडांड",
+     "village": "तेंदुडीही",
+     "gp": "महुआडांड",
+     "tehsil": "गिरवर",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.03 एकड़",
+     "khasra": "426/9",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तेंदुडीही",
+     "holders": [
+      "कार्तिक मरावी",
+      "फूलमती मरावी"
+     ],
+     "khasra": "246/9",
+     "area": "0.822 हेक्टेयर"
+    }
+   },
+   "test-34": {
+    "title": {
+     "holders": [
+      "Bhaiyalal Maravi",
+      "Anita Maravi"
+     ],
+     "parent": "Samaru Maravi",
+     "dependents": [
+      "Anita Maravi",
+      "Budhni Bai Maravi"
+     ],
+     "address": "Dumarpani, Post Mahuadand",
+     "village": "Dumarpani",
+     "gp": "Mahuadand",
+     "tehsil": "Girwar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "0.463 hectare",
+     "khasra": "78/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Dumarpani",
+     "holders": [
+      "Bhaiyalal Maravi"
+     ],
+     "khasra": "78/3",
+     "area": "0.463 hectare"
+    }
+   },
+   "test-35": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "घासीराम मरावी",
+     "dependents": [
+      "सोनकुंवर मरावी",
+      "अनीता मरावी"
+     ],
+     "address": "नीगड़ार, पोस्ट करंजटोला",
+     "village": "नीगड़ार",
+     "gp": "करंजटोला",
+     "tehsil": "रामघाड़ा",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "2.086 हेक्टेयर",
+     "khasra": "63/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "नीमझार",
+     "holders": [
+      "बिसाहू मरावी"
+     ],
+     "khasra": "63/4",
+     "area": "2.086 हेक्टेयर"
+    }
+   },
+   "test-36": {
+    "title": {
+     "holders": "UNCLEAR",
+     "parent": "Chaitu Korram",
+     "dependents": [
+      "Sonkunwar Korram",
+      "Tijan Bai Korram"
+     ],
+     "address": "Karanjtola, Post Bijadhar",
+     "village": "Karanjtola",
+     "gp": "Bijadhar",
+     "tehsil": "Pipalkhar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "0.504 hectare",
+     "khasra": "591/8",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Karanjtola",
+     "holders": [
+      "Bisahu Korram",
+      "Bisahin Bai Korram"
+     ],
+     "khasra": "591/8",
+     "area": "0.504 hectare"
+    }
+   },
+   "test-37": {
+    "title": {
+     "holders": [
+      "धनीराम सरोता",
+      "अनीता सरोता"
+     ],
+     "parent": "भैयालाल सरोता",
+     "dependents": [
+      "कौशल्या सरोता",
+      "अनीता सरोता"
+     ],
+     "address": "बीनाधार, पोस्ट महुआडांड",
+     "village": "देवगिरी",
+     "gp": "महुआडांड",
+     "tehsil": "रामपहाड़",
+     "district": "देवगिरी",
+     "category": "अनुसूचित जनजाति",
+     "area": "UNCLEAR",
+     "khasra": "708/4",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बीजाधार",
+     "holders": [
+      "धनीराम सरोता",
+      "अनीता सरोता"
+     ],
+     "khasra": "708/4",
+     "area": "2.749 हेक्टेयर"
+    }
+   },
+   "test-38": {
+    "title": {
+     "holders": [
+      "Shivcharan Dhurve",
+      "Samaru Dhurve"
+     ],
+     "parent": "Dhaniram Dhurve",
+     "dependents": [
+      "Sonkunwar Dhurve",
+      "Phulmati Dhurve"
+     ],
+     "address": "Tendudihi, Post Dumarpani",
+     "village": "Tendudihi",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Sonbhum",
+     "category": "Scheduled Tribe",
+     "area": "2.204 hectare",
+     "khasra": "669/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Tendudih",
+     "holders": [
+      "Shivcharan Dhurve"
+     ],
+     "khasra": "669/6",
+     "area": "2.204 hectare"
+    }
+   },
+   "test-39": {
+    "title": {
+     "holders": [
+      "चैतू टेकाम",
+      "बुधनी बाई टेकाम"
+     ],
+     "parent": "समार टेकाम",
+     "dependents": [
+      "फूलमती टेकाम",
+      "अनीता टेकाम"
+     ],
+     "address": "तेंदुडीही, पोस्ट डुमरपानी",
+     "village": "तेंदुडीही",
+     "gp": "डुमरपानी",
+     "tehsil": "गिरवर",
+     "district": "सोनभूमि",
+     "category": "अनुसूचित जनजाति",
+     "area": "0.661 हेक्टेयर",
+     "khasra": "88/5",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "तेंदुडीही",
+     "holders": [
+      "चैतू टेकाम",
+      "बुधनी बाई टेकाम"
+     ],
+     "khasra": "88/5",
+     "area": "0.661 हेक्टेयर"
+    }
+   },
+   "test-40": {
+    "title": {
+     "holders": [
+      "Shivcharan Sarota",
+      "Tijan Bai Sarota"
+     ],
+     "parent": "Ghasiram Sarota",
+     "dependents": [
+      "Phulmati Sarota",
+      "Bisahin Bai Sarota"
+     ],
+     "address": "Nimjhar, Post Dumarpani",
+     "village": "Nimjhar",
+     "gp": "Dumarpani",
+     "tehsil": "Rampahad",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "4.33 acre",
+     "khasra": "478/6",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Nimjhar",
+     "holders": [
+      "Shiv Charan Sarota",
+      "Tijan Bai Sarota"
+     ],
+     "khasra": "478/6",
+     "area": "1.752 hectare"
+    }
+   },
+   "test-41": {
+    "title": {
+     "holders": [
+      "समार टेकाम",
+      "रामकली टेकाम"
+     ],
+     "parent": "शिवचरण टेकाम",
+     "dependents": [
+      "सोनकुंकर टेकाम",
+      "फुलमती टेकाम"
+     ],
+     "address": "बीनाधार, पोस्ट करंजटोला",
+     "village": "सोनभूमि",
+     "gp": "करंजटोला",
+     "tehsil": "रामपहाड़",
+     "district": "तालाब",
+     "category": "अनुसूचित जनजाति",
+     "area": "1.081 हेक्टेयर",
+     "khasra": "136/7",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "बीजाधार",
+     "holders": [
+      "समारू टेकाम",
+      "रामकली टेकाम"
+     ],
+     "khasra": "136/7",
+     "area": "0.728 हेक्टेयर"
+    }
+   },
+   "test-42": {
+    "title": {
+     "holders": [
+      "Tularam Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "parent": "Itwari Paraste",
+     "dependents": [
+      "Kaushalya Paraste",
+      "Bisahin Bai Paraste"
+     ],
+     "address": "Mahuadand, Post Bijadhar",
+     "village": "Mahuadand",
+     "gp": "Bijadhar",
+     "tehsil": "Pipalkhar",
+     "district": "Devgiri",
+     "category": "Scheduled Tribe",
+     "area": "5.352 hectare",
+     "khasra": "815/3",
+     "signatures": {
+      "dfo": true,
+      "dtwo": true,
+      "collector": true
+     }
+    },
+    "record": {
+     "village": "Mahuadand",
+     "holders": [
+      "Tularam Paraste",
+      "Sonkunwar Paraste"
+     ],
+     "khasra": "815/3",
+     "area": "5.352 hectare"
+    }
+   }
+  }
+ }
+}

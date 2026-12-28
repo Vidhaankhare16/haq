@@ -7,10 +7,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 from evaluate import cases, torque
+from haq.rules import UNCLEAR
+from haq.score import field_ok
 
 NAMES = {"real": "Real handwriting", "test": "Typed and handwriting fonts"}
 ROWS = [("Right verdict, reason and names", "right", "cases"), ("Right verdict", "right_verdict", "cases"), ("Lost rights found", "lost_found", "lost_total"), ("Lost rights found or sent to a person", "lost_found_or_flagged", "lost_total"),
         ("Problem files passed as fine", "passed_as_clear_wrongly", None), ("False alarms", "false_alarm", None), ("People wrongly named as lost", "wrongly_named", None), ("Files sent to a person", "to_person", None)]
+
+
+def wrong_fields(out: dict, mode: str, field: str) -> int:
+    """Files where a field was given as an answer (not UNCLEAR) and the answer was wrong."""
+    n = 0
+    for split, r in out.items():
+        for c in json.loads((ROOT / "data" / split / "cases.json").read_text(encoding="utf-8")):
+            got = r[mode]["readings"][c["id"]]["title"][field]
+            n += got != UNCLEAR and not field_ok(field, got, c["title"][field])
+    return n
 
 
 def main() -> None:
@@ -28,6 +40,13 @@ def main() -> None:
         md += [f"| {label} | {cell('baseline', k, of)} | {cell('haq', k, of)} |" for label, k, of in ROWS]
         md += [f"| Field accuracy on the title | {r['baseline']['field_accuracy']['all']}% | {r['haq']['field_accuracy']['all']}% |",
                f"| Seconds per file (2 pages, Kaggle T4 x2) | {r['baseline']['seconds_per_case']} | {r['haq']['seconds_per_case']} |", ""]
+    if len(out) == 2:
+        total = lambda m, k: sum(r[m].get(k, 0) for r in out.values())
+        n = total("haq", "cases")
+        block = [f"**All {n} final files together**", "", "| | Patram asked once | Haq |", "|---|---|---|"]
+        part = lambda m, k, of: f"{total(m, k)}" + (f" of {total(m, of)}" if of else "")
+        block += [f"| {label} | {part('baseline', k, of)} | {part('haq', k, of)} |" for label, k, of in ROWS]
+        md = block + [f"| Holder names stated wrongly | {wrong_fields(out, 'baseline', 'holders')} | {wrong_fields(out, 'haq', 'holders')} |", f"| Area stated wrongly | {wrong_fields(out, 'baseline', 'area')} | {wrong_fields(out, 'haq', 'area')} |", ""] + md
     if (ROOT / "results/torque1/replies.jsonl").exists() and (ROOT / "data/torque/subset.json").exists():
         t = torque(ROOT / "results" / "torque1")
         out["torque"] = t

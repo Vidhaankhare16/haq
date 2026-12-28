@@ -29,7 +29,7 @@ def table() -> str:
 
 def quant() -> str:
     if not nf:
-        return " 4-bit comparison: pending."
+        return " We did not finish a test of 4-bit weights, so their effect on accuracy is not known."
     a, b = nf["Half precision (fp16)"], nf["4-bit (NF4)"]
     return f" On the 24 tuning files, 4-bit weights cut peak GPU memory from {a['peak_gb']} to {b['peak_gb']} GB. Files right went from {a['right']} to {b['right']}, field accuracy from {a['accuracy']}% to {b['accuracy']}%, and seconds per file from {a['seconds']} to {b['seconds']}."
 

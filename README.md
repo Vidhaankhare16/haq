@@ -169,6 +169,7 @@ To produce the raw replies again, run `kaggle/live/worker.py` on Kaggle (GPU T4 
 - The land record in our tests is a clean printed extract. Real records vary by state.
 - No genuine title has been tested. A pilot with permission from holders is the next step.
 - The Hindi form labels are our own translation.
+- We did not finish a test of 4-bit weights, so their effect on accuracy is not known.
 - Haq prepares an entry. It does not decide who holds a right, and it is not connected to any government system.
 - The audit figures cover six districts of Odisha. We found no national count of titles missing from land records.
 

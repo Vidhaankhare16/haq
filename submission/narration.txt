@@ -1,0 +1,31 @@
+This is a family in a forest village in Odisha. In two thousand nine, the government gave them an official paper. 
+It said: one and a quarter acres of this land is yours. The paper is called a patta.
+
+Ten years later, part of that land was taken for an irrigation project. The family should have been paid. They got nothing. 
+Because nobody had entered their paper in the land record. There, the land still belonged to the government.
+
+They are not alone. India's government auditor checked six districts. More than half the papers, one lakh twenty-nine thousand of them, were still not in the record.
+
+Haq gets them in. The word means: a right.
+
+Someone has to read every one of these papers. They are forms in Hindi or English, filled in by hand. That is the job of Patram, BharatGen's document model.
+ Without it, someone types every page.
+
+Here is a paper. Patram reads it, and fills in the area, the plot number, and who signed.
+
+Names and places, it only suggests. A person checks each one beside the photo. Here, Patram got a few letters wrong. So we fix them, and confirm the rest.
+
+Out comes a draft land record, and a letter asking the land office to enter it.
+
+If a paper cannot be entered, Haq says why. This one has no plot number. In one district, more than half the papers had that problem.
+
+And if a family is already in the record, Haq compares the two. This paper names four people. The record names three. It shows who was left out.
+
+So when can we trust Patram? We ask it twice. Here, a stain covers the names. Reading the whole page, Patram gives three names. All three are wrong.
+ Asked about that one line only, it says: unclear. So Haq leaves it empty, for a person.
+
+We tested seventy-two papers that we made up, thirty of them in real handwriting. 
+Area, plot, category and signatures were right four hundred and three times out of four hundred and ten. Names and places, about three times in four. 
+That is why a person always confirms them.
+
+The law gave this family their land. Haq gets it onto the record.

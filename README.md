@@ -8,7 +8,7 @@ India's government auditor [checked six districts of Odisha](https://cag.gov.in/
 
 Haq turns a photo of the paper into a draft land record. [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) reads the form. Haq fills in what Patram reads reliably, asks a person to confirm names and places beside the photo, and says what would block the entry, such as a missing plot number. If the family is already in the record, Haq compares the two and shows who was left out.
 
-[See the demo](https://vidhaankhare16.github.io/haq/). It shows invented files with the answers Patram gave.
+[Watch the video](https://youtu.be/yaGUeX6cS_o) (2 min 32 s) or [see the demo](https://vidhaankhare16.github.io/haq/). The demo shows invented files with the answers Patram gave.
 
 Built for the Patram Innovision Hackathon, Track 4 (Built for Bharat). It is for staff in district forest rights cells and for groups that help title holders.
 

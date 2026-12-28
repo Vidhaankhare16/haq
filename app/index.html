@@ -32,7 +32,7 @@ td div{min-height:30px}.gap{border:2px dashed var(--lost);background:var(--lostb
 .find{list-style:none;margin:26px 0 0;padding:0;max-width:100ch}.find li{padding:9px 14px;margin-bottom:6px;background:var(--doubtbg)}.find li.right_lost{background:var(--lostbg)}.find b{font-weight:600}.find span{color:var(--soft)}
 .desk{display:grid;grid-template-columns:minmax(380px,46%) 1fr;gap:34px;align-items:start}
 .photo{position:sticky;top:20px}.photo figcaption{display:flex;justify-content:space-between}.photo figcaption span{font-weight:400;color:var(--soft)}
-.view{height:calc(100vh - 90px);min-height:420px;overflow:auto;border:1px solid var(--line);background:#fff;scroll-behavior:smooth}.view img{display:block;width:100%}
+.view img{cursor:zoom-in}.view.near img{cursor:zoom-out}.view{height:calc(100vh - 90px);min-height:420px;overflow:auto;border:1px solid var(--line);background:#fff;scroll-behavior:smooth}.view img{display:block;width:100%}.view.near img{width:185%;max-width:none}
 .f{display:grid;grid-template-columns:150px 1fr 118px;gap:4px 14px;align-items:center;padding:7px 0 7px 14px;border-bottom:1px solid var(--line);border-left:5px solid transparent}
 .f label{color:var(--soft);line-height:1.25}.f input{font:600 19px/1.3 Mukta,"Nirmala UI",sans-serif;color:var(--pen);width:100%;padding:7px 10px;border:1px solid var(--line);background:var(--sheet);border-radius:6px;min-width:0}
 .f button{padding:7px 10px;border:1.5px solid var(--forest);background:none;border-radius:8px}.f .s{font-size:15px;color:var(--ok);line-height:1.2}
@@ -82,7 +82,7 @@ function enter(r,images){
   <div><div id="stop"></div>${ORDER.map(k=>`<div class="f" id="f-${k}"><label for="i-${k}">${NAMES[k]}</label><input id="i-${k}" value="${esc(f[k].value)}" autocomplete="off" spellcheck="false"><span class="a"></span></div>`).join('')}
   <div class="f ${unsigned.length?'blocked':'filled'}"><label>Signatures</label><span class="sig">${unsigned.length?unsigned.map(k=>`<i>${OFFICERS[k]}: ${sig[k]===false?'not signed':'unclear'}</i>`).join('<br>'):'All three officers signed'}</span><span class="s">${unsigned.length?'Blocks the entry':'Read by Patram'}</span></div>
   <section class="out" id="out" aria-live="polite"></section></div></div>`;
-  const view=$('.view',main),look=k=>{const h=$('img',view).clientHeight;view.scrollTop=h*LINE[k]-view.clientHeight*.4};
+  const view=$('.view',main),look=k=>{view.classList.add('near');const i=$('img',view);view.scrollTo(i.clientWidth*(k==='area'||k==='khasra'?.3:.06),i.clientHeight*LINE[k]-view.clientHeight*.45)};
   const val=k=>$('#i-'+k).value.trim();
   function paint(){
     const left=ORDER.filter(k=>['confirm','write'].includes(f[k].state)&&!(f[k].blank)),missing=NEED.filter(k=>f[k].blank&&!val(k)),ha=hectares(val('area')),big=ha>4.0001,codes=[];
@@ -112,7 +112,7 @@ function enter(r,images){
   const save=k=>{if(!val(k)){$('#i-'+k).focus();return}f[k].state='done';f[k].blank=false;paint();const next=ORDER.find(x=>['confirm','write'].includes(f[x].state));if(next){$('#i-'+next).focus({preventScroll:true});$('#f-'+next).scrollIntoView({block:'nearest'})}else $('#out').scrollIntoView({block:'start',behavior:'smooth'})};
   for(const k of ORDER){const i=$('#i-'+k);f[k].blank=r.entry.blockers.some(b=>b.code==='missing_'+k);if(f[k].blank){i.readOnly=true;i.placeholder='Nothing written here'}i.onfocus=()=>look(k);i.onkeydown=e=>{if(e.key==='Enter'&&f[k].state!=='filled')save(k)};i.oninput=()=>{if(f[k].state==='filled'||f[k].state==='done'){f[k].state='confirm';paint()}}}
   main.onclick=e=>{const b=e.target.closest('[data-k]');if(b)save(b.dataset.k)};
-  paint();$('img',view).onload=()=>look('holders');scrollTo(0,0);
+  paint();$('img',view).onclick=()=>view.classList.toggle('near');scrollTo(0,0);
 }
 const why={right_lost:'The title and the computerised record do not agree. Compare the papers, then send the correction request.',title_defect:'Resolve this with the issuing office before the title is entered in the land record.',needs_person:'Patram could not read a deciding field with confidence, so nothing was guessed.',clear:'Every holder, the area and the plot number agree. No action needed.'};
 function rows(r){

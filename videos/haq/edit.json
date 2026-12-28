@@ -1,0 +1,10 @@
+{
+ "style": { "background": "#e6eee4", "padding": 0, "window": "none", "accent": "#17402f", "highlight": "#24338a", "font": "'Segoe UI', system-ui, sans-serif" },
+ "zoom": { "auto": false },
+ "intro": null,
+ "outro": null,
+ "captions": { "burn": true, "style": "clean", "soft": true },
+ "music": null,
+ "audio": { "normalize": true },
+ "fade": true
+}

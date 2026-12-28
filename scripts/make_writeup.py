@@ -62,7 +62,7 @@ table{{border-collapse:collapse;width:100%;margin:5px 0 7px;font-size:9pt}}th,td
 <p><b>An idea we removed.</b> When a handwritten name did not match, we asked Patram to pick the names on the page from a list: the record's names plus two invented decoys. Then we ran a control with names from a different file. Patram accepted 20 of 41 names that were not on the page, and the decoys exposed none of those 17 pages. Shown the expected answer, the model tends to agree, so Haq never shows it one.</p>
 <h2>Results</h2>
 <p>Each file is a title and a land record with one planted problem, or none. "Asked once" is the same model with one prompt for the whole form, followed by the same rules. A file is right only if the verdict, the reason and the people named are all correct (a surname may be one letter off). We tuned prompts and rules on 24 separate files, and recorded their hashes before reading any final score.</p>
-{table()}<p>{bench}</p><p>{cost()}</p>
+{table()}<p>{bench}</p><p><b>Reproducibility.</b> We ran 338 questions twice in separate Kaggle sessions. All 338 answers were identical. One command, <i>python scripts/evaluate_all.py</i>, prints every score from the saved replies without a GPU.</p><p>{cost()}</p>
 {part('reading')}
 <h2>Where it fails</h2>{part('failures')}
 <h2>What these tests do not show</h2>

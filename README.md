@@ -76,7 +76,7 @@ python scripts/evaluate_all.py  # scores the saved raw replies in results/, no G
 python -m pytest -q tests
 ```
 
-To produce the raw replies again, run `kaggle/live/worker.py` on Kaggle (GPU T4 x2, internet on, an `HF_TOKEN` secret). `scripts/make_live.py queue NAME=SPLIT` sends it the job lists. Decoding is greedy.
+To produce the raw replies again, run `kaggle/live/worker.py` on Kaggle (GPU T4 x2, internet on, an `HF_TOKEN` secret). `scripts/make_live.py queue NAME=SPLIT` sends it the job lists. Decoding is greedy. We ran 338 of the questions twice, in separate Kaggle sessions, and every answer was identical (`python scripts/compare_reruns.py`).
 
 ## Test data
 

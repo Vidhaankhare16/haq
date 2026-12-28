@@ -1,22 +1,16 @@
 {
- "settings": {
-  "name": "torque1",
-  "splits": [
-   "torque"
-  ],
-  "quant": "fp16"
- },
+ "name": "torque1",
+ "quant": "fp16",
+ "jobs": 226,
+ "total_seconds": 656,
  "gpus": [
   "Tesla T4",
   "Tesla T4"
  ],
- "jobs": 226,
- "done": 226,
- "torch": "2.11.0+cu130",
- "transformers": "4.57.6",
  "peak_gb": [
-  8.54,
+  8.55,
   9.66
  ],
- "total_seconds": 4415
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6"
 }
